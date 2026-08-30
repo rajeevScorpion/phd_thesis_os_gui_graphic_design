@@ -4,7 +4,7 @@ originating_surface: codex-app
 main_model: gpt-5.6-terra
 reasoning_effort: medium
 subagents: none
-git_commit: pending workflow checkpoint
+git_commit: 971e606c34717ea93d60a7a739840af4c5c1a185
 ---
 
 # Session handoff
@@ -36,7 +36,7 @@ No accepted research objective, question, chapter claim, evidence status or sour
 - Excalidraw board JSON parsed successfully; no board rewrite occurred.
 - Repository inventory confirms the proposal PDF, board and all nine chapters exist.
 - Quarto configuration is present but could not be rendered because Quarto is not installed or available on `PATH`.
-- Git baseline commit completed; workflow checkpoint pending final validation.
+- Git baseline and workflow checkpoint commits completed.
 
 ## Unresolved issues
 

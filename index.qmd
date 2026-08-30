@@ -11,8 +11,8 @@ This is an evolving doctoral research workspace. Seed material, proposed methods
 
 ## Thesis overview
 
-**Researcher:** Rajeev Kumar  
-**Enrollment number:** 202204023  
+**Researcher:** Rajeev Kumar<br>
+**Enrollment number:** 202204023<br>
 **Institution:** Unitedworld Institute of Design, Karnavati University
 
 This thesis examines operating-system graphical user interfaces (OS GUIs) as functional systems and visual-cultural artefacts, with particular attention to their relationships with emerging graphic-design practices.
