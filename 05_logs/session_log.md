@@ -24,3 +24,10 @@
 - **Validation:** rebuilt board is valid Excalidraw v2 JSON with 14 elements and all `VIS-0001`–`VIS-0030`; backup is valid with 129 elements.
 - **Research impact:** board content remains planning material, with causal wording recast into evidence-levelled hypotheses and counterexamples. No source was newly verified.
 - **Next:** Rajeev reviews the board; then acquire source-grounded assets for weak-source cases.
+
+## 2026-08-30 — Initial visual-source acquisition
+
+- **Surface/model:** Codex app; analytical task; GPT-5.6 Terra, medium reasoning; no subagents.
+- **Completed:** source review, lawful download and visual inspection of one museum image for VIS-0004 and one magCulture reference image for VIS-0017; provenance, rights and hashes registered. Confirmed Method Hand Soap as 2003 from Karim Rashid's official index.
+- **Research safeguards:** the museum image is contextual only, not proof of retail packaging; the magCulture image remains private research reference pending rights; the NYT primary source remains unverified in this session.
+- **Next:** await board-close confirmation to insert the two registered thumbnails, then acquire a source-grounded Method image.

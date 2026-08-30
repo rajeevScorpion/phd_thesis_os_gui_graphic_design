@@ -108,3 +108,21 @@
 
 - Rebuilt board parses as Excalidraw v2 JSON with 14 elements and all 30 `VIS-0001`–`VIS-0030` records.
 - Backup parses as Excalidraw v2 JSON with the original 129 elements.
+
+## 2026-08-30 - Initial visual-source acquisition
+
+### Added
+
+- `VIS-0004-REF-01`: Science Museum Group contextual iMac G3 image, downloaded with a stated CC BY-NC-SA 4.0 licence.
+- `VIS-0017-REF-01`: magCulture redesign preview, retained as a private research reference with permission unresolved.
+- Source-register records for the Science Museum Group collection, magCulture redesign article and Karim Rashid packaging index.
+
+### Verified / retained as pending
+
+- The Science Museum record corroborates the 1998 iMac product but not the original retail-package design; VIS-0004 remains a weak packaging-image cell.
+- magCulture provides a dated redesign preview and identifies the design team; its linked primary NYT material remains to be checked directly.
+- Karim Rashid's official index identifies “Method Hand Soap,” Method Home, USA, 2003; an image still needs acquisition before coding.
+
+### Deferred
+
+- Excalidraw thumbnail insertion awaits Rajeev closing or pausing the board again.

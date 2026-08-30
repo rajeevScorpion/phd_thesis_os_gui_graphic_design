@@ -11,7 +11,7 @@ git_commit: 971e606c34717ea93d60a7a739840af4c5c1a185
 
 ## Task completed
 
-Backed up and cleanly rebuilt the Excalidraw visual-research board after Rajeev confirmed it was closed.
+Completed an initial source-grounded visual-reference acquisition pass after rebuilding the Excalidraw board.
 
 ## Work summary
 
@@ -26,6 +26,8 @@ Backed up and cleanly rebuilt the Excalidraw visual-research board after Rajeev 
 - Audited the board without editing it and recorded the safe restructuring plan in `00_project/board_audit_2026-08-30.md`.
 - Created a dated, validated backup of the original 129-element board.
 - Rebuilt the board as six compact time bands containing all 30 registered candidate cases, controlled evidence language and explicit rival explanations.
+- Researched, downloaded and visually inspected two source-grounded reference images for VIS-0004 and VIS-0017; registered their provenance, rights and hashes.
+- Confirmed the Method Hand Soap case as a 2003 Method Home USA project from Karim Rashid's official packaging index; image acquisition remains pending.
 
 ## Files created or changed
 
@@ -39,6 +41,7 @@ No accepted research objective, question, chapter claim, evidence status or sour
 
 - Rebuilt board JSON parsed successfully with 14 elements and all 30 `VIS-####` records.
 - Original board backup JSON parsed successfully with 129 preserved elements.
+- Downloaded reference images visually inspected and SHA-256 hashes recorded.
 - Repository inventory confirms the proposal PDF, board and all nine chapters exist.
 - Quarto Book rendered successfully after local installation. A terminal opened before installation may need its `PATH` refreshed.
 - Git baseline and workflow checkpoint commits completed.
@@ -46,13 +49,14 @@ No accepted research objective, question, chapter claim, evidence status or sour
 ## Unresolved issues
 
 - No thumbnails or additional visual assets are yet present; all image acquisition must be source- and rights-controlled.
+- Close or pause Excalidraw saving before thumbnail insertion for VIS-0004 and VIS-0017.
 - Audit the actual empirical records before changing Chapters 4, 6 or 7 from protocol/placeholder status.
 - Add a verified bibliography and university citation/formatting requirements before submission-format builds.
 
 ## Exact next recommended task
 
-Review the rebuilt board in Excalidraw. Then acquire and register source-grounded visual assets for the highest-priority weak-source cases, beginning with VIS-0004, VIS-0009 and VIS-0017.
+After Rajeev confirms the board is closed or saving is paused, add the two already registered thumbnails to VIS-0004 and VIS-0017. Then acquire a source-grounded image for VIS-0009.
 
 ## Continuation prompt
 
-> Read `AGENTS.md`, `00_project/active_session.md`, this handoff, `00_project/current_project_state.md`, the visual matrix and asset register, then inspect `git status`. Review the rebuilt board. If adding visual assets, preserve originals, register each asset with a stable `VIS-####` identity and rights/provenance record, and do not treat visual resemblance as evidence of influence.
+> Read `AGENTS.md`, `00_project/active_session.md`, this handoff, `00_project/current_project_state.md`, the visual matrix and asset register, then inspect `git status`. If Rajeev confirms the board is closed or saving is paused, add the registered VIS-0004 and VIS-0017 reference images to the board with their IDs, source and rights-status text. Preserve originals and do not treat visual resemblance as evidence of influence.
