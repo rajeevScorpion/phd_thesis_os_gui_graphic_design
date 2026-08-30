@@ -21,6 +21,7 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 - Project-scoped Codex routing profiles and read-only agent profiles created.
 - Quarto Book source configured to render the existing chapter Markdown into ignored output at `06_exports/site/`.
 - Excalidraw research board rebuilt as a compact six-band planning layout with all 30 registered `VIS` candidates; original board preserved in a dated backup.
+- Print-quality visual-asset rule adopted: masters must support 300 ppi at the intended printed dimension; current inserted thumbnails are explicitly board-only derivatives.
 
 ## Active migration decision
 

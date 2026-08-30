@@ -142,3 +142,17 @@
 
 - Live board parses as Excalidraw v2 JSON with 18 elements, two image elements and two embedded image files.
 - Pre-thumbnail backup parses as Excalidraw v2 JSON with 14 elements.
+
+## 2026-08-30 - Visual-asset quality control
+
+### Decision
+
+- Adopted a 300-ppi-at-intended-print-dimension master-file rule. The default minimum for a six-inch-wide figure is 1,800 pixels across that printed dimension.
+
+### Observed and retained
+
+- `VIS-0004-REF-01` is only 48 × 64 px and `VIS-0017-REF-01` is 500 × 608 px. Both are now explicitly labelled board-only / not print-ready in the asset register.
+
+### Deferred
+
+- Replace both working derivatives with lawful, source-grounded high-resolution masters before any Word/PDF thesis build.

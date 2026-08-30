@@ -11,7 +11,7 @@ git_commit: 971e606c34717ea93d60a7a739840af4c5c1a185
 
 ## Task completed
 
-Inserted the initial registered visual-reference thumbnails into the Excalidraw board after Rajeev confirmed it was closed.
+Established visual-asset quality controls after reviewing the inserted board thumbnails.
 
 ## Work summary
 
@@ -30,6 +30,7 @@ Inserted the initial registered visual-reference thumbnails into the Excalidraw 
 - Confirmed the Method Hand Soap case as a 2003 Method Home USA project from Karim Rashid's official packaging index; image acquisition remains pending.
 - Embedded the registered VIS-0004 and VIS-0017 thumbnails in the live board, with their source/rights-status labels retained.
 - Created and validated a pre-thumbnail backup before changing the board.
+- Adopted a 300-ppi-at-intended-print-dimension master-file rule and marked both current board thumbnails as non-print-ready derivatives.
 
 ## Files created or changed
 
@@ -45,6 +46,7 @@ No accepted research objective, question, chapter claim, evidence status or sour
 - Original board backup JSON parsed successfully with 129 preserved elements.
 - Downloaded reference images visually inspected and SHA-256 hashes recorded.
 - Live board validates with 18 elements, two image elements and two embedded files; the pre-thumbnail backup validates with 14 elements.
+- The actual derivative dimensions were checked: VIS-0004-REF-01 is 48 × 64 px and VIS-0017-REF-01 is 500 × 608 px.
 - Repository inventory confirms the proposal PDF, board and all nine chapters exist.
 - Quarto Book rendered successfully after local installation. A terminal opened before installation may need its `PATH` refreshed.
 - Git baseline and workflow checkpoint commits completed.
@@ -53,13 +55,14 @@ No accepted research objective, question, chapter claim, evidence status or sour
 
 - No thumbnails or additional visual assets are yet present; all image acquisition must be source- and rights-controlled.
 - Acquire a source-grounded VIS-0009 image before visual coding; the official project index alone is not an image record.
+- Replace VIS-0004-REF-01 and VIS-0017-REF-01 with lawful high-resolution masters before any Word/PDF thesis build.
 - Audit the actual empirical records before changing Chapters 4, 6 or 7 from protocol/placeholder status.
 - Add a verified bibliography and university citation/formatting requirements before submission-format builds.
 
 ## Exact next recommended task
 
-Review the inserted board thumbnails, then acquire a source-grounded image for VIS-0009 before visual coding.
+Acquire lawful high-resolution source masters for VIS-0004 and VIS-0017, then acquire a source-grounded image for VIS-0009 before visual coding.
 
 ## Continuation prompt
 
-> Read `AGENTS.md`, `00_project/active_session.md`, this handoff, `00_project/current_project_state.md`, the visual matrix and asset register, then inspect `git status`. Review the two embedded board references. Next, acquire and register a source-grounded image for VIS-0009; preserve originals, rights/provenance and uncertainty, and do not treat visual resemblance as evidence of influence.
+> Read `AGENTS.md`, `00_project/active_session.md`, this handoff, `00_project/current_project_state.md`, `00_project/working_protocol.md`, the visual matrix and asset register, then inspect `git status`. Acquire lawful, high-resolution source masters that meet 300 ppi at intended print size. Replace the board-only derivatives for VIS-0004 and VIS-0017 only after registering the new files; then obtain a source-grounded image for VIS-0009.

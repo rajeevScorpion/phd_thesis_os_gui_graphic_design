@@ -39,3 +39,10 @@
 - **Validation:** live board is valid Excalidraw v2 JSON with 18 elements, two image elements and two embedded files; a valid 14-element pre-thumbnail backup is preserved.
 - **Research safeguards:** image insertion does not upgrade either case's evidence status or publication permission.
 - **Next:** review the board, then obtain a source-grounded image for VIS-0009.
+
+## 2026-08-30 — Visual-asset quality control
+
+- **Surface/model:** Codex app; routine governance update; GPT-5.6 Terra, medium reasoning; no subagents.
+- **Completed:** adopted the 300-ppi-at-intended-print-dimension master-file rule and recorded it in the working protocol and decision log.
+- **Quality finding:** the current 48 × 64 px iMac and 500 × 608 px NYT derivatives are board-only and not print-ready.
+- **Next:** acquire lawful high-resolution masters before any Word/PDF figure use; then continue the Method-image acquisition.
