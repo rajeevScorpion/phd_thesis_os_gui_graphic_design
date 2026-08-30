@@ -54,3 +54,24 @@
 
 - Use a local Codex/VS Code repository as the primary operational environment.
 - Use Markdown as durable project memory and Excalidraw as the local visual research board.
+
+## 2026-08-30 - Shared Codex workflow and Quarto Book setup
+
+### Added
+
+- Git baseline commit for the migrated workspace
+- Project-scoped Codex model-routing and read-only role profiles
+- Active-session, session-handoff and append-only session-log records
+- Quarto Book source configuration, landing page, draft notice and restrained stylesheet
+- Generated-site ignores for `06_exports/site/` and reproducible local build artifacts
+
+### Verified without research-content change
+
+- The accepted-proposal PDF is present locally.
+- The Excalidraw board is present and parses successfully with 129 elements.
+- All nine chapter Markdown files are present.
+
+### Deferred
+
+- Quarto render/visual inspection pending local Quarto installation.
+- Board restructuring pending Rajeev pausing or closing the board and approval of a specific restructuring sequence.

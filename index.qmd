@@ -1,0 +1,42 @@
+---
+title: "Interface Innovation and Design Language"
+subtitle: "Analyzing the Impact of OS GUI on Emerging Graphic Design Practices"
+---
+
+::: {.draft-notice}
+## Research draft
+
+This is an evolving doctoral research workspace. Seed material, proposed methods, reported progress and planning references are not verified findings unless the surrounding text identifies their evidence and status.
+:::
+
+## Thesis overview
+
+**Researcher:** Rajeev Kumar  
+**Enrollment number:** 202204023  
+**Institution:** Unitedworld Institute of Design, Karnavati University
+
+This thesis examines operating-system graphical user interfaces (OS GUIs) as functional systems and visual-cultural artefacts, with particular attention to their relationships with emerging graphic-design practices.
+
+## Accepted objectives
+
+1. Analyse the historical evolution of OS GUIs and their correlation with graphic-design trends.
+2. Examine bidirectional influence between OS GUI design principles and contemporary graphic-design practice.
+3. Develop a conditional forecasting framework that relates GUI innovations to emerging visual paradigms.
+
+## Chapter progress
+
+| Chapter | Current status |
+|---|---|
+| 1. Introduction and Research Context | Seed |
+| 2. Conceptual and Theoretical Foundations | Seed |
+| 3. Historical Evolution of OS GUI Design Language | Seed |
+| 4. Research Design and Methodology | Seed |
+| 5. Cross-Media Case Studies and Visual Analysis | Seed |
+| 6. Empirical Findings | Placeholder |
+| 7. GUI-Driven Design Forecasting Framework | Seed |
+| 8. Discussion and Implications | Placeholder with proposal seed |
+| 9. Conclusion | Placeholder |
+
+## Last project update
+
+30 August 2026 — shared Codex workflow, baseline version control and the Quarto Book source configuration established. See the project state and session handoff records for operational detail.

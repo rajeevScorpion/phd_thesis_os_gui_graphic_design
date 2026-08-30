@@ -4,7 +4,7 @@ Updated: 2026-08-30
 
 ## Overall state
 
-The accepted proposal has been ingested and mapped into a modular nine-chapter Markdown thesis workspace. The repository is ready for migration to a local Codex/VS Code workflow. It is not yet a complete thesis draft.
+The accepted proposal has been ingested and mapped into a modular nine-chapter Markdown thesis workspace. A local Git baseline, shared Codex coordination records and Quarto Book source configuration are now in place. It is not yet a complete thesis draft.
 
 ## Completed foundation work
 
@@ -17,25 +17,32 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 - Evidence-gap resolution protocol created for scope, sampling, codebook, influence claims, provenance, methodology, usability, Delphi and forecasting.
 - Thirty candidate visual anchors researched across six time bands and five graphic-media categories.
 - Source, reference and asset registers created.
+- Git baseline created at `14c88b791a341ca10e704daadc4600b1ddb0b0c8`.
+- Project-scoped Codex routing profiles and read-only agent profiles created.
+- Quarto Book source configured to render the existing chapter Markdown into ignored output at `06_exports/site/`.
 
 ## Active migration decision
 
 The authoritative working project is moving from ChatGPT Work Mode/FigJam experimentation to a local Codex project, preferably opened in VS Code. Markdown and local assets will hold durable project memory. The main visual planning and analysis board will be an Excalidraw JSON file inside the repository.
 
-## Known local item still to add
+## Local inputs verified
 
-- Rajeev's existing `phd_research_work.excalidraw`, currently on his Windows computer, should be placed at `04_assets/boards/phd_research_work.excalidraw` after this package is extracted.
-- Rajeev's valid accepted-proposal PDF should be placed at `01_sources/accepted_proposal/accepted_proposal_os_gui_graphic_design.pdf`. The complete text extraction is already present.
+- `01_sources/accepted_proposal/accepted_proposal_os_gui_graphic_design.pdf` is present (515,990 bytes).
+- `04_assets/boards/phd_research_work.excalidraw` is present, parses as Excalidraw JSON and contains 129 elements. It has not been rewritten in this session.
+
+## Local software still needed
+
+- Quarto is not presently available on `PATH`, so the Book configuration has been statically checked but not rendered. Install Quarto before using `quarto preview` or `quarto render`.
 
 ## Immediate priority queue
 
-1. Put the Excalidraw file at the canonical path, validate it and create a baseline screenshot/backup.
+1. Audit the existing Excalidraw board against the visual-reference matrix and evidence-gap protocol; create a backup before any material rewrite.
 2. Restructure the board into compact time-band and analysis sections without losing existing research.
 3. Acquire and register source-grounded visual references for the 30-case matrix; repair weak-source cells first.
 4. Audit the actual completed empirical material and align it with Chapter 4 and Chapter 6.
 5. Ingest the contributing research papers and map them to objectives, questions and chapters.
 6. Verify the accepted proposal references and create a reference database.
-7. Obtain university formatting/citation requirements before designing the final Word template.
+7. Install Quarto, preview the Book and obtain university formatting/citation requirements before designing the final Word template.
 
 ## Do not assume
 

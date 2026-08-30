@@ -1,0 +1,38 @@
+project:
+  type: book
+  output-dir: 06_exports/site
+
+book:
+  title: "Interface Innovation and Design Language"
+  subtitle: "Analyzing the Impact of OS GUI on Emerging Graphic Design Practices"
+  author: "Rajeev Kumar"
+  date: last-modified
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - part: "Thesis chapters"
+      chapters:
+        - 02_chapters/ch01_introduction.md
+        - 02_chapters/ch02_conceptual_theoretical_foundations.md
+        - 02_chapters/ch03_historical_evolution.md
+        - 02_chapters/ch04_methodology.md
+        - 02_chapters/ch05_case_studies_visual_analysis.md
+        - 02_chapters/ch06_empirical_findings.md
+        - 02_chapters/ch07_forecasting_framework.md
+        - 02_chapters/ch08_discussion_implications.md
+        - 02_chapters/ch09_conclusion.md
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    number-sections: true
+    include-after-body: includes/draft-notice.html
+    fig-width: 9
+    fig-height: 6
+    code-fold: false
+
+execute:
+  freeze: auto

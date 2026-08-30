@@ -19,6 +19,12 @@ Read these files before making a substantive change:
 
 If a task concerns methodology, visual evidence or forecasting, also read the corresponding protocol or chapter before acting.
 
+## Shared-session coordination and model routing
+
+Before any material writing, read `00_project/active_session.md`, `00_project/session_handoff.md`, `00_project/current_project_state.md` and inspect `git status`. If another recent active session claims overlapping files, stop and ask Rajeev to resolve the conflict. Mark this session active with its surface, model, reasoning level and intended scope before making material changes; on completion, update the project state and handoff, append `05_logs/session_log.md`, then mark the session inactive.
+
+Classify each substantial task as routine, analytical or high-stakes. Use the main Terra session for coordination and integration; use Luna only for bounded, repeatable read-heavy tasks; reserve Sol for submission-critical synthesis or review. Keep shared-tree writing in the main session, avoid overlapping write-heavy subagents, and record material subagent use in the handoff.
+
 ## Authority and change control
 
 - The accepted proposal is the authoritative baseline for the registered title, objectives and research questions.
@@ -80,4 +86,3 @@ Use the working provenance labels when helpful: `[PROPOSAL]`, `[RAJEEV]`, `[SOUR
 - Avoid simultaneous agents or sessions changing the same files.
 - Use reversible changes, dated backups and focused commits.
 - Do not expose confidential participant data in public outputs or commits.
-

@@ -9,7 +9,7 @@ This directory will hold or reference images, GUI screenshots, diagrams, graphs,
 | BOARD-SNAP-0001 | Evidence gaps and validation queue | FigJam board screenshot | Research planning board supplied by Rajeev Kumar | Captured before 2026-08-30 | Research working material | Preserve the original gap-queue view and compare it with the resolved protocol | Image present; underlying board nodes not preserved here |
 | BOARD-SNAP-0002 | Operational scope, sampling frame and cross-domain codebook tables | FigJam board screenshot | Research planning board supplied by Rajeev Kumar | Captured before 2026-08-30 | Research working material | Preserve the table-layout problem and migration baseline | Image present; underlying board nodes not preserved here |
 
-The canonical replacement board will be registered after `04_assets/boards/phd_research_work.excalidraw` is added and validated.
+| BOARD-EXC-0001 | PhD research work board | Excalidraw JSON board | Supplied by Rajeev Kumar | Present on 2026-08-30; Excalidraw v2; 129 elements | Research working material | Visual planning and analysis workspace | JSON parsed successfully; not rewritten during workflow setup |
 
 ## Required record for each asset
 

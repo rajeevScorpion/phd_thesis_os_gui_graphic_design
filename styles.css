@@ -1,0 +1,63 @@
+:root {
+  --thesis-ink: #17212b;
+  --thesis-muted: #53616d;
+  --thesis-accent: #245b74;
+  --thesis-rule: #d9e0e5;
+  --thesis-notice: #fff7df;
+}
+
+body {
+  color: var(--thesis-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, .sidebar-title, .navbar-title {
+  color: var(--thesis-ink);
+  font-family: "Segoe UI", Arial, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.sidebar, .navbar {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.site-draft-banner {
+  border-bottom: 1px solid #d6b862;
+  background: var(--thesis-notice);
+  color: #4e3b0b;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.55rem 1rem;
+  text-align: center;
+}
+
+.draft-notice {
+  border-left: 4px solid #b68317;
+  background: var(--thesis-notice);
+  margin: 1.5rem 0 2rem;
+  padding: 1rem 1.25rem;
+}
+
+.draft-notice h2 {
+  font-size: 1.15rem;
+  margin-top: 0;
+}
+
+.table-responsive, .cell-output-display {
+  overflow-x: auto;
+}
+
+table {
+  font-size: 0.94rem;
+}
+
+figure img, .quarto-figure img {
+  height: auto;
+  max-width: 100%;
+}
+
+a {
+  color: var(--thesis-accent);
+}

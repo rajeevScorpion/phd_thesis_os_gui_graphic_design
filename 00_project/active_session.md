@@ -1,5 +1,5 @@
 ---
-active: true
+active: false
 session_id: codex-app-2026-08-30-workflow-book
 surface: codex-app
 model: gpt-5.6-terra
@@ -16,10 +16,10 @@ files_expected_to_change:
   - index.qmd
   - styles.css
   - 07_tools/README.md
-last_updated: 2026-08-30T00:00:00+05:30
+last_updated: 2026-08-30T00:30:00+05:30
 ---
 
 # Active session
 
-Do not begin an overlapping write session against the files listed above. This
-record is replaced with an inactive handoff when the work unit is complete.
+This session has completed its workflow setup. Read the session handoff and
+inspect Git status before starting the next material work unit.
