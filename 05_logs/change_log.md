@@ -91,3 +91,20 @@
 ### Deferred
 
 - Board backup and restructuring require Rajeev to close or pause saving the board first.
+
+## 2026-08-30 - Excalidraw board clean rebuild
+
+### Changed
+
+- Rebuilt `04_assets/boards/phd_research_work.excalidraw` as a six-time-band planning board containing all 30 matrix candidates with visible `VIS-####` IDs, GUI comparators, provisional evidence levels, rival explanations and thumbnail/source-status reminders.
+- Replaced unsupported board-level causal prose with evidence-controlled planning hypotheses and counterexamples.
+
+### Preserved
+
+- Original board content in `99_archive/board_backups/phd_research_work_2026-08-30_pre_rebuild.excalidraw` before the rebuild.
+- The matrix, source register and asset register as the authoritative provenance records.
+
+### Validation
+
+- Rebuilt board parses as Excalidraw v2 JSON with 14 elements and all 30 `VIS-0001`–`VIS-0030` records.
+- Backup parses as Excalidraw v2 JSON with the original 129 elements.

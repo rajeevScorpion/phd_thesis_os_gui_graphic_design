@@ -16,3 +16,11 @@
 - **Validation:** board remains valid Excalidraw JSON with 129 elements; no board write occurred.
 - **Research impact:** causal wording on the board is identified as unverified working hypothesis, not a finding.
 - **Next:** await Rajeev's confirmation that board saving is paused or closed before backup and restructuring.
+
+## 2026-08-30 — Excalidraw board clean rebuild
+
+- **Surface/model:** Codex app; analytical task; GPT-5.6 Terra, medium reasoning; no subagents.
+- **Completed:** created and validated a dated pre-rebuild backup, then replaced the live board with a clean six-band planning layout containing all 30 registered `VIS` cases.
+- **Validation:** rebuilt board is valid Excalidraw v2 JSON with 14 elements and all `VIS-0001`–`VIS-0030`; backup is valid with 129 elements.
+- **Research impact:** board content remains planning material, with causal wording recast into evidence-levelled hypotheses and counterexamples. No source was newly verified.
+- **Next:** Rajeev reviews the board; then acquire source-grounded assets for weak-source cases.

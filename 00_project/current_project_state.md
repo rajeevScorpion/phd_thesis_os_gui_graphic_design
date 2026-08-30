@@ -20,6 +20,7 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 - Git baseline created at `14c88b791a341ca10e704daadc4600b1ddb0b0c8`.
 - Project-scoped Codex routing profiles and read-only agent profiles created.
 - Quarto Book source configured to render the existing chapter Markdown into ignored output at `06_exports/site/`.
+- Excalidraw research board rebuilt as a compact six-band planning layout with all 30 registered `VIS` candidates; original board preserved in a dated backup.
 
 ## Active migration decision
 
@@ -36,13 +37,12 @@ The authoritative working project is moving from ChatGPT Work Mode/FigJam experi
 
 ## Immediate priority queue
 
-1. Obtain Rajeev's confirmation that the Excalidraw board is closed or saving is paused, then create a dated backup before any material rewrite.
-2. Apply the compact time-band restructuring plan recorded in `00_project/board_audit_2026-08-30.md` without losing existing research.
-3. Acquire and register source-grounded visual references for the 30-case matrix; repair weak-source cells first.
-4. Audit the actual completed empirical material and align it with Chapter 4 and Chapter 6.
-5. Ingest the contributing research papers and map them to objectives, questions and chapters.
-6. Verify the accepted proposal references and create a reference database.
-7. Install Quarto, preview the Book and obtain university formatting/citation requirements before designing the final Word template.
+1. Open and review the rebuilt Excalidraw board, then refine its card hierarchy or visual treatment only if Rajeev requests it.
+2. Acquire and register source-grounded visual references for the 30-case matrix; repair weak-source cells first.
+3. Audit the actual completed empirical material and align it with Chapter 4 and Chapter 6.
+4. Ingest the contributing research papers and map them to objectives, questions and chapters.
+5. Verify the accepted proposal references and create a reference database.
+6. Obtain university formatting/citation requirements before designing the final Word template.
 
 ## Do not assume
 

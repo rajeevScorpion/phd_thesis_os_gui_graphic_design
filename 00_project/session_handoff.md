@@ -11,7 +11,7 @@ git_commit: 971e606c34717ea93d60a7a739840af4c5c1a185
 
 ## Task completed
 
-Completed a read-only audit of the Excalidraw board following the shared workflow and Quarto Book setup.
+Backed up and cleanly rebuilt the Excalidraw visual-research board after Rajeev confirmed it was closed.
 
 ## Work summary
 
@@ -24,10 +24,12 @@ Completed a read-only audit of the Excalidraw board following the shared workflo
 - Created the Quarto Book source, landing page, persistent draft notice and restrained styles. Existing chapters remain the only chapter sources.
 - Verified that Quarto rendered successfully after its local installation; recorded the VS Code terminal PATH-refresh note.
 - Audited the board without editing it and recorded the safe restructuring plan in `00_project/board_audit_2026-08-30.md`.
+- Created a dated, validated backup of the original 129-element board.
+- Rebuilt the board as six compact time bands containing all 30 registered candidate cases, controlled evidence language and explicit rival explanations.
 
 ## Files created or changed
 
-`00_project/board_audit_2026-08-30.md`; `00_project/active_session.md`; `00_project/current_project_state.md`; `00_project/session_handoff.md`; `05_logs/change_log.md`; `05_logs/session_log.md`.
+`04_assets/boards/phd_research_work.excalidraw`; `99_archive/board_backups/phd_research_work_2026-08-30_pre_rebuild.excalidraw`; `04_assets/asset_register.md`; `00_project/active_session.md`; `00_project/current_project_state.md`; `00_project/session_handoff.md`; `05_logs/change_log.md`; `05_logs/session_log.md`.
 
 ## Research decisions and sources
 
@@ -35,21 +37,22 @@ No accepted research objective, question, chapter claim, evidence status or sour
 
 ## Validation
 
-- Excalidraw board JSON parsed successfully; no board rewrite occurred.
+- Rebuilt board JSON parsed successfully with 14 elements and all 30 `VIS-####` records.
+- Original board backup JSON parsed successfully with 129 preserved elements.
 - Repository inventory confirms the proposal PDF, board and all nine chapters exist.
 - Quarto Book rendered successfully after local installation. A terminal opened before installation may need its `PATH` refreshed.
 - Git baseline and workflow checkpoint commits completed.
 
 ## Unresolved issues
 
-- Close or pause Excalidraw saving before authorising a board backup and restructuring write.
+- No thumbnails or additional visual assets are yet present; all image acquisition must be source- and rights-controlled.
 - Audit the actual empirical records before changing Chapters 4, 6 or 7 from protocol/placeholder status.
 - Add a verified bibliography and university citation/formatting requirements before submission-format builds.
 
 ## Exact next recommended task
 
-After Rajeev confirms that the Excalidraw board is closed or saving is paused, create a dated backup in `99_archive/board_backups/` and implement the compact restructuring plan in `00_project/board_audit_2026-08-30.md`.
+Review the rebuilt board in Excalidraw. Then acquire and register source-grounded visual assets for the highest-priority weak-source cases, beginning with VIS-0004, VIS-0009 and VIS-0017.
 
 ## Continuation prompt
 
-> Read `AGENTS.md`, `00_project/active_session.md`, this handoff, `00_project/current_project_state.md`, `00_project/board_audit_2026-08-30.md`, and inspect `git status`. If Rajeev confirms the board is closed or saving is paused, create a dated backup of `04_assets/boards/phd_research_work.excalidraw`, then implement the approved compact time-band card layout. Preserve existing elements in an archived-notes area, use the `VIS-####` planning records from the source matrix, validate JSON, and do not report visual resemblance as influence.
+> Read `AGENTS.md`, `00_project/active_session.md`, this handoff, `00_project/current_project_state.md`, the visual matrix and asset register, then inspect `git status`. Review the rebuilt board. If adding visual assets, preserve originals, register each asset with a stable `VIS-####` identity and rights/provenance record, and do not treat visual resemblance as evidence of influence.
