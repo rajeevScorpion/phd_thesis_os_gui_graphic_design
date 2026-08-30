@@ -11,7 +11,7 @@ git_commit: 971e606c34717ea93d60a7a739840af4c5c1a185
 
 ## Task completed
 
-Established visual-asset quality controls after reviewing the inserted board thumbnails.
+Revised the visual-reference quality threshold to a practical working standard.
 
 ## Work summary
 
@@ -30,7 +30,7 @@ Established visual-asset quality controls after reviewing the inserted board thu
 - Confirmed the Method Hand Soap case as a 2003 Method Home USA project from Karim Rashid's official packaging index; image acquisition remains pending.
 - Embedded the registered VIS-0004 and VIS-0017 thumbnails in the live board, with their source/rights-status labels retained.
 - Created and validated a pre-thumbnail backup before changing the board.
-- Adopted a 300-ppi-at-intended-print-dimension master-file rule and marked both current board thumbnails as non-print-ready derivatives.
+- Replaced the earlier 300-ppi master-file rule with Rajeev's 400-pixels-across-at-96-dpi working threshold; retained higher-resolution acquisition as a preference, not a gate.
 
 ## Files created or changed
 
@@ -55,14 +55,14 @@ No accepted research objective, question, chapter claim, evidence status or sour
 
 - No thumbnails or additional visual assets are yet present; all image acquisition must be source- and rights-controlled.
 - Acquire a source-grounded VIS-0009 image before visual coding; the official project index alone is not an image record.
-- Replace VIS-0004-REF-01 and VIS-0017-REF-01 with lawful high-resolution masters before any Word/PDF thesis build.
+- Replace VIS-0004-REF-01 because it is below the 400-pixel working threshold; VIS-0017-REF-01 meets the threshold but remains rights-unresolved.
 - Audit the actual empirical records before changing Chapters 4, 6 or 7 from protocol/placeholder status.
 - Add a verified bibliography and university citation/formatting requirements before submission-format builds.
 
 ## Exact next recommended task
 
-Acquire lawful high-resolution source masters for VIS-0004 and VIS-0017, then acquire a source-grounded image for VIS-0009 before visual coding.
+Acquire a replacement VIS-0004 image meeting the 400-pixel working threshold, then obtain a source-grounded image for VIS-0009 before visual coding.
 
 ## Continuation prompt
 
-> Read `AGENTS.md`, `00_project/active_session.md`, this handoff, `00_project/current_project_state.md`, `00_project/working_protocol.md`, the visual matrix and asset register, then inspect `git status`. Acquire lawful, high-resolution source masters that meet 300 ppi at intended print size. Replace the board-only derivatives for VIS-0004 and VIS-0017 only after registering the new files; then obtain a source-grounded image for VIS-0009.
+> Read `AGENTS.md`, `00_project/active_session.md`, this handoff, `00_project/current_project_state.md`, `00_project/working_protocol.md`, the visual matrix and asset register, then inspect `git status`. Acquire a lawful VIS-0004 source image at least 400 pixels across, register it before replacement, and then obtain a source-grounded image for VIS-0009. Preserve higher-resolution originals where available.

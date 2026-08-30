@@ -46,3 +46,9 @@
 - **Completed:** adopted the 300-ppi-at-intended-print-dimension master-file rule and recorded it in the working protocol and decision log.
 - **Quality finding:** the current 48 × 64 px iMac and 500 × 608 px NYT derivatives are board-only and not print-ready.
 - **Next:** acquire lawful high-resolution masters before any Word/PDF figure use; then continue the Method-image acquisition.
+
+## 2026-08-30 — Revised visual-reference threshold
+
+- **Surface/model:** Codex app; routine governance update; GPT-5.6 Terra, medium reasoning; no subagents.
+- **Decision:** use 400 pixels across at 96 dpi as the minimum working threshold for board and research-reference images; preserve higher-resolution lawful originals when available.
+- **Status:** VIS-0017-REF-01 meets the working threshold; VIS-0004-REF-01 remains a 48 × 64 px board-test image and must be replaced.

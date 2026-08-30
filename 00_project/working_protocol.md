@@ -61,7 +61,8 @@ These labels are removed from final prose only after the underlying evidence is 
 ## Visual-asset quality control
 
 - Preserve the highest-resolution lawful source file available; do not rely on a board thumbnail as the archival master.
-- For a figure that may appear at up to six inches wide in the thesis, retain a master of at least **1,800 pixels on the intended printed dimension** (equivalent to 300 ppi). For smaller printed figures, calculate the minimum as planned inches × 300 ppi.
-- A lower-resolution derivative may be used only as a working-board thumbnail. Label it `board-only / not print-ready`, retain its source URL and do not promote it to a thesis figure without a compliant master or an explicit, documented exception.
+- Use **400 pixels across at 96 dpi** as the minimum working threshold for a board or research-reference image. Preserve a higher-resolution lawful source whenever it is available.
+- A file below this threshold may be retained only as a clearly labelled `board test / replace` reference. Pixel dimensions—not the embedded dpi metadata alone—remain the meaningful measure of image detail.
+- A 400-pixel reference may support a small on-screen or working-board display; final print use still requires review at the intended layout size, together with provenance and rights checks.
 - Record pixel dimensions, master-versus-derivative role, crop/annotation and rights status in the asset register.
 - Before Word/PDF production, verify the rendered size, effective ppi, caption, credit line, provenance and publication permission or institutional basis for every figure.

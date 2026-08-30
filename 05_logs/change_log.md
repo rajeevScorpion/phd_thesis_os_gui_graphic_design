@@ -156,3 +156,14 @@
 ### Deferred
 
 - Replace both working derivatives with lawful, source-grounded high-resolution masters before any Word/PDF thesis build.
+
+## 2026-08-30 - Revised practical visual-reference threshold
+
+### Decision
+
+- Replaced the 300-ppi master-file rule with a minimum working threshold of 400 pixels across at 96 dpi for board and research-reference images. Preserve higher-resolution lawful originals where available.
+
+### Consequences
+
+- `VIS-0017-REF-01` (500 × 608 px) meets the working threshold, although its publication permission remains unresolved.
+- `VIS-0004-REF-01` (48 × 64 px) remains below threshold and is labelled `board test / replace`.

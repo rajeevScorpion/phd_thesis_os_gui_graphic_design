@@ -10,7 +10,7 @@ Record material scope, method, terminology, structure and production decisions h
 | DEC-004 | 2026-08-30 | Use `OS GUI` as the study-object term and `OS UI` only for explicitly broader modalities. | protocol adopted; final wording audit pending | Resolves terminology drift without altering registered wording. | Chapters 1–4; codebook | protocol |
 | DEC-005 | 2026-08-30 | Treat web/interactive evidence as a separate comparator for RQ1.1. | protocol adopted | Preserves RQ1's non-digital emphasis while retaining the accepted subquestion. | methodology; Chapters 3 and 5 | protocol |
 | DEC-006 | 2026-08-30 | Move the long-term operational workspace to a local Codex/VS Code repository and use Excalidraw for the visual board. | adopted | Direct local-file access, version control and fewer board-connector limitations. | repository-wide | Rajeev |
-| DEC-007 | 2026-08-30 | Retain visual masters at 300 ppi for their intended print dimension; treat lower-resolution copies as board-only derivatives. | adopted | Ensures working-board convenience does not compromise thesis-print quality or provenance control. | asset register; visual references; Word/PDF builds | Rajeev |
+| DEC-007 | 2026-08-30 | Use 400 pixels across at 96 dpi as the minimum working threshold for research-board visual references; preserve higher-resolution lawful originals where available. | adopted | A practical threshold for screen-optimised visual research while retaining a final print-size, rights and provenance review. | asset register; visual references; Word/PDF builds | Rajeev |
 
 ## Pending decisions
 
