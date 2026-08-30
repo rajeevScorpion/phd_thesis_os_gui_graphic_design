@@ -75,3 +75,19 @@
 
 - Quarto render/visual inspection pending local Quarto installation.
 - Board restructuring pending Rajeev pausing or closing the board and approval of a specific restructuring sequence.
+
+## 2026-08-30 - Read-only Excalidraw board audit
+
+### Added
+
+- Structural and evidence-control audit at `00_project/board_audit_2026-08-30.md`.
+
+### Observed without board modification
+
+- The board parses as Excalidraw v2 JSON with 129 elements (128 text and one image).
+- It is a long Windows-focused narrative and does not yet implement the planned six-band × five-category comparative-card layout.
+- Several board notes state causal GUI-to-graphic-design relationships without the evidence required by the influence ladder; these remain candidate hypotheses, not findings.
+
+### Deferred
+
+- Board backup and restructuring require Rajeev to close or pause saving the board first.

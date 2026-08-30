@@ -32,12 +32,12 @@ The authoritative working project is moving from ChatGPT Work Mode/FigJam experi
 
 ## Local software still needed
 
-- Quarto is not presently available on `PATH`, so the Book configuration has been statically checked but not rendered. Install Quarto before using `quarto preview` or `quarto render`.
+- Quarto has been installed and the HTML Book has rendered successfully in an administrator PowerShell session. In a pre-existing VS Code terminal, prepend `C:\Program Files\Quarto\bin` to `PATH` or restart VS Code before invoking `quarto`.
 
 ## Immediate priority queue
 
-1. Audit the existing Excalidraw board against the visual-reference matrix and evidence-gap protocol; create a backup before any material rewrite.
-2. Restructure the board into compact time-band and analysis sections without losing existing research.
+1. Obtain Rajeev's confirmation that the Excalidraw board is closed or saving is paused, then create a dated backup before any material rewrite.
+2. Apply the compact time-band restructuring plan recorded in `00_project/board_audit_2026-08-30.md` without losing existing research.
 3. Acquire and register source-grounded visual references for the 30-case matrix; repair weak-source cells first.
 4. Audit the actual completed empirical material and align it with Chapter 4 and Chapter 6.
 5. Ingest the contributing research papers and map them to objectives, questions and chapters.
