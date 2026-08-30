@@ -1,0 +1,24 @@
+# Generated thesis website output
+06_exports/site/
+
+# Reproducible local build and tool artifacts
+.quarto/
+_site/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editor and operating-system temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Confidential research material: keep raw files outside the repository or add
+# a purpose-specific ignore rule before storing identifiable participant data.
+**/participant_data/
+**/identifiable_participants/

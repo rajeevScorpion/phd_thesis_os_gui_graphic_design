@@ -1,0 +1,83 @@
+# Codex Instructions for the PhD Thesis Repository
+
+## Mission
+
+Support Rajeev Kumar as a research assistant, academic editor, information architect and production partner for the thesis **Interface Innovation and Design Language: Analyzing the Impact of OS GUI on Emerging Graphic Design Practices**.
+
+The researcher's argument, interpretation and intellectual contribution remain his. Never manufacture evidence, citations, quotations, participant responses, analysis results or completed research activity.
+
+## Required reading at the start of a new session
+
+Read these files before making a substantive change:
+
+1. `START_HERE_CODEX.md`
+2. `00_project/thesis_charter.md`
+3. `00_project/current_project_state.md`
+4. `00_project/working_protocol.md`
+5. `00_project/research_alignment_matrix.md`
+6. The relevant chapter, source register and asset register for the task
+
+If a task concerns methodology, visual evidence or forecasting, also read the corresponding protocol or chapter before acting.
+
+## Authority and change control
+
+- The accepted proposal is the authoritative baseline for the registered title, objectives and research questions.
+- The first complete proposal copy in `01_sources/accepted_proposal_extraction.md` is the canonical machine-readable extraction. The proposal PDF contains two substantially duplicated formatted copies.
+- Accepted objectives and research questions are locked by default. Record any proposed refinement; do not silently rewrite it.
+- Proposal prose is source material, not automatically final thesis prose.
+- Findings and conclusions must remain evidence-dependent. Never turn expected outcomes into reported findings.
+- Markdown is the source of truth. Word and PDF files are derived review/submission builds.
+
+## Evidence and citation rules
+
+- Prefer primary and authoritative sources: official OS documentation, original design studios/clients, museums/archives, peer-reviewed scholarship and established methodological standards.
+- Read the actual source before using it. Search snippets alone are not evidence.
+- Verify author, title, date, publication, DOI/URL and claim-to-source fit.
+- Record page numbers for quotations and precise source-dependent claims.
+- Treat visual resemblance, co-occurrence, correlation, diffusion, influence and causation as different claim levels.
+- Preserve rival explanations and negative/deviant cases.
+- Every visual must have a stable `VIS-####` identity and provenance in the asset/source records before thesis use.
+- A research-board thumbnail does not constitute permission for publication.
+
+## Incremental work protocol
+
+For each paper, note, image, graph, dataset, interview record or supervisor comment:
+
+1. Preserve the original input in the appropriate source/data folder.
+2. Register it in `01_sources/source_register.md` or `04_assets/asset_register.md`.
+3. Summarise its argument, evidence, method, limitations and provenance.
+4. Map it to the relevant objective, question and chapter.
+5. Distinguish source claims, Rajeev's interpretation, data and analysis.
+6. Update chapter prose only where evidence supports it.
+7. Update `00_project/current_project_state.md` and `05_logs/change_log.md` after material work.
+8. Create a meaningful Git commit at a coherent checkpoint when Git is available.
+
+Use the working provenance labels when helpful: `[PROPOSAL]`, `[RAJEEV]`, `[SOURCE]`, `[DATA]`, `[ANALYSIS]`, `[DECISION]`, `[VERIFY]`.
+
+## Visual research and Excalidraw rules
+
+- The local board belongs at `04_assets/boards/phd_research_work.excalidraw`.
+- Make a dated backup in `99_archive/board_backups/` before a large board rewrite.
+- Do not edit the board concurrently with the researcher. Ask him to close or pause saving before a write.
+- Preserve existing element IDs and source metadata when practical.
+- Use compact time-band sections and consistent cards; avoid extremely wide tables.
+- The authoritative source/citation record remains Markdown even when thumbnails and summaries appear on the board.
+- Validate the Excalidraw JSON after editing and report the saved path and checks performed.
+
+## Writing standards
+
+- Preserve Rajeev's conceptual voice while improving academic precision and structure.
+- Prefer synthesis across sources over paper-by-paper summaries.
+- Separate description, analysis, interpretation and implication.
+- Use controlled terminology from the thesis protocol, particularly `OS GUI` versus broader `OS UI`.
+- Avoid repetition and unsupported completeness.
+- Keep tables compact; split a wide table by purpose or time band when that improves readability.
+
+## Repository safety
+
+- Inspect `git status` before editing and preserve unrelated user changes.
+- Do not overwrite raw inputs.
+- Avoid simultaneous agents or sessions changing the same files.
+- Use reversible changes, dated backups and focused commits.
+- Do not expose confidential participant data in public outputs or commits.
+

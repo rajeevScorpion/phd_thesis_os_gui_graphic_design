@@ -1,0 +1,56 @@
+# Thesis Change Log
+
+## 2026-08-07 - Initial proposal ingestion
+
+### Added
+
+- Accepted proposal source extraction from the first complete copy in the PDF
+- Thesis charter with accepted title, objectives and questions
+- Research alignment matrix
+- Working nine-chapter architecture
+- Incremental writing and provenance protocol
+- Proposal-to-chapter content map
+- Source and asset registers
+- Seed files for Chapters 1-9
+- Reference-audit framework
+
+### Observed without changing
+
+- The PDF contains two substantially duplicated formatted proposal copies.
+- Terminology alternates between OS GUI and OS UI.
+- RQ1's non-digital scope and RQ1.1's inclusion of web need reconciliation.
+- Bidirectional influence conflicts with one simplifying unidirectional assumption.
+- The proposed mixed-method design is broad and requires feasibility decisions.
+- Proposal references require source-by-source verification.
+
+### Decisions
+
+- Use the first complete proposal copy as the canonical machine-readable extraction.
+- Treat the formally accepted objectives and questions as locked by default.
+- Keep Markdown as the working source and generate Word/PDF outputs later.
+- Do not draft findings or conclusions ahead of actual evidence.
+
+## 2026-08-30 - Codex/VS Code migration package
+
+### Added
+
+- Root Codex operating instructions in `AGENTS.md`
+- Complete migration handoff in `START_HERE_CODEX.md`
+- Current project state and research decision log
+- Structured folders for proposal, papers, raw inputs, boards, visual references, datasets, figures, tables, tools, exports and recoverable backups
+- Excalidraw collaboration and backup protocol
+
+### Preserved
+
+- Accepted proposal authority and locked research questions/objectives
+- All existing chapter, source, method, visual-reference and evidence-gap work
+- The distinction between proposal expectations, planned methods and verified findings
+
+### Excluded from research context
+
+- Figma connector and Excalidraw platform troubleshooting details that do not contribute to the thesis
+
+### Migration decision
+
+- Use a local Codex/VS Code repository as the primary operational environment.
+- Use Markdown as durable project memory and Excalidraw as the local visual research board.
