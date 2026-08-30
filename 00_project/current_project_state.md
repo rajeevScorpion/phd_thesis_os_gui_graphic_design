@@ -29,7 +29,7 @@ The authoritative working project is moving from ChatGPT Work Mode/FigJam experi
 ## Local inputs verified
 
 - `01_sources/accepted_proposal/accepted_proposal_os_gui_graphic_design.pdf` is present (515,990 bytes).
-- `04_assets/boards/phd_research_work.excalidraw` is present, parses as Excalidraw JSON and contains 14 elements representing six time bands and all 30 `VIS` planning records. The pre-rebuild 129-element board is preserved in the dated archive backup.
+- `04_assets/boards/phd_research_work.excalidraw` is present, parses as Excalidraw JSON and contains 18 elements representing six time bands, all 30 `VIS` planning records and two embedded registered thumbnails. Both pre-rebuild and pre-thumbnail backups are preserved.
 
 ## Local software still needed
 
@@ -37,7 +37,7 @@ The authoritative working project is moving from ChatGPT Work Mode/FigJam experi
 
 ## Immediate priority queue
 
-1. After Rajeev closes or pauses the board, add the two registered reference thumbnails to VIS-0004 and VIS-0017 without changing their evidence status.
+1. Review the two inserted board thumbnails, ensuring their source and rights labels remain readable; refine card hierarchy only if Rajeev requests it.
 2. Acquire a source-grounded image for VIS-0009, then continue repairing weak-source cells and registering visual references.
 3. Audit the actual completed empirical material and align it with Chapter 4 and Chapter 6.
 4. Ingest the contributing research papers and map them to objectives, questions and chapters.

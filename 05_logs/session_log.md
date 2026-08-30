@@ -31,3 +31,11 @@
 - **Completed:** source review, lawful download and visual inspection of one museum image for VIS-0004 and one magCulture reference image for VIS-0017; provenance, rights and hashes registered. Confirmed Method Hand Soap as 2003 from Karim Rashid's official index.
 - **Research safeguards:** the museum image is contextual only, not proof of retail packaging; the magCulture image remains private research reference pending rights; the NYT primary source remains unverified in this session.
 - **Next:** await board-close confirmation to insert the two registered thumbnails, then acquire a source-grounded Method image.
+
+## 2026-08-30 — Registered thumbnail insertion
+
+- **Surface/model:** Codex app; analytical task; GPT-5.6 Terra, medium reasoning; no subagents.
+- **Completed:** added the registered VIS-0004 and VIS-0017 JPEGs as embedded Excalidraw images with source/rights-status labels.
+- **Validation:** live board is valid Excalidraw v2 JSON with 18 elements, two image elements and two embedded files; a valid 14-element pre-thumbnail backup is preserved.
+- **Research safeguards:** image insertion does not upgrade either case's evidence status or publication permission.
+- **Next:** review the board, then obtain a source-grounded image for VIS-0009.

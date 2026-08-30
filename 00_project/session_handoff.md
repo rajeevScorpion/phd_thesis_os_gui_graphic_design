@@ -11,7 +11,7 @@ git_commit: 971e606c34717ea93d60a7a739840af4c5c1a185
 
 ## Task completed
 
-Completed an initial source-grounded visual-reference acquisition pass after rebuilding the Excalidraw board.
+Inserted the initial registered visual-reference thumbnails into the Excalidraw board after Rajeev confirmed it was closed.
 
 ## Work summary
 
@@ -28,10 +28,12 @@ Completed an initial source-grounded visual-reference acquisition pass after reb
 - Rebuilt the board as six compact time bands containing all 30 registered candidate cases, controlled evidence language and explicit rival explanations.
 - Researched, downloaded and visually inspected two source-grounded reference images for VIS-0004 and VIS-0017; registered their provenance, rights and hashes.
 - Confirmed the Method Hand Soap case as a 2003 Method Home USA project from Karim Rashid's official packaging index; image acquisition remains pending.
+- Embedded the registered VIS-0004 and VIS-0017 thumbnails in the live board, with their source/rights-status labels retained.
+- Created and validated a pre-thumbnail backup before changing the board.
 
 ## Files created or changed
 
-`04_assets/boards/phd_research_work.excalidraw`; `99_archive/board_backups/phd_research_work_2026-08-30_pre_rebuild.excalidraw`; `04_assets/asset_register.md`; `00_project/active_session.md`; `00_project/current_project_state.md`; `00_project/session_handoff.md`; `05_logs/change_log.md`; `05_logs/session_log.md`.
+`04_assets/boards/phd_research_work.excalidraw`; `99_archive/board_backups/phd_research_work_2026-08-30_pre_rebuild.excalidraw`; `99_archive/board_backups/phd_research_work_2026-08-30_pre_thumbnails.excalidraw`; `04_assets/asset_register.md`; `00_project/active_session.md`; `00_project/current_project_state.md`; `00_project/session_handoff.md`; `05_logs/change_log.md`; `05_logs/session_log.md`.
 
 ## Research decisions and sources
 
@@ -42,6 +44,7 @@ No accepted research objective, question, chapter claim, evidence status or sour
 - Rebuilt board JSON parsed successfully with 14 elements and all 30 `VIS-####` records.
 - Original board backup JSON parsed successfully with 129 preserved elements.
 - Downloaded reference images visually inspected and SHA-256 hashes recorded.
+- Live board validates with 18 elements, two image elements and two embedded files; the pre-thumbnail backup validates with 14 elements.
 - Repository inventory confirms the proposal PDF, board and all nine chapters exist.
 - Quarto Book rendered successfully after local installation. A terminal opened before installation may need its `PATH` refreshed.
 - Git baseline and workflow checkpoint commits completed.
@@ -49,14 +52,14 @@ No accepted research objective, question, chapter claim, evidence status or sour
 ## Unresolved issues
 
 - No thumbnails or additional visual assets are yet present; all image acquisition must be source- and rights-controlled.
-- Close or pause Excalidraw saving before thumbnail insertion for VIS-0004 and VIS-0017.
+- Acquire a source-grounded VIS-0009 image before visual coding; the official project index alone is not an image record.
 - Audit the actual empirical records before changing Chapters 4, 6 or 7 from protocol/placeholder status.
 - Add a verified bibliography and university citation/formatting requirements before submission-format builds.
 
 ## Exact next recommended task
 
-After Rajeev confirms the board is closed or saving is paused, add the two already registered thumbnails to VIS-0004 and VIS-0017. Then acquire a source-grounded image for VIS-0009.
+Review the inserted board thumbnails, then acquire a source-grounded image for VIS-0009 before visual coding.
 
 ## Continuation prompt
 
-> Read `AGENTS.md`, `00_project/active_session.md`, this handoff, `00_project/current_project_state.md`, the visual matrix and asset register, then inspect `git status`. If Rajeev confirms the board is closed or saving is paused, add the registered VIS-0004 and VIS-0017 reference images to the board with their IDs, source and rights-status text. Preserve originals and do not treat visual resemblance as evidence of influence.
+> Read `AGENTS.md`, `00_project/active_session.md`, this handoff, `00_project/current_project_state.md`, the visual matrix and asset register, then inspect `git status`. Review the two embedded board references. Next, acquire and register a source-grounded image for VIS-0009; preserve originals, rights/provenance and uncertainty, and do not treat visual resemblance as evidence of influence.

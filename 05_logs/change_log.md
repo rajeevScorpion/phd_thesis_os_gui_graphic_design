@@ -126,3 +126,19 @@
 ### Deferred
 
 - Excalidraw thumbnail insertion awaits Rajeev closing or pausing the board again.
+
+## 2026-08-30 - Registered thumbnail insertion
+
+### Changed
+
+- Embedded `VIS-0004-REF-01` and `VIS-0017-REF-01` in the live Excalidraw board with visible ID and rights-status labels.
+
+### Preserved
+
+- Pre-thumbnail board backup at `99_archive/board_backups/phd_research_work_2026-08-30_pre_thumbnails.excalidraw`.
+- The existing asset-register distinction: the museum iMac image is contextual rather than a retail-package image, and the magCulture image remains a private research reference pending permission review.
+
+### Validation
+
+- Live board parses as Excalidraw v2 JSON with 18 elements, two image elements and two embedded image files.
+- Pre-thumbnail backup parses as Excalidraw v2 JSON with 14 elements.
