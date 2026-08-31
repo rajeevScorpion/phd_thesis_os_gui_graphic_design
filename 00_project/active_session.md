@@ -1,11 +1,11 @@
 ---
 active: false
-session_id: codex-app-2026-08-31-gui-mechanism-sourcing
+session_id: codex-app-2026-08-31-150-corpus-batch-01
 surface: codex-app
 model: gpt-5.6-terra
 reasoning_effort: medium
-task: Prioritise and source visual artefacts with documented OS-GUI influence mechanisms
-started_at: 2026-08-31T10:45:00+05:30
+task: Build the 150-artefact visual corpus in source-grounded, mechanism-led acquisition batches
+started_at: 2026-08-31T11:20:00+05:30
 files_expected_to_change:
   - 01_sources/cross_domain_visual_reference_matrix.md
   - 01_sources/visual_corpus_sampling_frame.md
@@ -18,11 +18,11 @@ files_expected_to_change:
   - 00_project/session_handoff.md
   - 05_logs/change_log.md
   - 05_logs/session_log.md
-last_updated: 2026-08-31T11:10:00+05:30
+last_updated: 2026-08-31T11:45:00+05:30
 ---
 
 # Active session
 
-This OS-GUI mechanism-sourcing checkpoint is complete. The board remains
-untouched; consult the handoff before editing the matrix, source register, asset
-register, visual ledger or Excalidraw board.
+The 150-artefact batch framework and Batch 01 start checkpoint are complete.
+The board remains untouched; consult the handoff before editing the matrix,
+source register, asset register, visual ledger or Excalidraw board.

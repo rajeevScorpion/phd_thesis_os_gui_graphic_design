@@ -80,6 +80,13 @@
 - **Research safeguards:** case is bounded to an intra-Microsoft pathway. It provides mechanism evidence, but it is not a claim of unrelated cross-sector diffusion.
 - **Next:** search for external campaigns, packaging and environmental systems with direct GUI/system references; preserve negative cases and distinguish desktop OS from mobile/platform interface evidence.
 
+## 2026-08-31 - 150-artefact batch-acquisition start
+
+- **Surface/model:** Codex app; analytical visual-research task; GPT-5.6 Terra, medium reasoning; no subagents.
+- **Completed:** created a batch tracker and completion definition for the requested 150-image corpus; opened the first mechanism-led batch.
+- **Research safeguards:** a stored image alone does not count. Every completed case needs direct-source review, a validated visual file, provenance/rights status, visual coding, evidence level and a rival explanation.
+- **Next:** continue Batch 01 with source-grounded OS-GUI mechanism cases, then progress through the queued category and India-origin coverage batches.
+
 ## 2026-08-30 — Revised visual-reference threshold
 
 - **Surface/model:** Codex app; routine governance update; GPT-5.6 Terra, medium reasoning; no subagents.

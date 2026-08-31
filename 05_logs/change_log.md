@@ -243,6 +243,17 @@
 
 - The case reaches level 4 only for its documented intra-ecosystem Metro-UI-to-brand pathway. It does not establish external graphic-design diffusion or a general causal effect.
 
+## 2026-08-31 - 150-artefact batch-acquisition start
+
+### Added
+
+- Created `04_assets/visual_references/corpus_batch_tracker.md` to govern source, file, coding and evidence-control checks across the requested 150-artefact corpus.
+
+### Research control
+
+- Each batch is approximately ten cases, but only fully registered, inspected and preliminarily coded artefacts count toward the audit total.
+- An official Windows XP campaign page was read while screening the first mechanism batch, but its linked legacy image endpoint returned 404. The candidate was not registered, coded or counted rather than being filled with an unsourced substitute.
+
 ## 2026-08-30 - First source-screened acquisition after audit
 
 ### Added
