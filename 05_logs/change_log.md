@@ -188,6 +188,18 @@
 
 - Acquire lawful, adequate-resolution references from the source-grounded subset and resolve the listed failed/incomplete source records before final corpus selection.
 
+## 2026-08-30 - First source-screened acquisition after audit
+
+### Added
+
+- Downloaded and visually checked `VIS-0023-REF-01`, Spotify Engineering's feature image for its 2019 Wrapped implementation account.
+- Registered provenance, private-research rights status, 753 x 363 px at 96 dpi dimensions and SHA-256 hash in the asset register and visual ledger.
+
+### Not added
+
+- The attempted Pentagram Mastercard image download was rejected by the source CDN. No substitute was used.
+- The newly registered Spotify file has not been inserted into the Excalidraw board; a closed-board confirmation and a backup remain required first.
+
 ## 2026-08-30 - Revised practical visual-reference threshold
 
 ### Decision
