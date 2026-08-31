@@ -27,6 +27,7 @@ Completed a source-screening audit of the 30 visual candidates and registered th
 - Backed up the board at `99_archive/board_backups/phd_research_work_2026-08-31_pre_150_sampling_update.excalidraw`, then updated only its orientation text. The board validates as Excalidraw v2 with 18 elements and two embedded files.
 - Added the first inspected visual-code record, `VIS-0023`, to `04_assets/visual_references/visual_coding_register.md`. It is provisional and distinguishes source claims from analysis.
 - Began India-origin candidate screening: `VIS-0031` Aadhaar identity and `VIS-0032` VDC vegan-dairy packaging. Both are portfolio-sourced candidates awaiting independent corroboration, image acquisition and coding.
+- Acquired, visually inspected and provisionally coded `VIS-0033` (ELLE India cover, 600 x 750 px) and `VIS-0034` (2gtherments wayfinding system, 1400 x 8718 px). Their portfolio provenance, rights and implementation records remain unresolved, so both are marked level-0 resemblance rather than evidence of GUI influence.
 
 ## Task completed
 

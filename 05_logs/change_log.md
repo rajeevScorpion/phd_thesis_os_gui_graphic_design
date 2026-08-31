@@ -216,6 +216,19 @@
 
 - Both candidates remain uncoded and image-unacquired. Portfolio attribution is recorded as such; neither record independently verifies commercial status, final authorship or reuse permission.
 
+## 2026-08-31 - India-origin editorial and wayfinding acquisition
+
+### Added
+
+- Registered source records `SRC-0024` and `SRC-0025`, then acquired and visually inspected source-grounded research derivatives for VIS-0033 (ELLE India editorial cover) and VIS-0034 (2gtherments wayfinding).
+- Recorded dimensions, SHA-256 hashes, provenance limits and private-research rights status in the asset register and visual ledger.
+- Added provisional visual-code entries for both cases. The codes distinguish source, visible form, GUI comparison and rival explanation.
+
+### Evidence control
+
+- Both sources are designer portfolios. Their client/implementation details, attribution and publication permissions need independent corroboration before final-corpus inclusion.
+- Both analyses remain evidence-ladder level 0 (formal resemblance only); no GUI influence is claimed.
+
 ## 2026-08-30 - First source-screened acquisition after audit
 
 ### Added

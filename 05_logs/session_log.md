@@ -64,6 +64,14 @@
 - **Git:** `f62c555` (sampling frame) and `f7f4c7e` (first India candidates).
 - **Next:** fill India-origin cells through direct-source review, then acquire and code only registered source-grounded visuals; request board-close confirmation before future thumbnail insertion.
 
+## 2026-08-31 - India-origin editorial and wayfinding evidence checkpoint
+
+- **Surface/model:** Codex app; analytical visual-research task; GPT-5.6 Terra, medium reasoning; no subagents.
+- **Completed:** direct-source review, derivative acquisition and visual inspection for VIS-0033 (ELLE India cover) and VIS-0034 (2gtherments wayfinding); source, asset, ledger and provisional code records updated.
+- **Validation:** assets meet the 400-pixel working threshold; SHA-256 values and source URLs are registered. The board was not edited.
+- **Research safeguards:** both are portfolio sources with rights and corroboration unresolved; codes are level-0 resemblance analysis, not influence findings or final-corpus inclusions.
+- **Next:** obtain stronger India-origin evidence across early time bands and the campaign/packaging positions, while auditing the 30 seed anchors.
+
 ## 2026-08-30 — Revised visual-reference threshold
 
 - **Surface/model:** Codex app; routine governance update; GPT-5.6 Terra, medium reasoning; no subagents.
