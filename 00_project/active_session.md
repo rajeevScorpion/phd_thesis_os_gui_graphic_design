@@ -1,5 +1,5 @@
 ---
-active: true
+active: false
 session_id: codex-app-2026-08-30-workflow-book
 surface: codex-app
 model: gpt-5.6-terra
@@ -16,10 +16,11 @@ files_expected_to_change:
   - 00_project/session_handoff.md
   - 05_logs/change_log.md
   - 05_logs/session_log.md
-last_updated: 2026-08-30T04:15:00+05:30
+last_updated: 2026-08-30T05:30:00+05:30
 ---
 
 # Active session
 
-Visual-evidence acquisition is in progress. Do not start an overlapping write
-session in the matrix, source register, asset register or visual ledger.
+Visual-evidence source-screening checkpoint completed. The acquisition workstream
+remains incomplete; consult the handoff before resuming edits in the matrix,
+source register, asset register or visual ledger.

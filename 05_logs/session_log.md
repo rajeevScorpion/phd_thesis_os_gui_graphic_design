@@ -47,6 +47,14 @@
 - **Quality finding:** the current 48 × 64 px iMac and 500 × 608 px NYT derivatives are board-only and not print-ready.
 - **Next:** acquire lawful high-resolution masters before any Word/PDF figure use; then continue the Method-image acquisition.
 
+## 2026-08-30 - Thirty-case visual source-screening checkpoint
+
+- **Surface/model:** Codex app; analytical task; GPT-5.6 Terra, medium reasoning; no subagents.
+- **Completed:** direct-source screening of all 30 visual candidates; case-level provenance/risk entries in the visual ledger; fourteen new registered sources; one verified 753 x 363 px Spotify Engineering research image registered and visually checked.
+- **Research safeguards:** source readability, image availability, working resolution, publication permission and influence evidence remain separate gates. Failed or incomplete sources remain labelled pending.
+- **Git:** `094afcb` (source-screening audit) and `137bee5` (Spotify reference).
+- **Next:** acquire images for the source-grounded shortlist, resolve listed inaccessible source pages and request board-close confirmation before any new board insertion.
+
 ## 2026-08-30 — Revised visual-reference threshold
 
 - **Surface/model:** Codex app; routine governance update; GPT-5.6 Terra, medium reasoning; no subagents.

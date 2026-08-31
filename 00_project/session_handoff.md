@@ -9,6 +9,17 @@ git_commit: 971e606c34717ea93d60a7a739840af4c5c1a185
 
 # Session handoff
 
+## Checkpoint completed
+
+Completed a source-screening audit of the 30 visual candidates and registered the first adequate-resolution asset after that audit. The visual-acquisition workstream itself remains incomplete.
+
+## Latest visual-evidence progress
+
+- Screened all 30 candidate source links in `04_assets/visual_references/visual_ledger.md`, recording actual source reads, unavailable records, date/attribution discrepancies, and acquisition status case by case.
+- Registered fourteen read external sources as `SRC-0008` through `SRC-0021`.
+- Added `VIS-0023-REF-01`, a 753 x 363 px at 96 dpi Spotify Engineering feature image, as a private research reference. The image was visually inspected and hashed; publication permission remains unresolved.
+- The live Excalidraw board was not changed. The next insertion requires Rajeev to close the board and a dated backup first.
+
 ## Task completed
 
 Revised the visual-reference quality threshold to a practical working standard.
