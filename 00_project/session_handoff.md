@@ -34,6 +34,7 @@ Completed a source-screening audit of the 30 visual candidates and registered th
 - Batch 01 has added VIS-0037, the Windows 10 launch poster. This is intentionally retained as a source-grounded co-occurrence/control case rather than a GUI-influence case. A Microsoft 2005 campaign PDF has also been preserved as a raw source but remains uninspected because PDF rendering is unavailable locally.
 - Batch 01 next added VIS-0038, Android's 2023 visual-identity refresh. The official Google source expressly connects its visual system to Material Design; its 1300 x 733 px primary image has been inspected and coded as level-4 same-ecosystem mechanism evidence only. An IIT Gandhinagar wayfinding-process report was preserved as an India-origin source lead, but must be visually rendered before any VIS allocation or coding.
 - VIS-0039 is now a fully registered India-origin platform-to-campaign case from Itu Chaudhuri Design's Sip identity. Its 2560 x 1600 px OOH visual is inspected and level 2: the studio documents a common app/physical identity system, but offers no OS-GUI causal claim.
+- Rajeev requested that the active 30-additional-image run prioritise recognisable brands and popular-media artefacts over lower-impact studio examples. `corpus_batch_tracker.md` now records that control. VIS-0040 (Raylo), VIS-0041 (Editorji digital bridge) and VIS-0042 (Google 2015 identity) are recorded; the next search should target high-cultural-reach international and India-origin cases under that criterion.
 
 ## Task completed
 

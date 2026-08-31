@@ -18,10 +18,11 @@ files_expected_to_change:
   - 00_project/session_handoff.md
   - 05_logs/change_log.md
   - 05_logs/session_log.md
-last_updated: 2026-08-31T12:52:00+05:30
+last_updated: 2026-08-31T13:28:00+05:30
 ---
 
 # Active session
 
-Batch 01 of the 150-artefact corpus is active. Continue source-grounded,
-mechanism-led acquisition and coding; the board remains untouched.
+The 30-additional-image acquisition goal is active. Prioritise recognisable brands
+and popular-media artefacts with documented OS-GUI/platform/interface mechanisms;
+retain smaller studio cases only as labelled comparators. The board remains untouched.

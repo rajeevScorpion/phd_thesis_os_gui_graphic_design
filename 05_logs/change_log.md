@@ -299,6 +299,16 @@
 
 - The studio documents common app, screen, packaging, OOH and delivery applications. The code is level 2 for an India-origin cross-channel platform pathway only: the source makes no OS-GUI causal claim, and brand strategy, category conventions and billboard legibility remain rival explanations.
 
+## 2026-08-31 - High-recognition acquisition-priority control
+
+### Decision
+
+- The active 30-additional-image acquisition run now prioritises recognisable brands and culturally consequential popular-media artefacts with direct OS-GUI, platform or interface-to-graphic-system documentation. Smaller studio cases remain labelled comparators and cannot replace high-value evidence.
+
+### Added
+
+- Registered and coded VIS-0040 (Raylo app/UI-to-packaging), VIS-0041 (Editorji application-identity bridge) and VIS-0042 (Google's Material-era identity redesign).
+
 ## 2026-08-30 - First source-screened acquisition after audit
 
 ### Added

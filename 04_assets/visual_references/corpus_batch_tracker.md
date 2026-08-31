@@ -13,14 +13,14 @@ A case counts toward the working corpus only after it has a `VIS-####` ID, a dir
 
 ## Batch strategy
 
-The corpus is built in manageable batches of approximately ten cases. This prevents numerical targets from weakening provenance or evidence control. The first batches deliberately over-sample documented mechanism cases so that the influence argument is not dependent on resemblance. The final coverage audit, not this sequence, determines whether all 30 sampling cells meet their quota.
+The corpus is built in manageable batches of approximately ten cases. This prevents numerical targets from weakening provenance or evidence control. The first batches deliberately over-sample documented mechanism cases so that the influence argument is not dependent on resemblance. Within each batch, prioritise recognisable brands and culturally consequential popular-media artefacts where a primary or otherwise direct source documents the OS-GUI/platform/interface-to-graphic-system pathway. Smaller studio cases are retained only as clearly labelled comparators and cannot substitute for this high-value evidence. The final coverage audit, not this sequence, determines whether all 30 sampling cells meet their quota.
 
 | Batch | Focus | Targeted evidence mix | Status | Count completed |
 |---|---|---|---|---:|
-| 01 | OS-GUI-to-brand and system-boundary mechanism cases | Primary/studio sources plus contemporaneous designer statements | In progress | 5 |
-| 02 | OS-GUI-to-campaign and platform-to-campaign mechanisms | Client/agency/engineering documentation | Queued | 0 |
+| 01 | OS-GUI-to-brand and system-boundary mechanism cases | Primary/studio sources plus contemporaneous designer statements | In progress | 2 |
+| 02 | OS-GUI-to-campaign and platform-to-campaign mechanisms | Client/agency/engineering documentation | In progress | 3 |
 | 03 | Environmental graphics and wayfinding mechanisms | Information-design, accessibility and interaction/wayfinding documentation | Queued | 0 |
-| 04 | Packaging and screen/product-system mechanisms | Client/studio/award documentation; retain physical-product rivals | Queued | 0 |
+| 04 | Packaging and screen/product-system mechanisms | Client/studio/award documentation; retain physical-product rivals | In progress | 2 |
 | 05-10 | India-origin coverage across the six time bands | Two India-origin cases per cell where defensible; identify archival gaps honestly | Queued | 0 |
 | 11-13 | International paired cases | Two international cases per cell, selected as comparators rather than trend illustrations | Queued | 0 |
 | 14-15 | Comparative/deviant cases and audit repairs | Documented non-GUI lineages, counterexamples and incomplete-cell repairs | Queued | 0 |
@@ -29,7 +29,7 @@ The corpus is built in manageable batches of approximately ten cases. This preve
 
 | Status | Count | Notes |
 |---|---:|---|
-| Stored, inspected and preliminarily coded | 8 | VIS-0023, VIS-0033, VIS-0034, VIS-0035, VIS-0036, VIS-0037, VIS-0038 and VIS-0039. VIS-0035 and VIS-0038 are level-4 same-ecosystem OS/design-language-to-brand cases; VIS-0036 is level 3 for a bounded system-to-packaging pathway; VIS-0039 is an India-origin level-2 documented platform-to-campaign pathway; VIS-0037 is a level-1 campaign control and VIS-0023 is a level-3 platform-to-campaign case, not OS-specific. |
+| Stored, inspected and preliminarily coded | 10 | VIS-0023, VIS-0033, VIS-0034, VIS-0035, VIS-0036, VIS-0037, VIS-0038, VIS-0039, VIS-0040 and VIS-0041. VIS-0035 and VIS-0038 are level-4 same-ecosystem OS/design-language-to-brand cases; VIS-0036 and VIS-0040 are level-3 bounded system-to-packaging pathways; VIS-0039 is an India-origin level-2 platform-to-campaign pathway; VIS-0041 is a digital-bridge mechanism/control, not a non-digital corpus case; VIS-0037 is a level-1 campaign control and VIS-0023 is a level-3 platform-to-campaign case, not OS-specific. |
 | Candidate/source-screened but not yet coded from an inspected asset | 32 | Includes the original 30 seed cases plus VIS-0031 and VIS-0032; source quality varies and these are not corpus-complete. |
 | Target | 150 | Final `n` remains the audited number, not a quota-filled claim. |
 
