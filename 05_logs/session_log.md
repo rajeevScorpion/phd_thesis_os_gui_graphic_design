@@ -72,6 +72,14 @@
 - **Research safeguards:** both are portfolio sources with rights and corroboration unresolved; codes are level-0 resemblance analysis, not influence findings or final-corpus inclusions.
 - **Next:** obtain stronger India-origin evidence across early time bands and the campaign/packaging positions, while auditing the 30 seed anchors.
 
+## 2026-08-31 - OS-GUI mechanism sourcing checkpoint
+
+- **Surface/model:** Codex app; analytical visual-research task; GPT-5.6 Terra, medium reasoning; no subagents.
+- **Completed:** recalibrated corpus acquisition toward explicit OS-GUI mechanisms; read, registered, acquired and coded VIS-0035 (Windows 8 identity/supporting brand materials).
+- **Validation:** registered source records state a Metro UI-to-brand relationship; the 1280 x 710 px research asset was visually inspected and hashed.
+- **Research safeguards:** case is bounded to an intra-Microsoft pathway. It provides mechanism evidence, but it is not a claim of unrelated cross-sector diffusion.
+- **Next:** search for external campaigns, packaging and environmental systems with direct GUI/system references; preserve negative cases and distinguish desktop OS from mobile/platform interface evidence.
+
 ## 2026-08-30 — Revised visual-reference threshold
 
 - **Surface/model:** Codex app; routine governance update; GPT-5.6 Terra, medium reasoning; no subagents.

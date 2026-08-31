@@ -229,6 +229,20 @@
 - Both sources are designer portfolios. Their client/implementation details, attribution and publication permissions need independent corroboration before final-corpus inclusion.
 - Both analyses remain evidence-ladder level 0 (formal resemblance only); no GUI influence is claimed.
 
+## 2026-08-31 - Mechanism-led visual acquisition pivot
+
+### Decision implemented
+
+- Added a mechanism-rich selection priority to the 150-artefact sampling frame: direct designer/client/system documentation is preferred for the synthesis core, while resemblance cases remain controlled comparators.
+
+### Added
+
+- Registered and inspected VIS-0035, the Windows 8 identity and supporting-brand-materials case, with a working-resolution asset and two read sources.
+
+### Evidence control
+
+- The case reaches level 4 only for its documented intra-ecosystem Metro-UI-to-brand pathway. It does not establish external graphic-design diffusion or a general causal effect.
+
 ## 2026-08-30 - First source-screened acquisition after audit
 
 ### Added

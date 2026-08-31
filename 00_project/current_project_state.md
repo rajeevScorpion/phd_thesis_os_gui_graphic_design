@@ -36,6 +36,7 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 - `01_sources/visual_corpus_sampling_frame.md` is the operational sampling record. The Excalidraw board orientation now points to it; a dated pre-update backup is preserved.
 - India-origin candidate screening began with VIS-0031 (Aadhaar identity) and VIS-0032 (VDC packaging), both portfolio-sourced and still awaiting independent corroboration.
 - Two further India-origin cases now have inspected, working-resolution research assets and provisional visual codes: VIS-0033 (ELLE India cover, editorial/print) and VIS-0034 (2gtherments wayfinding, environmental graphics). Both remain portfolio-sourced, rights-unresolved and evidence-ladder level 0; they are not final-corpus inclusions or GUI-influence findings.
+- Visual acquisition is now mechanism-led: the sampling frame prioritises contemporaneous documentation that can reach evidence-ladder level 3 or above. VIS-0035 is the first such mechanism-rich case, documenting the Windows 8 Metro UI-to-supporting-brand-materials pathway within Microsoft; it is deliberately bounded as an intra-ecosystem case.
 
 ## Active migration decision
 

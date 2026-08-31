@@ -32,6 +32,7 @@ The allocation guarantees at least 60 India-origin and 60 international cases. T
 4. The fifth position is not a convenience slot. Its selection rationale must be one of: documented digital/system pathway; documented non-GUI lineage; historical contrast; counterexample; or evidence-gap repair.
 5. Each case requires a direct source or an explicitly recorded source failure, a stable `VIS-####` ID, date certainty, source quality, visual legibility, provenance/rights status, and completed preliminary visual-code fields before it enters the coded corpus.
 6. No ID is preallocated to an unresearched case. Register `VIS-0031` onward only as candidates are actually identified and logged.
+7. Within each stratum, prioritise a mechanism-rich sub-sample: contemporaneous briefs, designer interviews, client/studio documentation, design-system guidance, tool/template records, or practitioner testimony that can place a case at evidence-ladder level 3 or above. Level-0/1 resemblance cases remain necessary comparators, but cannot carry the thesis's influence argument.
 
 ## Cell map and existing anchors
 

@@ -28,6 +28,7 @@ Completed a source-screening audit of the 30 visual candidates and registered th
 - Added the first inspected visual-code record, `VIS-0023`, to `04_assets/visual_references/visual_coding_register.md`. It is provisional and distinguishes source claims from analysis.
 - Began India-origin candidate screening: `VIS-0031` Aadhaar identity and `VIS-0032` VDC vegan-dairy packaging. Both are portfolio-sourced candidates awaiting independent corroboration, image acquisition and coding.
 - Acquired, visually inspected and provisionally coded `VIS-0033` (ELLE India cover, 600 x 750 px) and `VIS-0034` (2gtherments wayfinding system, 1400 x 8718 px). Their portfolio provenance, rights and implementation records remain unresolved, so both are marked level-0 resemblance rather than evidence of GUI influence.
+- Shifted the selection priority to mechanism-rich cases and added VIS-0035, a 2012 Windows 8 identity/supporting-brand-materials case. A Pentagram collaborator explicitly connects the materials to Metro UI, corroborated by Paula Scher's contemporaneous account. It is coded level 4 only for the bounded, intra-Microsoft OS-GUI-to-brand pathway.
 
 ## Task completed
 
