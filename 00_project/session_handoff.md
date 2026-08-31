@@ -20,6 +20,14 @@ Completed a source-screening audit of the 30 visual candidates and registered th
 - Added `VIS-0023-REF-01`, a 753 x 363 px at 96 dpi Spotify Engineering feature image, as a private research reference. The image was visually inspected and hashed; publication permission remains unresolved.
 - The live Excalidraw board was not changed. The next insertion requires Rajeev to close the board and a dated backup first.
 
+## Latest corpus-expansion progress
+
+- Rajeev approved a 150-artefact target: six time bands x five non-digital categories x five cases per cell, allocated as India-origin 2, international 2 and comparative/deviant 1.
+- Added `01_sources/visual_corpus_sampling_frame.md`; updated the evidence protocol and decision log as `DEC-008` without changing accepted objectives/questions.
+- Backed up the board at `99_archive/board_backups/phd_research_work_2026-08-31_pre_150_sampling_update.excalidraw`, then updated only its orientation text. The board validates as Excalidraw v2 with 18 elements and two embedded files.
+- Added the first inspected visual-code record, `VIS-0023`, to `04_assets/visual_references/visual_coding_register.md`. It is provisional and distinguishes source claims from analysis.
+- Began India-origin candidate screening: `VIS-0031` Aadhaar identity and `VIS-0032` VDC vegan-dairy packaging. Both are portfolio-sourced candidates awaiting independent corroboration, image acquisition and coding.
+
 ## Task completed
 
 Revised the visual-reference quality threshold to a practical working standard.

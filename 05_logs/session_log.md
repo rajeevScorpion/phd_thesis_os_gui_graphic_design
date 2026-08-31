@@ -55,6 +55,15 @@
 - **Git:** `094afcb` (source-screening audit) and `137bee5` (Spotify reference).
 - **Next:** acquire images for the source-grounded shortlist, resolve listed inaccessible source pages and request board-close confirmation before any new board insertion.
 
+## 2026-08-31 - 150-artefact sampling-frame and India-candidate checkpoint
+
+- **Surface/model:** Codex app; high-stakes methodological planning; GPT-5.6 Terra, medium reasoning; no subagents.
+- **Completed:** recorded Rajeev's 150-artefact sample frame; created the per-cell regional/comparative allocation and acquisition/coding gates; updated the live Excalidraw orientation after a dated backup and JSON validation.
+- **Coding:** created the provisional visual coding register and entered VIS-0023 from its registered, inspected Spotify source image. No uninspected case was coded.
+- **India-origin work:** screened and registered VIS-0031 (Aadhaar) and VIS-0032 (VDC packaging), retaining their portfolio-only provenance limits.
+- **Git:** `f62c555` (sampling frame) and `f7f4c7e` (first India candidates).
+- **Next:** fill India-origin cells through direct-source review, then acquire and code only registered source-grounded visuals; request board-close confirmation before future thumbnail insertion.
+
 ## 2026-08-30 — Revised visual-reference threshold
 
 - **Surface/model:** Codex app; routine governance update; GPT-5.6 Terra, medium reasoning; no subagents.

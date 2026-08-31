@@ -1,5 +1,5 @@
 ---
-active: true
+active: false
 session_id: codex-app-2026-08-30-workflow-book
 surface: codex-app
 model: gpt-5.6-terra
@@ -18,11 +18,12 @@ files_expected_to_change:
   - 00_project/session_handoff.md
   - 05_logs/change_log.md
   - 05_logs/session_log.md
-last_updated: 2026-08-31T09:00:00+05:30
+last_updated: 2026-08-31T10:00:00+05:30
 ---
 
 # Active session
 
-The 150-artifact sampling-frame revision is in progress. Do not start an
-overlapping write session in the matrix, source register, asset register, visual
-ledger or Excalidraw board.
+The 150-artifact sampling-frame and first India-origin candidate checkpoint are
+complete. The acquisition and coding workstream remains incomplete; consult the
+handoff before editing the matrix, source register, asset register, visual ledger
+or Excalidraw board.
