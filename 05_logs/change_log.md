@@ -157,6 +157,21 @@
 
 - Replace both working derivatives with lawful, source-grounded high-resolution masters before any Word/PDF thesis build.
 
+## 2026-08-30 - Visual-evidence ledger and first source-review batch
+
+### Added
+
+- `04_assets/visual_references/visual_ledger.md` as the incremental operational record for case-level source review, image acquisition, dimensions and rights status.
+
+### Verified without overclaiming
+
+- Direct source pages read for VIS-0002 (WIRED), VIS-0003 (Ashmolean) and VIS-0005 (Dotdash); their ledger entries retain the candidate/evidence-ladder safeguards.
+- The Landor page for VIS-0001 timed out and is recorded as unreviewed rather than inferred from a search result.
+
+### Remaining work
+
+- Directly review and acquire/register lawful visual references for VIS-0006–VIS-0030; do not label this visual-evidence workstream complete before that audit.
+
 ## 2026-08-30 - Revised practical visual-reference threshold
 
 ### Decision

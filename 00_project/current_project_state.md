@@ -22,6 +22,7 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 - Quarto Book source configured to render the existing chapter Markdown into ignored output at `06_exports/site/`.
 - Excalidraw research board rebuilt as a compact six-band planning layout with all 30 registered `VIS` candidates; original board preserved in a dated backup.
 - Practical visual-reference rule adopted: board and research-reference images should be at least 400 pixels across at 96 dpi; higher-resolution lawful originals remain preferred. The current VIS-0004 thumbnail is below threshold and must be replaced.
+- Dedicated visual-evidence ledger created; direct-source review has begun for VIS-0001–0005 and the initial priority cases, without upgrading unreviewed matrix links to verified evidence.
 
 ## Active migration decision
 
@@ -38,8 +39,8 @@ The authoritative working project is moving from ChatGPT Work Mode/FigJam experi
 
 ## Immediate priority queue
 
-1. Review the two inserted board thumbnails, ensuring their source and rights labels remain readable; refine card hierarchy only if Rajeev requests it.
-2. Acquire a source-grounded image for VIS-0009, then continue repairing weak-source cells and registering visual references.
+1. Continue direct-source review and visual acquisition across VIS-0006–VIS-0030, updating the visual ledger and registers case by case.
+2. Replace the below-threshold VIS-0004 board-test image and acquire a source-grounded image for VIS-0009.
 3. Audit the actual completed empirical material and align it with Chapter 4 and Chapter 6.
 4. Ingest the contributing research papers and map them to objectives, questions and chapters.
 5. Verify the accepted proposal references and create a reference database.
