@@ -254,6 +254,17 @@
 - Each batch is approximately ten cases, but only fully registered, inspected and preliminarily coded artefacts count toward the audit total.
 - An official Windows XP campaign page was read while screening the first mechanism batch, but its linked legacy image endpoint returned 404. The candidate was not registered, coded or counted rather than being filled with an unsourced substitute.
 
+## 2026-08-31 - Batch 01 mechanism case: Office:Mac packaging
+
+### Added
+
+- Registered VIS-0036 and its source, asset, ledger and provisional-code records: the 2004 Microsoft Office:Mac Word package designed by Landor.
+
+### Evidence control
+
+- The 400 x 536 px package image was inspected and hashed. Three sources separate release date/platform context, packaging rationale and designer account.
+- The case is level 3 for a bounded platform/product-to-packaging pathway. Mac hardware, retail-shelf differentiation and the single product ecosystem remain explicit rival explanations/limits.
+
 ## 2026-08-30 - First source-screened acquisition after audit
 
 ### Added

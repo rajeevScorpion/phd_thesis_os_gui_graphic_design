@@ -17,7 +17,7 @@ The corpus is built in manageable batches of approximately ten cases. This preve
 
 | Batch | Focus | Targeted evidence mix | Status | Count completed |
 |---|---|---|---|---:|
-| 01 | OS-GUI-to-brand and system-boundary mechanism cases | Primary/studio sources plus contemporaneous designer statements | In progress | 1 |
+| 01 | OS-GUI-to-brand and system-boundary mechanism cases | Primary/studio sources plus contemporaneous designer statements | In progress | 2 |
 | 02 | OS-GUI-to-campaign and platform-to-campaign mechanisms | Client/agency/engineering documentation | Queued | 0 |
 | 03 | Environmental graphics and wayfinding mechanisms | Information-design, accessibility and interaction/wayfinding documentation | Queued | 0 |
 | 04 | Packaging and screen/product-system mechanisms | Client/studio/award documentation; retain physical-product rivals | Queued | 0 |
@@ -29,7 +29,7 @@ The corpus is built in manageable batches of approximately ten cases. This preve
 
 | Status | Count | Notes |
 |---|---:|---|
-| Stored, inspected and preliminarily coded | 4 | VIS-0023, VIS-0033, VIS-0034 and VIS-0035. Only VIS-0035 presently has level-4 OS-GUI mechanism evidence; VIS-0023 is a level-3 platform-to-campaign case, not OS-specific. |
+| Stored, inspected and preliminarily coded | 5 | VIS-0023, VIS-0033, VIS-0034, VIS-0035 and VIS-0036. VIS-0035 is level 4 and VIS-0036 level 3 for bounded system-to-brand/packaging pathways; VIS-0023 is a level-3 platform-to-campaign case, not OS-specific. |
 | Candidate/source-screened but not yet coded from an inspected asset | 32 | Includes the original 30 seed cases plus VIS-0031 and VIS-0032; source quality varies and these are not corpus-complete. |
 | Target | 150 | Final `n` remains the audited number, not a quota-filled claim. |
 
@@ -43,4 +43,3 @@ For every completed batch, record:
 4. coding and evidence-ladder distribution;
 5. rival explanations, negative/deviant cases and unresolved rights;
 6. coverage deltas against the 6 x 5 x 5 frame.
-

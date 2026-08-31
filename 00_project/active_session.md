@@ -1,5 +1,5 @@
 ---
-active: false
+active: true
 session_id: codex-app-2026-08-31-150-corpus-batch-01
 surface: codex-app
 model: gpt-5.6-terra
@@ -18,11 +18,10 @@ files_expected_to_change:
   - 00_project/session_handoff.md
   - 05_logs/change_log.md
   - 05_logs/session_log.md
-last_updated: 2026-08-31T11:45:00+05:30
+last_updated: 2026-08-31T12:00:00+05:30
 ---
 
 # Active session
 
-The 150-artefact batch framework and Batch 01 start checkpoint are complete.
-The board remains untouched; consult the handoff before editing the matrix,
-source register, asset register, visual ledger or Excalidraw board.
+Batch 01 of the 150-artefact corpus is active. Continue source-grounded,
+mechanism-led acquisition and coding; the board remains untouched.
