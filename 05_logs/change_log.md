@@ -265,6 +265,18 @@
 - The 400 x 536 px package image was inspected and hashed. Three sources separate release date/platform context, packaging rationale and designer account.
 - The case is level 3 for a bounded platform/product-to-packaging pathway. Mac hardware, retail-shelf differentiation and the single product ecosystem remain explicit rival explanations/limits.
 
+## 2026-08-31 - Batch 01 campaign control and raw-source preservation
+
+### Added
+
+- Registered and coded VIS-0037, a 2015 Windows 10 physical launch poster, from the campaign designer's portfolio.
+- Preserved a Microsoft-hosted 2005 campaign PDF as `SRC-0031` with its hash, while withholding visual coding because it could not be rendered or inspected on this workstation.
+
+### Evidence control
+
+- VIS-0037 is level 1 OS-brand/campaign co-occurrence only; it has no claimed GUI-specific mechanism.
+- The unrendered PDF is a preserved source lead, not a visual asset or corpus case.
+
 ## 2026-08-30 - First source-screened acquisition after audit
 
 ### Added

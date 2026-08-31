@@ -39,6 +39,7 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 - Visual acquisition is now mechanism-led: the sampling frame prioritises contemporaneous documentation that can reach evidence-ladder level 3 or above. VIS-0035 is the first such mechanism-rich case, documenting the Windows 8 Metro UI-to-supporting-brand-materials pathway within Microsoft; it is deliberately bounded as an intra-ecosystem case.
 - `04_assets/visual_references/corpus_batch_tracker.md` now controls incremental construction of the 150-artefact corpus. A completed case requires source, stored visual, rights/provenance record, preliminary code and evidence/rival assessment; the board is not the corpus ledger.
 - Batch 01 remains active. VIS-0036 adds a 2004 Office:Mac packaging case with an inspected asset and three complementary sources, supporting a bounded Mac-platform-to-packaging pathway at evidence level 3.
+- Batch 01 also adds VIS-0037, a 2015 Windows 10 physical launch poster. Its record deliberately remains level 1 (OS-brand/campaign co-occurrence) because no source connects the poster treatment to a specific GUI feature.
 
 ## Active migration decision
 

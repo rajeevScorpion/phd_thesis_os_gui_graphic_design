@@ -31,6 +31,7 @@ Completed a source-screening audit of the 30 visual candidates and registered th
 - Shifted the selection priority to mechanism-rich cases and added VIS-0035, a 2012 Windows 8 identity/supporting-brand-materials case. A Pentagram collaborator explicitly connects the materials to Metro UI, corroborated by Paula Scher's contemporaneous account. It is coded level 4 only for the bounded, intra-Microsoft OS-GUI-to-brand pathway.
 - Created `04_assets/visual_references/corpus_batch_tracker.md` to run the approved 150-case acquisition in auditable batches of approximately ten. A case is not counted simply because an image was found or downloaded.
 - Batch 01 has added VIS-0036, Microsoft Office:Mac 2004 packaging. Its image, date, packaging rationale and Mac-platform design context are independently recorded; it remains a bounded system/product case rather than general diffusion.
+- Batch 01 has added VIS-0037, the Windows 10 launch poster. This is intentionally retained as a source-grounded co-occurrence/control case rather than a GUI-influence case. A Microsoft 2005 campaign PDF has also been preserved as a raw source but remains uninspected because PDF rendering is unavailable locally.
 
 ## Task completed
 
