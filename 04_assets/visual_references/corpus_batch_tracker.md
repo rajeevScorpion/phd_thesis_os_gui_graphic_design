@@ -29,7 +29,7 @@ The corpus is built in manageable batches of approximately ten cases. This preve
 
 | Status | Count | Notes |
 |---|---:|---|
-| Stored, inspected and preliminarily coded | 10 | VIS-0023, VIS-0033, VIS-0034, VIS-0035, VIS-0036, VIS-0037, VIS-0038, VIS-0039, VIS-0040 and VIS-0041. VIS-0035 and VIS-0038 are level-4 same-ecosystem OS/design-language-to-brand cases; VIS-0036 and VIS-0040 are level-3 bounded system-to-packaging pathways; VIS-0039 is an India-origin level-2 platform-to-campaign pathway; VIS-0041 is a digital-bridge mechanism/control, not a non-digital corpus case; VIS-0037 is a level-1 campaign control and VIS-0023 is a level-3 platform-to-campaign case, not OS-specific. |
+| Stored, inspected and preliminarily coded | 12 | VIS-0023, VIS-0033 through VIS-0044. VIS-0035, VIS-0038 and VIS-0042 are level-4 same-ecosystem OS/design-language-to-brand cases; VIS-0036 and VIS-0040 are level-3 bounded system-to-packaging pathways; VIS-0043 is a major-media level-3 platform-to-campaign case; VIS-0039 and VIS-0044 are India-origin level-2 platform-identity/campaign pathways; VIS-0041 is a digital-bridge mechanism/control, not a non-digital corpus case; VIS-0037 is a level-1 campaign control and VIS-0023 is a level-3 platform-to-campaign case, not OS-specific. |
 | Candidate/source-screened but not yet coded from an inspected asset | 32 | Includes the original 30 seed cases plus VIS-0031 and VIS-0032; source quality varies and these are not corpus-complete. |
 | Target | 150 | Final `n` remains the audited number, not a quota-filled claim. |
 
