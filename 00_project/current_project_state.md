@@ -34,6 +34,7 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 - Rajeev approved a 150-artefact visual-analysis target: six time bands x five non-digital categories x five cases per cell.
 - Each cell targets two India-origin cases, two international cases and one purposive comparative/deviant case. The existing 30 records are seed anchors, not the completed corpus.
 - `01_sources/visual_corpus_sampling_frame.md` is the operational sampling record. The Excalidraw board orientation now points to it; a dated pre-update backup is preserved.
+- India-origin candidate screening has begun with VIS-0031 (Aadhaar identity) and VIS-0032 (VDC packaging). Both are portfolio-sourced candidates awaiting independent corroboration, image acquisition and coding.
 
 ## Active migration decision
 

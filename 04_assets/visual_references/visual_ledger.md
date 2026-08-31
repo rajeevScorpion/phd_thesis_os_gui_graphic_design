@@ -40,6 +40,8 @@ This ledger records direct-source review and file-acquisition status for the 30 
 | VIS-0028 | Coca-Cola Real Magic / Hug, 2021 | W+K London primary case read; says Hug derives from the wrapped Coca-Cola logo and is used across media with a principles toolkit | No file | Documents a non-GUI design lineage and controlled system; rights unresolved |
 | VIS-0029 | THIX haircare, 2023 | D&AD archive read; identifies Otherway/THIX, 2023, retro 1970s-80s healthcare inspiration and recycled aluminium | No file | Strong documented retro rival; image/publication permission unresolved |
 | VIS-0030 | Paris 2024 pictograms | Paris 2024/IOC page returned 502 | No file | Direct verification pending; no image acquisition |
+| VIS-0031 | Aadhaar identity, 2010 | India-origin branding candidate. Atul Pande's Behance portfolio, published 2011, identifies UIDAI and says the mark won a February 2010 competition | No file | India-origin attribution is supported by portfolio context but needs independent institutional corroboration; no image/coding yet |
+| VIS-0032 | VDC vegan-dairy packaging, 2024 | India-origin packaging candidate. Mumbai-based designer's Behance case describes bilingual labels, Indian art/pattern inspiration and the Indian market | No file | Portfolio self-description only; commercial status, authorship and image rights need corroboration before final-corpus inclusion or coding |
 
 ## Acquisition gate
 

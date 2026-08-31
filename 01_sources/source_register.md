@@ -31,6 +31,9 @@ updated: 2026-08-30
 | SRC-0020 | Coca-Cola: Real Magic | Agency case study | Wieden+Kennedy London; accessed 2026-08-30; https://wklondon.com/work/real-magic/ | RO1; RQ1.1 | VIS-0028 campaign comparison | Source read; says Hug derives from the wrapped product logo and is used cross-media under a principles toolkit. |
 | SRC-0021 | THIX Packaging Design | Award archive record | D&AD, 2023; accessed 2026-08-30; https://www.dandad.org/work/d-ad-awards-archive/thix-packaging-design | RO1; RQ1.2 | VIS-0029 packaging contrast case | Source read; credits Otherway and documents retro healthcare inspiration plus recycled aluminium. |
 
+| SRC-0022 | AADHAAR Brand Identity | Designer portfolio entry | Atul Pande via Behance, published 6 Oct. 2011; accessed 2026-08-31; https://www.behance.net/gallery/2257764/AADHAAR-Brand-Identity | RO1; RQ1.1 | VIS-0031 India-origin branding candidate | Source read; portfolio identifies UIDAI and describes a February 2010 competition-winning design. Attribution and image-reuse rights need independent corroboration before final use. |
+| SRC-0023 | VDC - Brand Identity Design | Designer portfolio case study | Ashish Gupta via Behance, published 3 Jan. 2024; accessed 2026-08-31; https://www.behance.net/gallery/188053789/VDC-Brand-Identity-Design | RO1; RQ1.2 | VIS-0032 India-origin packaging candidate | Source read; describes a Mumbai-based Indian vegan-dairy case, bilingual labels and Indian art/pattern inspiration. Commercial status, authorship and image reuse require corroboration. |
+
 ## Registration fields for future sources
 
 Each new source should record:

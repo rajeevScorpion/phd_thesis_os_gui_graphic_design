@@ -206,6 +206,16 @@
 
 - Identify and register India-origin candidates in every cell before filling remaining international and comparative positions. Do not preallocate `VIS` identifiers or use unsourced images merely to meet quotas.
 
+## 2026-08-31 - First India-origin candidate screening
+
+### Added
+
+- Registered VIS-0031 (Aadhaar identity, 2010) and VIS-0032 (VDC vegan-dairy packaging, 2024) after direct review of their designer-portfolio records.
+
+### Evidence control
+
+- Both candidates remain uncoded and image-unacquired. Portfolio attribution is recorded as such; neither record independently verifies commercial status, final authorship or reuse permission.
+
 ## 2026-08-30 - First source-screened acquisition after audit
 
 ### Added
