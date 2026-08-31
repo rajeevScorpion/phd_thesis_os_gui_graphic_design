@@ -29,6 +29,12 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 - A direct-source screening pass has now covered all 30 candidate cases in the visual matrix. The ledger records case-level source access, failed/inaccessible pages, date or attribution discrepancies, image-acquisition status and rights status.
 - Screening does not verify influence, secure image permission, or convert a candidate into the final corpus.
 
+## Approved visual-corpus expansion
+
+- Rajeev approved a 150-artefact visual-analysis target: six time bands x five non-digital categories x five cases per cell.
+- Each cell targets two India-origin cases, two international cases and one purposive comparative/deviant case. The existing 30 records are seed anchors, not the completed corpus.
+- `01_sources/visual_corpus_sampling_frame.md` is the operational sampling record. The Excalidraw board orientation now points to it; a dated pre-update backup is preserved.
+
 ## Active migration decision
 
 The authoritative working project is moving from ChatGPT Work Mode/FigJam experimentation to a local Codex project, preferably opened in VS Code. Markdown and local assets will hold durable project memory. The main visual planning and analysis board will be an Excalidraw JSON file inside the repository.
@@ -46,9 +52,10 @@ The authoritative working project is moving from ChatGPT Work Mode/FigJam experi
 
 ### Visual-evidence next actions
 
-1. Acquire and register lawful references at least 400 pixels across for source-grounded cases (VIS-0007, VIS-0016, VIS-0020, VIS-0021, VIS-0023, VIS-0024, VIS-0028 and VIS-0029). Add them to the board only after Rajeev closes it.
-2. Replace the below-threshold VIS-0004 board-test image and acquire a source-grounded image for VIS-0009.
-3. Resolve incomplete source records for VIS-0001, 0006, 0013-15, 0018, 0022, 0025, 0027 and 0030 before final corpus selection.
+1. Fill the India-origin positions across all 30 cells, registering evidence and provisional coding case by case before acquiring board thumbnails.
+2. Fill the paired international positions, then select the comparative/deviant fifth position only where it has a documented analytical rationale.
+3. Replace the below-threshold VIS-0004 board-test image, acquire a source-grounded image for VIS-0009 and resolve incomplete records in the seed set.
+4. Pilot the codebook on a stratified subset before the full 150-case coding pass.
 
 1. Continue direct-source review and visual acquisition across VIS-0006–VIS-0030, updating the visual ledger and registers case by case.
 2. Replace the below-threshold VIS-0004 board-test image and acquire a source-grounded image for VIS-0009.
@@ -59,7 +66,7 @@ The authoritative working project is moving from ChatGPT Work Mode/FigJam experi
 
 ## Do not assume
 
-- Do not assume the 30 visual candidates constitute the final sample.
+- Do not assume the 150-artefact target is an achieved sample: final `n` must remain the actual, audited corpus.
 - Do not assume reported project progress equals verified thesis evidence.
 - Do not assume Delphi consensus thresholds or samples until the actual record is audited.
 - Do not assume image availability equals publication rights.

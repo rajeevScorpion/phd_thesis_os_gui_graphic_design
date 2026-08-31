@@ -9,7 +9,7 @@ scope: 30 anchor cases across six time bands and five non-digital graphic-media 
 
 ## Purpose and safeguards
 
-This matrix prepares a balanced FigJam comparison board for RQ1. It does not establish GUI influence. Each artefact is an **anchor candidate** selected to fill or test one time-band × media-category cell. The final thesis corpus must be audited before any candidate is added.
+This matrix prepares a balanced Excalidraw comparison board for RQ1. It does not establish GUI influence. Its 30 entries are **anchor candidates**: one starting point for each time-band x media-category cell. The approved target corpus is 150 artefacts, governed by `01_sources/visual_corpus_sampling_frame.md`; no unregistered case is implied by that target.
 
 - `A` source quality: creator, client, publisher or official institutional source.
 - `B` source quality: museum, professional award archive or specialist design archive.

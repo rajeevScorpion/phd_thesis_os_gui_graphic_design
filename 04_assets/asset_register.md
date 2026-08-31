@@ -17,6 +17,8 @@ This directory will hold or reference images, GUI screenshots, diagrams, graphs,
 
 | VIS-0023-REF-01 | Spotify Wrapped 2019 feature image | Official engineering-post image | Spotify Engineering, *Spotify Unwrapped 2019: How We Built an In-App Experience Just for You* | 2020 post documenting 2019; downloaded 2026-08-30; **753 x 363 px at 96 dpi** | Copyright/permission unresolved; retained as a private research reference only pending rights review | Visual reference for VIS-0023's platform-to-campaign mechanism; not publication-ready permission | Original downloaded at `04_assets/visual_references/VIS-0023_spotify_wrapped_2019.png`; SHA-256 `E5DAB3FDC50C36F04394C2E718C10CE3EAC30360448A64BB719F283338930F59`; meets the working 400-px threshold; no transformation |
 
+| BOARD-EXC-0001-SAMPLING-BACKUP | Pre-150-sampling board backup | Excalidraw JSON board backup | Live board before its 150-artefact sampling-frame orientation update | Backed up 2026-08-31; Excalidraw v2; 18 elements and two embedded registered files | Research working material | Recoverable preservation before the sampling-frame board update | JSON parsed successfully at `99_archive/board_backups/phd_research_work_2026-08-31_pre_150_sampling_update.excalidraw`; SHA-256 `4CFA148E5069241B94DB97FE62787497667FF2356B2A01C6CD9DC6E9E78A058E` |
+
 ## Required record for each asset
 
 | Field | Description |

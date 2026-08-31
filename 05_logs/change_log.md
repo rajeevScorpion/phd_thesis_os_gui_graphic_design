@@ -188,6 +188,24 @@
 
 - Acquire lawful, adequate-resolution references from the source-grounded subset and resolve the listed failed/incomplete source records before final corpus selection.
 
+## 2026-08-31 - Approved 150-artefact visual-corpus expansion
+
+### Decision implemented
+
+- Recorded Rajeev's approved target of 150 non-digital artefacts: six time bands x five categories x five cases per cell.
+- Established the per-cell allocation: two India-origin cases, two international cases and one purposive comparative/deviant case. OS GUI remains a separate comparator layer.
+
+### Changed
+
+- Added `01_sources/visual_corpus_sampling_frame.md` as the operational selection, coding and acquisition gate.
+- Added `04_assets/visual_references/visual_coding_register.md` and entered the first inspected source-grounded case, VIS-0023, with source, description, thematic tags, rival explanation and evidence control separated.
+- Updated the evidence-gap protocol, decision log, visual-reference matrix and current project state without changing accepted objectives/questions.
+- Created a dated Excalidraw backup before updating the live board orientation. The board remains 18-element valid Excalidraw v2 JSON with the existing 30 seed anchors and two embedded registered files.
+
+### Next
+
+- Identify and register India-origin candidates in every cell before filling remaining international and comparative positions. Do not preallocate `VIS` identifiers or use unsourced images merely to meet quotas.
+
 ## 2026-08-30 - First source-screened acquisition after audit
 
 ### Added

@@ -67,7 +67,9 @@ Purposeful sampling is appropriate because the study needs information-rich case
 - Maintain a time-band × media-category coverage matrix; do not hide empty cells.
 - Record date certainty, source quality, representativeness or theoretical importance, visual legibility and rights feasibility.
 - Include negative/deviant cases that contradict the expected GUI–graphic relationship.
-- Because collection is reported complete, audit the existing corpus first. Add only to documented empty or weak cells; do not retrofit an arbitrary sample size.
+- Rajeev approved a 150-artefact visual-analysis target on 2026-08-31: five cases in every time-band x non-digital-category cell. Use the approved sampling frame rather than an unstructured accumulation of examples.
+- In each cell, target two India-origin cases, two international cases and one purposive comparative/deviant case. This guarantees regional comparison while retaining a documented counterexample/pathway position.
+- Audit the existing 30 anchors first. Add only source-grounded cases to the corpus register; do not retain or replace cases merely to satisfy a numerical quota.
 - The final `n` must be the actual audited corpus, not a proposed number.
 
 ## 3. Cross-domain visual codebook — PROTOCOL
