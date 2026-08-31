@@ -32,6 +32,7 @@ Completed a source-screening audit of the 30 visual candidates and registered th
 - Created `04_assets/visual_references/corpus_batch_tracker.md` to run the approved 150-case acquisition in auditable batches of approximately ten. A case is not counted simply because an image was found or downloaded.
 - Batch 01 has added VIS-0036, Microsoft Office:Mac 2004 packaging. Its image, date, packaging rationale and Mac-platform design context are independently recorded; it remains a bounded system/product case rather than general diffusion.
 - Batch 01 has added VIS-0037, the Windows 10 launch poster. This is intentionally retained as a source-grounded co-occurrence/control case rather than a GUI-influence case. A Microsoft 2005 campaign PDF has also been preserved as a raw source but remains uninspected because PDF rendering is unavailable locally.
+- Batch 01 next added VIS-0038, Android's 2023 visual-identity refresh. The official Google source expressly connects its visual system to Material Design; its 1300 x 733 px primary image has been inspected and coded as level-4 same-ecosystem mechanism evidence only. An IIT Gandhinagar wayfinding-process report was preserved as an India-origin source lead, but must be visually rendered before any VIS allocation or coding.
 
 ## Task completed
 

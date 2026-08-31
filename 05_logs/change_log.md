@@ -277,6 +277,18 @@
 - VIS-0037 is level 1 OS-brand/campaign co-occurrence only; it has no claimed GUI-specific mechanism.
 - The unrendered PDF is a preserved source lead, not a visual asset or corpus case.
 
+## 2026-08-31 - Batch 01 Android primary mechanism case
+
+### Added
+
+- Registered and coded VIS-0038, Google's official 2023 Android visual-identity refresh image, at 1300 x 733 px and 96 dpi.
+- Registered `SRC-0035`, the source announcement, and preserved `SRC-0034`, an IIT Gandhinagar wayfinding-process PDF as an India-origin source lead pending visual rendering.
+
+### Evidence control
+
+- Google explicitly links the Android visual refresh to Material Design and describes movement between digital and real-life environments. The case is therefore level 4 only within that Android/Google ecosystem; it is not a claim of external graphic-design diffusion.
+- The IIT report has no allocated VIS ID, asset entry or code until a specific visual is rendered and inspected.
+
 ## 2026-08-30 - First source-screened acquisition after audit
 
 ### Added
