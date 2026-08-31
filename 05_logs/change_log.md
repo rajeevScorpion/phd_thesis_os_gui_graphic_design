@@ -289,6 +289,16 @@
 - Google explicitly links the Android visual refresh to Material Design and describes movement between digital and real-life environments. The case is therefore level 4 only within that Android/Google ecosystem; it is not a claim of external graphic-design diffusion.
 - The IIT report has no allocated VIS ID, asset entry or code until a specific visual is rendered and inspected.
 
+## 2026-08-31 - Batch 01 India-origin platform-to-campaign case
+
+### Added
+
+- Registered and coded VIS-0039, a 2560 x 1600 px Sip OOH identity application from Itu Chaudhuri Design's primary studio case.
+
+### Evidence control
+
+- The studio documents common app, screen, packaging, OOH and delivery applications. The code is level 2 for an India-origin cross-channel platform pathway only: the source makes no OS-GUI causal claim, and brand strategy, category conventions and billboard legibility remain rival explanations.
+
 ## 2026-08-30 - First source-screened acquisition after audit
 
 ### Added

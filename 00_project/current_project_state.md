@@ -41,6 +41,7 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 - Batch 01 remains active. VIS-0036 adds a 2004 Office:Mac packaging case with an inspected asset and three complementary sources, supporting a bounded Mac-platform-to-packaging pathway at evidence level 3.
 - Batch 01 also adds VIS-0037, a 2015 Windows 10 physical launch poster. Its record deliberately remains level 1 (OS-brand/campaign co-occurrence) because no source connects the poster treatment to a specific GUI feature.
 - Batch 01 now includes VIS-0038, the 2023 Android visual-identity refresh. Google's primary announcement and a 1300 x 733 px inspected image establish a level-4, same-ecosystem Material-Design-to-brand pathway; corporate brand strategy, mascot convention and channel requirements remain explicit rival mechanisms. `SRC-0034`, an IIT Gandhinagar wayfinding-process PDF, has also been preserved as an India-origin source lead but is not yet visually rendered or coded.
+- VIS-0039 adds India-origin coverage: an inspected 2560 x 1600 px OOH execution from Itu Chaudhuri Design's Sip platform identity system. It is coded level 2 for the documented pathway from digital-platform identity to physical campaign, while remaining explicitly non-OS-specific.
 
 ## Active migration decision
 
