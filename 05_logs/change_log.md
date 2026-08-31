@@ -172,6 +172,22 @@
 
 - Directly review and acquire/register lawful visual references for VIS-0006–VIS-0030; do not label this visual-evidence workstream complete before that audit.
 
+## 2026-08-30 - Thirty-case visual source-screening audit
+
+### Changed
+
+- Completed a direct-source screening pass for all 30 matrix candidates and expanded `04_assets/visual_references/visual_ledger.md` into a case-by-case record.
+- Registered fourteen read source pages in `01_sources/source_register.md` (`SRC-0008` through `SRC-0021`).
+
+### Research controls retained
+
+- A readable source, a downloadable image, a usable research thumbnail, publication permission and evidence of influence remain separate checks.
+- The audit records inaccessible pages and metadata discrepancies rather than filling gaps by inference. In particular, the Internet Archive iPod item is catalogued as 2004 and does not independently verify the matrix's original 2003/TBWA detail.
+
+### Next
+
+- Acquire lawful, adequate-resolution references from the source-grounded subset and resolve the listed failed/incomplete source records before final corpus selection.
+
 ## 2026-08-30 - Revised practical visual-reference threshold
 
 ### Decision

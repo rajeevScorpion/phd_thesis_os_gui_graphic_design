@@ -10,12 +10,36 @@ This ledger records direct-source review and file-acquisition status for the 30 
 
 | VIS ID | Candidate | Direct-source review | Image / quality status | Rights and analytical control |
 |---|---|---|---|---|
-| VIS-0001 | BP Helios, 2000 | Landor primary page timed out on 2026-08-30; do not treat as read | No file | Source review pending; retain BP repositioning as rival explanation |
+| VIS-0001 | BP Helios, 2000 | Landor primary page timed out on 2026-08-30 | No file | Source review pending; retain BP repositioning as rival explanation |
 | VIS-0002 | WIRED covers, 1998 | WIRED cover-browser page read; dated 1 Jan. 1998 and identifies the 1998 cover archive | No file | Copyright unresolved; negative/contrast candidate, not influence evidence |
-| VIS-0003 | Radiohead *Kid A*, 2000 | Ashmolean article read; identifies the Kid A cover as Thom Yorke & Stanley Donwood, 2000, © XL Recordings | No file | Rights-controlled museum context; deliberate deviant case |
-| VIS-0004 | iMac G3 retail packaging, 1998 | Science Museum Group record read; corroborates product, not retail box | 48 × 64 px contextual derivative, below threshold | CC BY-NC-SA contextual file; board test / replace |
-| VIS-0005 | Sydney 2000 wayfinding | Dotdash case read; identifies Sydney 2000 client and “kit of parts” wayfinding system | No file | Source read; do not infer GUI transfer from information-design resemblance |
-| VIS-0006–0030 | Remaining matrix candidates | Candidate source URLs identified in the matrix; direct-source review not yet recorded here | No additional files yet | Continue one case at a time: read source → record metadata/rights → acquire ≥400 px image where lawful → register asset → then add board thumbnail |
+| VIS-0003 | Radiohead *Kid A*, 2000 | Ashmolean article read; identifies the cover as Thom Yorke and Stanley Donwood, 2000, copyright XL Recordings | No file | Rights-controlled museum context; deliberate deviant case |
+| VIS-0004 | iMac G3 retail packaging, 1998 | Science Museum Group record read; corroborates product, not retail box | 48 x 64 px contextual derivative, below threshold | CC BY-NC-SA contextual file; board test / replace |
+| VIS-0005 | Sydney 2000 wayfinding | Dotdash case read; identifies the client and a kit-of-parts system | No file | Source read; do not infer GUI transfer from information-design resemblance |
+| VIS-0006 | Unilever vitality identity, 2004 | Wolff Olins archive read; lists Unilever but does not document this identity's date, authorship, or rationale | No file | Keep source status partial; seek original launch documentation |
+| VIS-0007 | *The Guardian* Berliner redesign, 2005 | Guardian's 9 Sep. 2005 release read; identifies the 12 Sep. launch, Mark Porter-led in-house design team, and Guardian Egyptian | No file | Publisher rights unresolved; documents redesign rather than GUI influence |
+| VIS-0008 | Apple iPod silhouette campaign | Internet Archive item read: Apple Inc., "iPod Silhouette Campaign," publication year 2004, contains downloadable campaign files | No file | Repository upload does not settle original 2003 date, TBWA attribution, or image permission; retain date discrepancy |
+| VIS-0009 | Method Hand Soap, 2003 | Karim Rashid packaging index read; identifies Method Hand Soap, Method Home USA, 2003 | No file | Source-grounded image still needed before visual coding |
+| VIS-0010 | Seattle Central Library environmental graphics, 2004 | Bruce Mau Design Behance case read; describes BMD's work with Rem Koolhaas and LMN and notes the library opened in 2004 | No file | Behance presentation rights unresolved; source supports project context, not GUI transfer |
+| VIS-0011 | City of Melbourne identity, 2009 | Behance project read; describes Landor's commissioned cohesive, flexible identity system and its strategic rationale | No file | Project-page ownership/presentation rights unresolved; retain municipal strategy as rival explanation |
+| VIS-0012 | *Bloomberg Businessweek* redesign, 2010 | Commercial Type custom-type case read; identifies Turley, the precise grid and "layer of chaos," with dated 2010-13 examples | No file | Rights unresolved; use as editorial counterexample rather than GUI evidence |
+| VIS-0013 | Obama *HOPE* poster, 2008 | Smithsonian National Portrait Gallery record request was rejected | No file | Direct museum verification pending; do not rely on the unverified matrix detail |
+| VIS-0014 | PUMA Clever Little Bag, 2010 | fuseproject page was reachable but did not return readable project content in this review | No file | Direct verification pending; do not infer sustainable-packaging rationale until source is readable |
+| VIS-0015 | Beijing 2008 pictograms | IOC source returned an error | No file | Direct verification pending; retain seal-script origin as a hypothesis only |
+| VIS-0016 | Whitney responsive W, 2013 | Whitney primary page read; identifies Experimental Jetset and calls the mark a responsive W responding to art and words | No file | Museum images credited separately; rights/permission must be assessed per chosen file |
+| VIS-0017 | *The New York Times Magazine* redesign, 2015 | magCulture review read; primary NYT design note was inaccessible | 500 x 608 px research derivative | Copyright/permission unresolved; private research reference only |
+| VIS-0018 | Apple *Shot on iPhone*, 2015 | Official Apple 2017 One Night campaign record read; it documents a later campaign, not the selected 2015 origin | No file | Keep 2015 selection and mechanism claim unverified until an appropriate primary 2015 record is read |
+| VIS-0019 | Coca-Cola *Share a Coke*, 2011 | Coca-Cola primary history page read; says campaign launched in Australia in 2011 by replacing logo with first names | No file | Company images/campaign rights unresolved; production and strategy remain alternative mechanisms |
+| VIS-0020 | WalkNYC, 2013 | Pentagram primary case read; identifies 2013 DOT introduction, heads-up mapping, collaborators and information-design purpose | No file | Studio images copyrighted; do not claim mobile-map influence from resemblance alone |
+| VIS-0021 | Mastercard identity, 2016 | Pentagram primary case read; identifies digital optimisation, connected-device use, and a flexible all-media system | No file | Strong documented digital-context pathway, but not evidence of OS-specific causation |
+| VIS-0022 | AIGA *Eye on Design* print magazine, 2018 | AIGA page returned 403 | No file | Direct verification pending; retain as candidate only |
+| VIS-0023 | Spotify Wrapped, 2019 | Spotify Engineering primary post read; identifies 2019 as first in-app Wrapped, data-driven personalised cards and image generation | No file | Strong platform-to-campaign mechanism; not OS-specific influence evidence |
+| VIS-0024 | Apple iPad Pro packaging, 2018 | D&AD archive record read; lists Apple, 2018, and states packaging expresses the display's high resolution and colour | No file | Third-party award archive; copyright/permission unresolved; same-ecosystem comparator |
+| VIS-0025 | Design Museum London wayfinding, 2016 | Cartlidge Levene URL returned no readable content | No file | Direct verification pending; retain candidate only |
+| VIS-0026 | Burger King global identity, 2021 | JKR primary page read; identifies the project and its food-quality, sustainability and restaurant-experience rationale, but no launch date | No file | Need date/heritage corroboration; do not treat rounded form as GUI-derived |
+| VIS-0027 | *Aperture* magazine refresh, 2024 | Aperture page timed out | No file | Direct verification pending |
+| VIS-0028 | Coca-Cola Real Magic / Hug, 2021 | W+K London primary case read; says Hug derives from the wrapped Coca-Cola logo and is used across media with a principles toolkit | No file | Documents a non-GUI design lineage and controlled system; rights unresolved |
+| VIS-0029 | THIX haircare, 2023 | D&AD archive read; identifies Otherway/THIX, 2023, retro 1970s-80s healthcare inspiration and recycled aluminium | No file | Strong documented retro rival; image/publication permission unresolved |
+| VIS-0030 | Paris 2024 pictograms | Paris 2024/IOC page returned 502 | No file | Direct verification pending; no image acquisition |
 
 ## Acquisition gate
 
