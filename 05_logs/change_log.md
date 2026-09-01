@@ -8,6 +8,7 @@
 - Began EP-01 with six inspected scholarly/publisher records on interface aesthetics, visual complexity, interface culture and software culture. Their source notes keep conceptual framing distinct from evidence of cross-media influence.
 - Added the binding chapter-writing style guide: plain Indian academic English, no en or em dashes, no Oxford comma and natural evidence-led prose without deliberate errors.
 - Replaced the Chapter 1 seed with a complete 3,191-word first draft. The book renders successfully and the chapter keeps its research-gap claim provisional until the direct cross-media literature review is completed.
+- Added a live cross-chapter traceability register. It requires impact review and Rajeev notification before new evidence or decisions silently alter dependent chapter arguments.
 
 ## 2026-09-01 - Visual-corpus reset and manual intake structure
 

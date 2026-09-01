@@ -57,9 +57,12 @@ Codex will maintain repository-based memory so that progress survives sessions:
 - `04_assets/asset_register.md` and visual ledgers — provenance and analysis of supplied assets;
 - chapter files — the controlled working prose;
 - `00_project/decision_log.md` and `05_logs/` — confirmed decisions and material changes;
+- `00_project/cross_chapter_traceability.md` — live dependencies and proposed revisions across chapters;
 - this contract and the research-alignment matrix — operating rules and traceability.
 
 At each coherent checkpoint, Codex updates the relevant records and commits the change. It will not claim perfect recall of files never recorded, but it will maintain concise, current records so routine work does not require rediscovering the project.
+
+When evidence from one chapter materially affects another chapter, Codex will identify the impact, inform Rajeev and use the cross-chapter traceability register before revising the affected argument.
 
 ## Evidence and authorship safeguards
 

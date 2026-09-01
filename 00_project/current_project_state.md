@@ -12,6 +12,8 @@ Chapter 1 is now a complete first draft grounded in the accepted proposal and in
 
 `00_project/evidence_dashboard.md` now controls chapter readiness, evidence packs, evidence gates and the first writing sequence.
 
+`00_project/cross_chapter_traceability.md` now controls dependencies and change proposals across chapters. It records two open constraints: the preliminary literature-gap formulation and the absence of linked empirical records.
+
 ## Completed foundation work
 
 - Accepted proposal extracted and mapped to the thesis charter, research questions and nine-chapter architecture.

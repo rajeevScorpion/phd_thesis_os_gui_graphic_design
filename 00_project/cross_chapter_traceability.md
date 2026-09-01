@@ -1,0 +1,63 @@
+---
+status: active cross-chapter change-control register
+created: 2026-09-01
+authority: operational control record; thesis charter and verified evidence remain authoritative
+---
+
+# Cross-Chapter Traceability and Change Control
+
+## Purpose
+
+This register prevents a chapter from developing in isolation. A new source, method decision, empirical finding, visual case or forecasting result can change the accuracy of claims in more than one chapter. The register records that dependency before any affected chapter is silently revised.
+
+## Working rule
+
+When new material has a material effect beyond the chapter in which it first appears, Codex will:
+
+1. record the new item and its evidence status;
+2. identify every affected chapter and section;
+3. distinguish a factual correction, interpretation change, method consequence, scope consequence or presentation change;
+4. prepare a concise change proposal for Rajeev where the consequence affects argument, scope, findings or conclusion;
+5. make only evidence-supported revisions after the proposal is accepted or where the revision is a non-substantive factual correction;
+6. record the final action, rationale and verification result.
+
+Codex will state the impact in its user update. It will not wait for a later full-draft review if an earlier chapter has become misleading.
+
+## Impact levels
+
+| Level | Meaning | Action |
+|---|---|---|
+| 0 | Local clarification only | Revise the local section and record it at the next checkpoint. |
+| 1 | Cross-reference or terminology change | Update named dependent sections and report the change. |
+| 2 | Interpretation or method consequence | Present a change proposal before revising the affected argument. |
+| 3 | Research-question, scope, findings or contribution consequence | Stop for Rajeev's decision before changing the affected thesis position. |
+
+## Dependency map
+
+| Origin of new material | Likely affected chapters | Typical question to check |
+|---|---|---|
+| Chapter 2 theory or literature | 1, 4, 5, 7, 8, 9 | Does the framework, gap statement or permitted interpretation change? |
+| Chapter 3 historical evidence | 1, 5, 7, 8, 9 | Does the chronology alter a claimed transition, comparison or leading signal? |
+| Chapter 4 method decision or actual protocol | 1, 5, 6, 7, 8, 9 | Does the scope, evidence strength or wording of any claim change? |
+| Chapter 5 visual case result | 1, 2, 6, 7, 8, 9 | Does a case strengthen, weaken or complicate a proposed pathway? |
+| Chapter 6 empirical result | 1, 2, 4, 5, 7, 8, 9 | Does an observed result revise the problem framing, theory, method limits or forecast? |
+| Chapter 7 forecasting result | 1, 2, 4, 6, 8, 9 | Does validation alter the claimed contribution or future implication? |
+| Chapter 8 synthesis | 1, 2, 5, 6, 7, 9 | Are the discussion and conclusion fully consistent with the underlying evidence? |
+
+## Live change register
+
+| ID | New material or decision | Origin | Evidence status | Affected chapters | Impact level | Proposed action | Rajeev decision | Final action and verification |
+|---|---|---|---|---|---:|---|---|---|
+| CCT-001 | Chapter 1 research gap is preliminary pending direct cross-media literature review. | EP-01 and Chapter 1 | Initial sources verified. Gap not yet confirmed. | 1, 2, 5, 7, 8, 9 | 2 | Expand the literature review before making stronger gap, contribution or forecasting claims. Revise dependent wording if the review changes the position. | Pending | Open. |
+| CCT-002 | Actual visual corpus and empirical records are not yet linked in the repository. | Project evidence audit | Confirmed absent from repository. | 4, 5, 6, 7, 8, 9 | 3 | Keep methods as protocol and results as evidence-gated. Request actual records before drafting findings or final contribution claims. | Pending | Open. |
+
+## Chapter consistency check
+
+Before a chapter is marked revised, Codex checks:
+
+1. Does its terminology match the thesis charter and current conceptual definitions?
+2. Does it use the same scope and period boundaries as the methodology?
+3. Does each finding or conclusion point to verified evidence?
+4. Does it contradict a result, limitation or rival explanation elsewhere?
+5. Does it require a revision to the introduction, framework, discussion or conclusion?
+6. Has the visible chapter-progress table and the evidence dashboard been updated?
