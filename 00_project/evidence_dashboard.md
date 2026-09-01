@@ -26,6 +26,22 @@ authority: operational planning; not a findings record
 | 8. Discussion/implications | Evidence-gated | Integration structure and conditional implication logic | Verified findings from Chapters 5–7 and RQ-by-RQ synthesis |
 | 9. Conclusion | Evidence-gated | Scope of final summary, limitations and future-research structure | Actual RQ answers, contributions and validated limitations |
 
+## Table 1.4: Chapter Progress Control
+
+This is the live project-management table requested for chapter progress. It is maintained in the project dashboard and is not intended for the submitted thesis.
+
+| Chapter | Current status | Evidence status | Next writing action | Completion check |
+|---|---|---|---|---|
+| 1. Introduction and Research Context | First draft complete | Initial conceptual sources registered. Gap claim remains preliminary. | Expand cross-media literature review then revise the gap section. | Source audit, style check and Quarto render. |
+| 2. Conceptual and Theoretical Foundations | Outline only | EP-01 and EP-03 in progress. | Build theory synthesis and draft sections 2.1 to 2.9. | Claim-to-source audit and chapter render. |
+| 3. Historical Evolution of OS GUI Design Language | Outline only | EP-02 not yet built. | Register primary OS chronology sources and draft period analysis. | Date and source audit with GUI evidence register. |
+| 4. Research Design and Methodology | Protocol seed | Method protocol available. Actual study records pending. | Convert protocol into chapter prose and mark unverified actual-method fields. | Method coherence and evidence audit. |
+| 5. Cross-Media Case Studies and Visual Analysis | Evidence-gated scaffold | Manual visual corpus is empty. | Register and code Rajeev-supplied cases. | Corpus, provenance, code and rival-explanation audit. |
+| 6. Empirical Findings | Evidence-gated scaffold | No empirical records linked in repository. | Ingest verified data and report actual outputs. | Data, analysis and table audit. |
+| 7. Forecasting Framework | Outline only | Framework seed available. Validation evidence pending. | Draft framework logic and validation plan. | Historical test and expert-evidence audit. |
+| 8. Discussion and Implications | Evidence-gated scaffold | Depends on findings. | Integrate verified answers by research question. | RQ traceability audit. |
+| 9. Conclusion | Evidence-gated scaffold | Depends on completed argument. | Draft final synthesis after Chapter 8. | Contribution and limitation audit. |
+
 ## Evidence packs to build
 
 | Pack | Purpose | Immediate sources/records | Supports |
