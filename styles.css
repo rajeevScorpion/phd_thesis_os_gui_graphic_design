@@ -45,6 +45,18 @@ h1, h2, h3, h4, .sidebar-title, .navbar-title {
   margin-top: 0;
 }
 
+.asset-placeholder {
+  border: 1px dashed #8a9aa6;
+  background: #f6f8f9;
+  color: #31414d;
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+}
+
+.asset-placeholder p:last-child {
+  margin-bottom: 0;
+}
+
 .table-responsive, .cell-output-display {
   overflow-x: auto;
 }

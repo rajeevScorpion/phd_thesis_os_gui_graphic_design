@@ -2,6 +2,8 @@
 
 This directory holds or references images, GUI screenshots, diagrams, graphs, tables and datasets. The previously downloaded visual-reference assets were purged on 2026-09-01 at the researcher's request. New files are registered only after Rajeev supplies them and their source is checked.
 
+`visual_asset_ledger.md` is the live control record for every planned or inserted figure, chart and table. This register records the underlying file or dataset.
+
 ## Registered assets
 
 No visual-reference assets are currently registered.

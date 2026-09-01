@@ -1,0 +1,34 @@
+---
+status: active citation control register
+created: 2026-09-01
+authority: links verified sources, bibliography records and in-text citations
+---
+
+# Citation Linkage Register
+
+## Working rule
+
+Every factual or theoretical source used in thesis prose must have all of the following before final submission:
+
+1. a source-register entry with a verification note;
+2. one stable BibTeX cite key in `references.bib`;
+3. in-text citation locations recorded below;
+4. a claim-to-source fit check;
+5. complete bibliographic metadata and a final citation-style check.
+
+Quarto citations use the form `@citekey` for narrative citations and `[@citekey]` for parenthetical citations. The final bibliography is generated from `references.bib`. A source that has not been read is not cited as evidence.
+
+## Live citation map
+
+| Citation ID | Source ID | Cite key | In-text locations | Claim role | Verification status |
+|---|---|---|---|---|---|
+| CIT-001 | SRC-0002 | `tractinsky2000beautiful` | Chapter 1, sections 1.1 and 1.2 | Interface aesthetics and perceived usability | Abstract and metadata checked. Not evidence of cross-media influence. |
+| CIT-002 | SRC-0003 | `lavie2004aesthetics` | Chapter 1, section 1.2 | Classical and expressive aesthetics vocabulary | Abstract and metadata checked. Website measure only. |
+| CIT-003 | SRC-0004 | `miniukovich2018complexity` | Chapter 1, sections 1.2 and 1.4 | Visual complexity and cross-media measurement caution | Abstract and metadata checked. Not a diffusion finding. |
+| CIT-004 | SRC-0005 | `vered2002televisual` | Chapter 1, sections 1.2 and 1.4 | Cross-media interface-aesthetic comparison | Abstract and metadata checked. Single media-historical case. |
+| CIT-005 | SRC-0006 | `andersenpold2011interface` | Chapter 1, section 1.1 | Interface cultural and aesthetic framing | Publisher description checked. Specific chapter claims require direct reading. |
+| CIT-006 | SRC-0007 | `manovich2013software` | Chapter 1, section 1.1 | Software-culture framing | Publisher description checked. Not case-level causal evidence. |
+
+## Citation reconciliation procedure
+
+At each chapter checkpoint, Codex will compare citation keys used in the chapter against this register and `references.bib`. Orphaned citations, unused bibliography entries, incomplete metadata and citations with weak claim fit are reported before a chapter is marked revised.

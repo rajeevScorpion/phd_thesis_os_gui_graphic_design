@@ -54,7 +54,9 @@ Codex will maintain repository-based memory so that progress survives sessions:
 - `00_project/current_project_state.md` — current phase, evidence status and next priorities;
 - `00_project/session_handoff.md` — precise continuation context between sessions;
 - `01_sources/source_register.md` — verified external and supplied evidence;
+- `01_sources/references.bib` and `01_sources/citation_linkage_register.md` — bibliography records and their in-text uses;
 - `04_assets/asset_register.md` and visual ledgers — provenance and analysis of supplied assets;
+- `04_assets/visual_asset_ledger.md` — planned and inserted figures, charts and tables;
 - chapter files — the controlled working prose;
 - `00_project/decision_log.md` and `05_logs/` — confirmed decisions and material changes;
 - `00_project/cross_chapter_traceability.md` — live dependencies and proposed revisions across chapters;

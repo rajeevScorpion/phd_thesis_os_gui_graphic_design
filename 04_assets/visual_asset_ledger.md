@@ -1,0 +1,53 @@
+---
+status: active figure table and chart control ledger
+created: 2026-09-01
+authority: controls chapter insertion, provenance, captions and final figure bibliography
+---
+
+# Visual Asset Management Ledger
+
+## Scope
+
+This ledger manages every thesis figure, chart, table and diagram from requirement to final insertion. It works with `asset_register.md`, which records the underlying file or dataset. A visual asset is not placed in a chapter without a stable ID, a caption, an analytical purpose and an evidence or source note.
+
+## ID system
+
+| Asset kind | ID pattern | Example |
+|---|---|---|
+| Figure or image | `FIG-CC-NNN` | `FIG-01-001` |
+| Chart or graph | `CHART-CC-NNN` | `CHART-06-002` |
+| Table | `TAB-CC-NNN` | `TAB-04-003` |
+| Source visual file | `VIS-####-REF-##` | `VIS-0101-REF-01` |
+| Dataset | `DATA-CC-NNN` | `DATA-06-001` |
+
+`CC` is the chapter number. IDs are assigned only when a real need has been accepted. A placeholder retains its ID until it is filled or formally removed.
+
+## Insertion rule
+
+Every chapter insertion must state:
+
+1. ID and proposed figure, chart or table number;
+2. short title and descriptive caption;
+3. analytical purpose and the question it helps answer;
+4. source, dataset or author-created basis;
+5. rights or permission status where applicable;
+6. location in the chapter;
+7. status: placeholder, sourced, drafted, reviewed, final or removed.
+
+An author-created diagram still needs a ledger entry. A reproduced image needs provenance, rightsholder, source URL, access date, file dimensions and a decision on publication rights.
+
+## Live asset register
+
+| ID | Kind | Title and chapter location | Analytical purpose | Source or data basis | Rights and citation link | Status | Next action |
+|---|---|---|---|---|---|---|---|
+| FIG-01-001 | Conceptual diagram placeholder | Chapter 1, after section 1.4. `From OS GUI change to conditional cross-media inquiry` | Shows that the thesis tests pathways and rival explanations rather than assuming direct influence. | Author-created conceptual diagram based on the accepted proposal and evidence protocol. | No external visual reproduction. Cite relevant theory sources in surrounding text. | Placeholder | Create after Chapter 2 concepts and Chapter 4 method are stable. |
+
+## Final insertion checklist
+
+1. Confirm that the visual is necessary and referred to in the body text.
+2. Confirm figure or table number, caption, alt text and chapter location.
+3. Confirm that the analytical claim is supported by the underlying source or data.
+4. Confirm provenance, transformations and publication rights.
+5. Link the asset to a source cite key where an external source is used.
+6. Render the chapter and inspect the visual at its final size.
+7. Update this ledger, `asset_register.md` and the chapter-progress table.

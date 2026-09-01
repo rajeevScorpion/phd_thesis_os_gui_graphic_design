@@ -2,6 +2,8 @@ project:
   type: book
   output-dir: 06_exports/site
 
+bibliography: 01_sources/references.bib
+
 book:
   title: "Interface Innovation and Design Language"
   subtitle: "Analyzing the Impact of OS GUI on Emerging Graphic Design Practices"

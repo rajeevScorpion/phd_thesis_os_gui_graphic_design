@@ -14,6 +14,8 @@ Chapter 1 is now a complete first draft grounded in the accepted proposal and in
 
 `00_project/cross_chapter_traceability.md` now controls dependencies and change proposals across chapters. It records two open constraints: the preliminary literature-gap formulation and the absence of linked empirical records.
 
+The thesis now has a visual asset ledger for figures, charts and tables plus a citation linkage register and generated bibliography workflow. Chapter 1 uses linked cite keys and includes one author-created figure placeholder. Final bibliography styling awaits the university citation requirement.
+
 ## Completed foundation work
 
 - Accepted proposal extracted and mapped to the thesis charter, research questions and nine-chapter architecture.
