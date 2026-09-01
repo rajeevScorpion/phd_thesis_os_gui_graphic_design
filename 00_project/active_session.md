@@ -1,10 +1,10 @@
 ---
-active: true
+active: false
 session_id: codex-app-2026-08-31-150-corpus-batch-01
 surface: codex-app
 model: gpt-5.6-terra
 reasoning_effort: medium
-task: Build the 150-artefact visual corpus in source-grounded, mechanism-led acquisition batches
+task: Support text-based source research and prepare manual visual-reference intake for Rajeev
 started_at: 2026-08-31T11:20:00+05:30
 files_expected_to_change:
   - 01_sources/cross_domain_visual_reference_matrix.md
@@ -18,11 +18,12 @@ files_expected_to_change:
   - 00_project/session_handoff.md
   - 05_logs/change_log.md
   - 05_logs/session_log.md
-last_updated: 2026-08-31T13:50:00+05:30
+  - 04_assets/visual_references/README.md
+last_updated: 2026-09-01T10:10:00+05:30
 ---
 
 # Active session
 
-The 30-additional-image acquisition goal is active. Prioritise recognisable brands
-and popular-media artefacts with documented OS-GUI/platform/interface mechanisms;
-retain smaller studio cases only as labelled comparators. The board remains untouched.
+Manual visual-intake structure created and prior visual corpus purged. Rajeev will
+supply candidates manually; do not resume autonomous image acquisition. The next
+session should prioritise text-based research. The board is empty.
