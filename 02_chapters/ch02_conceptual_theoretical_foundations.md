@@ -6,9 +6,7 @@ source_basis: accepted proposal and EP-01 initial source set
 updated: 2026-09-01
 ---
 
-# Conceptual and Theoretical Foundations
-
-## 2.1 Chapter orientation
+## Chapter orientation
 
 The central question of this thesis is not whether operating-system graphical user interfaces are visually designed. That point is already apparent in the practical work of interface design. The question is how an OS GUI can be understood as a design language that may travel, be reworked or be resisted across other areas of graphic design. A useful answer requires more than a list of stylistic similarities. It requires concepts that separate visual description from use, cultural familiarity from direct borrowing and temporal sequence from causal influence.
 
@@ -16,7 +14,7 @@ This chapter establishes the vocabulary and theoretical position for the later h
 
 The chapter uses `OS GUI` as its principal term. This preserves the desktop operating-system focus of the accepted proposal while allowing broader `OS UI` discussions only where non-graphical, mobile, gesture-based or adaptive modalities become relevant. Such distinction is necessary because a GUI is not simply any screen-based experience. It is a historically specific arrangement of windows, icons, menus, pointers, panels, folders, controls and visual feedback through which people operate a graphical computing environment.
 
-## 2.2 GUI, UI, interface and operating-system interface
+## GUI, UI, interface and operating-system interface
 
 An interface is the organised point of relation between a person and a technical system. In practical terms, it makes actions available, presents information and indicates the state of the system. A user interface is the broader arrangement through which this relation is experienced. It may include graphical, textual, auditory, gestural and physical elements. An OS GUI is the graphical layer of an operating system that coordinates applications, files, settings and system-level interaction through recurrent visual and interactive conventions.
 
@@ -28,7 +26,7 @@ Interface criticism offers a related caution. Andersen and Pold frame interfaces
 
 The study does not assume that every such reference comes from a particular operating system. Some interface forms have older roots in print, architecture, office filing and industrial design. A window, for example, was a spatial and graphic device before it became a desktop convention. The analytical task is therefore to establish which visual features are present, when they appeared, how they were circulated and whether there is evidence of a plausible path of influence.
 
-## 2.3 Visual language and design language
+## Visual language and design language
 
 Visual language is used here to mean a patterned set of formal choices through which a design communicates order, emphasis, character and relation. It includes geometry, scale, typography, colour, iconography, imagery, material cues, spacing and composition. A visual language is recognisable not because every instance looks identical, but because recurrent choices establish a family resemblance. It can be formalised through a design system or remain an informal convention shared by designers and audiences.
 
@@ -38,7 +36,7 @@ The distinction helps avoid a common analytical error. A flat colour field in a 
 
 For this purpose, the working codebook separates geometry, depth and material, iconography, typography, colour, spatial organisation, hierarchy, imagery and rendering, affordance, adaptivity and cross-media correspondence. The categories do not presume that a shared code equals influence. They create a repeatable language for comparing an OS GUI with an independently produced visual artefact. Miniukovich, Sulpizio and De Angeli's work on GUI visual complexity is particularly useful here because it shows that complexity can be operationalised rather than left as an intuitive label [@miniukovich2018complexity]. Their comparisons also caution that visual-complexity criteria may not transfer unchanged from a GUI or webpage to a book page. The thesis will therefore use the codebook as a comparative device, not as a universal scale.
 
-## 2.4 Aesthetics, usability and user experience
+## Aesthetics, usability and user experience
 
 Interface aesthetics concern how a system is perceived and felt through its visible and experiential qualities. Usability concerns whether people can understand, learn and use it effectively in relation to particular tasks. User experience is broader again, bringing together pragmatic, affective, social and contextual aspects of interaction. These constructs overlap, but they should not be collapsed into one another.
 
@@ -48,7 +46,7 @@ Lavie and Tractinsky offer a complementary vocabulary by distinguishing classica
 
 This limitation matters for RQ2.2, which asks about usability metrics and cross-disciplinary design norms. A graphic designer may borrow interface-like hierarchy because it assists quick scanning, because it communicates technical modernity or because it carries cultural recognition. The same visible arrangement can therefore have several functions. It would be inaccurate to infer a usability objective merely from the use of a grid, icon or button-like form in a non-interactive artefact. The thesis will distinguish functional affordance from visual quotation and will ask what evidence connects either one to a stated design intention or audience response.
 
-## 2.5 Affordance, metaphor and convention
+## Affordance, metaphor and convention
 
 Affordance is used in this thesis as a relational concept. A visual element can suggest a possible action, but that suggestion depends on the user's prior knowledge, the surrounding context and the actual capabilities of the system. In an interactive environment, a button-like form may invite pressing and a folder icon may suggest opening or grouping. In a poster, the same forms may function only as signs. They can still evoke the memory of interaction, but they do not offer the underlying action.
 
@@ -56,7 +54,7 @@ Metaphor has historically helped graphical interfaces make unfamiliar computatio
 
 This does not make metaphor a simple one-way transfer from physical culture to digital culture. Graphic design, office systems, product labelling and spatial signage already supplied many organisational models. The OS GUI selected, standardised and made some of them routinely visible to large populations. The later historical chapter will examine this process through specific platform changes. The case-study chapter will ask whether a particular cross-media use is direct borrowing, shared convention, strategic quotation or a parallel response to the same social and technical condition.
 
-## 2.6 Graphic design principles within interfaces
+## Graphic design principles within interfaces
 
 The visual organisation of an OS GUI draws on principles familiar to graphic design. Typography establishes hierarchy and system voice. Grids and alignment make dense information scannable. Colour differentiates status, groups related elements and directs attention. Icons combine symbolic reference with spatial economy. Gestalt relations such as proximity, similarity, contrast and enclosure help users perceive grouped functions before reading every label. These principles do not cease to be graphic-design principles when they appear on a screen. They acquire additional consequences because they are connected to action, feedback and sequence.
 
@@ -64,7 +62,7 @@ An interface also makes time part of visual organisation. A hover state, selecti
 
 The relation between screen and print should likewise be treated as reciprocal but uneven. A designer working on an interface may draw on editorial hierarchy, signage systems or corporate identity. A designer working in print may in turn borrow the clarity, modularity or cultural associations of a familiar interface. Vered's analysis of a Y2K television "windows interface" aesthetic offers a useful example of cross-media interface form being studied within institutional and commercial context [@vered2002televisual]. It supports the possibility of such analysis, but it cannot establish a general history of OS-GUI influence. Each case requires its own evidence.
 
-## 2.7 Technological conditions, mediation and creative agency
+## Technological conditions, mediation and creative agency
 
 The thesis rejects a simple technological-determinist account in which every operating-system innovation produces an equivalent change in graphic design. Technology creates conditions and constraints. Display resolution, colour capability, input devices, operating-system conventions, software tools and distribution platforms can widen or narrow what is practical and familiar. They do not decide which formal language a designer must use.
 
@@ -72,7 +70,7 @@ Creative agency operates within these conditions. Designers interpret a platform
 
 Mediation is the term used here for the processes between a technical form and a later graphic artefact. Possible mediators include design software, platform guidelines, shared professional education, online portfolios, client demands, advertising, magazines, design awards and user familiarity. These pathways will be recorded wherever evidence is available. When no pathway is documented, the analysis will remain at the level of resemblance or contextual co-occurrence. This safeguards the thesis from confusing a plausible interpretation with proof.
 
-## 2.8 Diffusion, translation and co-evolution
+## Diffusion, translation and co-evolution
 
 Diffusion is a useful but limited way of thinking about how an innovation or convention becomes more widely adopted. In this study, it does not mean that a visual feature moves unchanged from an operating system into every other design field. What moves may be a technical pattern, a style, a metaphor, a production method or an expectation of how information should be arranged. Translation is often a more accurate word because the form is altered by the medium and its purpose.
 
@@ -80,7 +78,7 @@ The study will use five distinct claim levels. First, resemblance identifies a f
 
 Co-evolution provides the broader model. Operating systems, graphic-design practice, media industries, hardware, education and audience expectations may influence one another over time. The direction and strength of influence can differ by period and category. In some cases graphic-design conventions may be incorporated into interface systems. In others a highly visible interface convention may be translated into branding or editorial work. In still others, both domains may be responding to the same conditions. The study's contribution depends on preserving these differences rather than forcing them into a single story.
 
-## 2.9 Forecasting and conceptual synthesis
+## Forecasting and conceptual synthesis
 
 The thesis proposes that OS-GUI change may be considered as a conditional leading signal for emerging graphic-design practice. Conditional is the important term. A visual or interaction change in a major platform becomes a meaningful signal only when it is historically dated, widely exposed, compatible with a relevant graphic medium, mediated through identifiable channels and supported by later evidence of translation or adoption. A single release announcement or a fashionable interface treatment is not a forecast.
 
@@ -96,7 +94,7 @@ The conceptual model for the thesis can be stated as follows. An OS GUI introduc
 
 This model guides the rest of the thesis. Chapter 3 supplies the historical chronology of major OS-GUI changes. Chapter 4 translates the concepts into a documented research design and coding procedure. Chapter 5 applies the codebook to registered visual cases. Chapter 6 reports empirical evidence only when the underlying records are available. Chapter 7 uses the resulting historical and empirical evidence to test whether particular interface changes can function as conditional signals for design forecasting. In this sequence, theory is not a substitute for evidence. It is the means by which evidence can be compared, questioned and interpreted with care.
 
-## 2.10 Chapter summary
+## Chapter summary
 
 This chapter has defined the OS GUI as both an operational system and a visual-cultural object. It has separated visual language from broader design language, aesthetics from usability and resemblance from evidence of influence. It has also positioned technological conditions, creative agency and mediation as connected rather than competing explanations. The resulting framework does not assume that graphic design follows operating systems. It creates a disciplined way to investigate when a relationship exists, how it might operate and when another explanation is more convincing.
 

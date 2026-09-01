@@ -5,8 +5,6 @@ status: placeholder
 updated: 2026-08-07
 ---
 
-# Chapter 6: Empirical Findings
-
 No findings are drafted at proposal stage. This file deliberately prevents planned methods or expected outcomes from being written as completed research.
 
 ## Expected reporting structure
@@ -31,4 +29,3 @@ No findings are drafted at proposal stage. This file deliberately prevents plann
 - Present effect sizes or uncertainty where applicable.
 - Link every table and figure to its underlying dataset or analysis record.
 - Do not imply causation from correlation or chronological proximity alone.
-

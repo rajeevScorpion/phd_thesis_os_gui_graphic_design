@@ -6,8 +6,6 @@ source_basis: accepted proposal
 updated: 2026-08-07
 ---
 
-# Chapter 3: Historical Evolution of OS GUI Design Language
-
 ## Chapter purpose
 
 Develop a documented and visually analysed history of OS GUI change, then identify candidate relationships with contemporaneous graphic design practice.
@@ -56,4 +54,3 @@ Each screenshot or interface image must have:
 ## Link to research questions
 
 This chapter primarily supports RQ1 and supplies the historical input to RQ3. Claims of influence will be developed through the paired cases in Chapter 5, not inferred from visual resemblance alone.
-

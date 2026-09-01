@@ -7,9 +7,7 @@ updated: 2026-09-01
 style_guide: 00_project/chapter_writing_style_guide.md
 ---
 
-# Chapter 1: Introduction and Research Context
-
-## 1.1 Introduction
+## Introduction
 
 Graphical user interfaces are often discussed as technical systems that make digital devices usable. This description is necessary but incomplete. An operating system GUI also arranges visual attention. It gives ordinary users repeated encounters with icons, typography, colour, hierarchy, spatial grouping, motion and states of interaction. Such encounters do not automatically determine how graphic design develops outside the screen. They do, however, make certain ways of organising visual information familiar, practical and culturally visible.
 
@@ -23,7 +21,7 @@ The study is situated at the intersection of HCI, graphic design, visual culture
 
 This chapter introduces the research context, problem and preliminary gap. It records the accepted objectives and research questions, explains the scope of the study and sets out the intended contribution. It also explains the structure of the thesis and the evidence safeguards that govern the later chapters.
 
-## 1.2 Background and context
+## Background and context
 
 The visual language of an OS GUI develops through a combination of technological constraints, design decisions, platform strategy and changing user expectations. At different points in desktop-interface history, designers have relied on physical metaphors, pictorial icons, dense toolbars, layered windows, flat surfaces, grid systems, adaptive colour and more context-sensitive forms of interaction. These shifts are not simply matters of style. They are linked to changes in displays, input devices, computing power, accessibility requirements, software ecosystems and the everyday competence of users.
 
@@ -37,7 +35,7 @@ There are historical examples of interface forms entering broader media discours
 
 The background to this study is therefore one of proximity rather than presumed causation. OS GUIs, creative software, media platforms and graphic design share visual principles such as grouping, contrast, hierarchy, colour and image-text relations. They also share audiences who have learned to recognise certain interaction and information patterns. Whether this proximity becomes influence in a particular case remains an empirical and interpretive question.
 
-## 1.3 Research problem
+## Research problem
 
 The research problem arises from a mismatch between the scale of interface culture and the available explanation of its relationship with graphic design. HCI has developed substantial knowledge about usability, interaction and interface aesthetics. Media and software studies have examined interfaces as cultural forms. Graphic design scholarship has addressed visual language, visual communication, typography, identity and media change. Yet these bodies of work do not automatically provide a method for showing how a dated OS GUI feature may relate to a later or concurrent change in another graphic-design domain.
 
@@ -51,7 +49,7 @@ The third issue concerns pedagogy and professional boundaries. Contemporary desi
 
 Together, these issues make the topic suitable for a mixed-method and exploratory-predictive study. Historical analysis can identify visual and technological shifts. Cross-media cases can test whether particular pathways are documented. Professional and expert evidence can provide perspectives on adoption, interpretation and future relevance. A forecasting framework can then be assessed as a conditional model rather than a deterministic prediction.
 
-## 1.4 Preliminary research gap
+## Preliminary research gap
 
 The literature reviewed at the start of this project establishes several adjacent fields. Interface-aesthetics research addresses the relation between visual form and perceived usability. Interface criticism examines the cultural and aesthetic dimensions of interfaces. Software and media studies address the role of software in cultural production. These fields are necessary for the thesis but they do not yet settle its central question.
 
@@ -69,7 +67,7 @@ Proposed diagram: OS GUI change moves through exposure, design practice and poss
 
 The literature review in Chapter 2 will refine or revise this preliminary gap after a broader, transparent search across HCI, design history, visual communication, media studies and design forecasting. The final thesis will not describe the gap as established until that review has been completed and its sources have been verified.
 
-## 1.5 Aim, objectives and research questions
+## Aim, objectives and research questions
 
 The aim of this study is to examine how OS GUI design language relates to emerging graphic design practices and to assess whether GUI innovations can be used as conditional signals within a graphic-design forecasting framework.
 
@@ -103,7 +101,7 @@ The research questions are as follows.
 
 The wording is retained from the accepted proposal and normalised in the thesis charter for readability. The final submission will be checked against the institutionally registered wording.
 
-## 1.6 Scope and delimitations
+## Scope and delimitations
 
 The study has a defined core and several controlled comparison layers. Its principal historical focus is desktop OS GUI design, especially Windows from 98 to 11 and macOS from Classic to Ventura. These platforms provide the main chronology because they have long public histories and because the accepted proposal identifies them as the central objects of study.
 
@@ -115,7 +113,7 @@ The study does not assume that an interface feature causes a graphic-design tren
 
 The final empirical scope depends on the actual available corpus, survey, interview and Delphi records. This draft does not report participant numbers, coding reliability, consensus levels or findings because those records have not yet been linked to the thesis repository. Similarly, the visual corpus will be built only from files supplied by the researcher and directly checked sources. These are evidence limits, not weaknesses to conceal.
 
-## 1.7 Significance of the study
+## Significance of the study
 
 The study has potential significance for several groups. For design research, it brings together bodies of work that are often discussed separately: OS GUI history, visual language, cross-media graphic design and futures thinking. The intended value is methodological as well as descriptive. The thesis proposes a way to ask what kind of evidence is needed before a visual correspondence can be described as influence.
 
@@ -125,7 +123,7 @@ For design education, the study may provide a basis for discussing interface and
 
 For forecasting practice, the study explores whether GUI changes can be treated as one source of early signal evidence. It does not propose that a new operating system feature predicts a future style by itself. Forecasts must consider adoption pathways, platform reach, competing influences, uncertainty and the possibility that a signal will not travel beyond its original context.
 
-## 1.8 Intended contribution
+## Intended contribution
 
 The thesis aims to make four related contributions.
 
@@ -133,7 +131,7 @@ First, it will provide a historically grounded account of selected OS GUI aesthe
 
 These are intended contributions, not completed findings. Their status will be tested in the later chapters through historical evidence, cross-media cases, empirical materials and forecasting validation. The contribution of the thesis will therefore depend on the quality of the evidence trail rather than the novelty of the topic alone.
 
-## 1.9 Structure of the thesis
+## Structure of the thesis
 
 Chapter 2 develops the conceptual and theoretical foundations of the study. It defines OS GUI, visual language, aesthetics, affordance, usability, diffusion, technological mediation, creative agency and design forecasting.
 
@@ -151,7 +149,7 @@ Chapter 8 integrates the findings in relation to the research questions. It cons
 
 Chapter 9 concludes the thesis by summarising the argument, contributions, limitations and future research directions.
 
-## 1.10 Chapter conclusion
+## Chapter conclusion
 
 This chapter has positioned the operating system GUI as both a functional interface and a possible visual-cultural influence. It has also set a clear limit on the study's claims. Repeated visual exposure, shared design principles and temporal proximity are not sufficient to establish influence. The thesis will examine specific historical and cross-media relationships through explicit evidence categories, documented pathways and rival explanations.
 

@@ -6,8 +6,6 @@ source_basis: accepted proposal
 updated: 2026-08-07
 ---
 
-# Chapter 7: GUI-Driven Design Forecasting Framework
-
 ## Chapter purpose
 
 Present the thesis's proposed original framework for assessing whether and how OS GUI innovations can function as leading indicators of broader graphic design change.
@@ -46,4 +44,3 @@ The framework must add more than a visual trend checklist. It should explain:
 - gesture-based navigation;
 - spatial or immersive 3D elements;
 - AI-driven personalisation.
-

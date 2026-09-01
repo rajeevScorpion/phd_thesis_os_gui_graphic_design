@@ -6,8 +6,6 @@ source_basis: accepted proposal
 updated: 2026-08-07
 ---
 
-# Chapter 4: Research Design and Methodology
-
 ## Methodological orientation
 
 The accepted proposal adopts a mixed-methods, exploratory-predictive design. It combines historical and visual evidence with professional perception and expert foresight.
@@ -61,4 +59,3 @@ The proposal currently includes enough methods for several separate studies. The
 - anonymised data dictionary;
 - traceability from evidence to findings;
 - deviations from the proposal and their justification.
-

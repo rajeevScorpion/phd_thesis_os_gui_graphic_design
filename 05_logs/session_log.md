@@ -7,3 +7,4 @@
 - Reoriented active work toward text-based evidence research.
 - Added the thesis chapter-writing style guide and completed the first draft of Chapter 1. Full Quarto HTML render passed.
 - Completed the first draft of Chapter 2 with linked citations, a controlled Figure 2.1 placeholder and a successful full Quarto HTML render. Its conceptual claims remain subject to the documented EP-01 and EP-03 literature-review expansion.
+- Corrected the duplicated chapter-heading and incorrect chapter-numbering issue in the rendered Quarto book. Full HTML render passed with Chapter 1 and Chapter 2 correctly numbered.

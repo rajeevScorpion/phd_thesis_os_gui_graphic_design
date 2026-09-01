@@ -1,7 +1,4 @@
----
-title: "Interface Innovation and Design Language"
-subtitle: "Analyzing the Impact of OS GUI on Emerging Graphic Design Practices"
----
+# Interface Innovation and Design Language {.unnumbered}
 
 ::: {.draft-notice}
 ## Research draft
@@ -30,7 +27,7 @@ This table is updated after every meaningful chapter checkpoint. Detailed eviden
 | Chapter | Current status |
 |---|---|
 | 1. Introduction and Research Context | First draft complete |
-| 2. Conceptual and Theoretical Foundations | Outline only |
+| 2. Conceptual and Theoretical Foundations | First draft complete |
 | 3. Historical Evolution of OS GUI Design Language | Outline only |
 | 4. Research Design and Methodology | Protocol seed. Actual study records pending. |
 | 5. Cross-Media Case Studies and Visual Analysis | Evidence-gated scaffold. Visual corpus pending. |
@@ -41,4 +38,4 @@ This table is updated after every meaningful chapter checkpoint. Detailed eviden
 
 ## Last project update
 
-1 September 2026: Chapter 1 first draft completed and the chapter progress table updated. See the project state and session handoff records for operational detail.
+1 September 2026: Chapters 1 and 2 first drafts completed and the chapter progress table updated. See the project state and session handoff records for operational detail.

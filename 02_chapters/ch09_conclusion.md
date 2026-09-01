@@ -5,8 +5,6 @@ status: placeholder
 updated: 2026-08-07
 ---
 
-# Chapter 9: Conclusion
-
 ## Planned structure
 
 1. Restatement of the research problem
@@ -23,4 +21,3 @@ updated: 2026-08-07
 The proposal already identifies forecasting uncertainty, researcher and participant bias, sample representativeness, case-study generalisability, platform scope, non-peer-reviewed industry sources and the limits of expert foresight. These points will be revised to reflect what actually occurs during the study.
 
 No conclusions will be drafted as findings until the empirical and analytical chapters are complete.
-

@@ -5,8 +5,6 @@ status: evidence-gated scaffold
 updated: 2026-09-01
 ---
 
-# Chapter 5: Cross-Media Case Studies and Visual Analysis
-
 ## Chapter purpose
 
 Test proposed influence pathways through systematically selected, time-bounded and source-grounded comparisons rather than visual resemblance alone.

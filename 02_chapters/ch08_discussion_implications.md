@@ -5,8 +5,6 @@ status: placeholder with proposal seed
 updated: 2026-08-07
 ---
 
-# Chapter 8: Discussion and Implications
-
 ## Chapter purpose
 
 Integrate historical, visual and participant evidence; answer the registered research questions; explain the contribution; and consider implications for practice, education and further research.
@@ -32,4 +30,3 @@ Integrate historical, visual and participant evidence; answer the registered res
 ## Proposal-derived educational concern
 
 The proposal argues that interface design and traditional graphic design are often pedagogically separated even though contemporary visual communication increasingly crosses these boundaries. This will remain a proposed implication until supported by curriculum evidence, educator/designer testimony or a clearly delimited secondary analysis.
-
