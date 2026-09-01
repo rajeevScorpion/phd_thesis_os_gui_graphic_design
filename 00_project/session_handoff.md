@@ -11,6 +11,7 @@ subagents: none
 ## Thirty-day writing programme
 
 - The active working agreement is `00_project/collaboration_contract.md`.
+- Chapter 1 has been drafted at `02_chapters/ch01_introduction.md` and the full Quarto book rendered successfully on 2026-09-01. It follows `00_project/chapter_writing_style_guide.md` and contains a provisional chapter-local reference list pending the final citation-system decision.
 - The evidence dashboard is complete at `00_project/evidence_dashboard.md`; the active task is EP-01, the source-grounded research-gap and conceptual-vocabulary pack.
 - EP-01 has an initial six-source note at `01_sources/research_papers/ep01_interface_visual_culture_notes.md` and corresponding `SRC-0002`–`SRC-0007` records. It establishes adjacent interface-aesthetics, cultural-interface and software-culture fields, but does not yet confirm the proposed cross-media research gap.
 

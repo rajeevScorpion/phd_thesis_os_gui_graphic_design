@@ -8,6 +8,8 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
 
+Chapter 1 is now a complete first draft grounded in the accepted proposal and initial EP-01 sources. Its research-gap formulation remains explicitly preliminary pending the broader literature review.
+
 `00_project/evidence_dashboard.md` now controls chapter readiness, evidence packs, evidence gates and the first writing sequence.
 
 ## Completed foundation work

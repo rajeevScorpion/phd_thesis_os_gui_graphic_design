@@ -60,4 +60,5 @@ authority: operational planning; not a findings record
 
 | Date | Evidence added/verified | Chapter prose added/revised | Decisions/gaps | Next action |
 |---|---|---|---|---|
+| 2026-09-01 | No new sources; used the accepted proposal, charter and EP-01 only | Completed Chapter 1 first draft at 3,191 words | The literature gap remains preliminary pending direct cross-media review | Build the remaining EP-01 search and then revise the Chapter 1 gap section |
 | 2026-09-01 | Registered SRC-0002–SRC-0007; initial EP-01 notes distinguish interface-aesthetics/cultural theory from cross-media influence evidence | None | Empirical and visual records remain unavailable; literature gap remains preliminary | Expand direct cross-media/diffusion search and map Chapter 1 claims |

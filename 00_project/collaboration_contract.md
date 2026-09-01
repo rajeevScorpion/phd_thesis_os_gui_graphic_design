@@ -69,6 +69,7 @@ At each coherent checkpoint, Codex updates the relevant records and commits the 
 - Preserve negative/deviant cases and rival explanations.
 - Do not manufacture citations, quotations, participant responses, data, completed research activity or findings.
 - Treat visuals supplied by Rajeev as research inputs, not automatically cleared for publication.
+- Apply `00_project/chapter_writing_style_guide.md` to every chapter drafted or revised by Codex.
 
 ## Thirty-day production rhythm
 

@@ -6,6 +6,8 @@
 - Activated a 30-day programme to produce an evidence-traceable full thesis draft while retaining explicit verification gates for missing data, sources, rights and final claims.
 - Added `00_project/evidence_dashboard.md`, a chapter-readiness and evidence-pack plan; reset Chapter 5's stale candidate-list language to the approved manual visual-intake workflow.
 - Began EP-01 with six inspected scholarly/publisher records on interface aesthetics, visual complexity, interface culture and software culture. Their source notes keep conceptual framing distinct from evidence of cross-media influence.
+- Added the binding chapter-writing style guide: plain Indian academic English, no en or em dashes, no Oxford comma and natural evidence-led prose without deliberate errors.
+- Replaced the Chapter 1 seed with a complete 3,191-word first draft. The book renders successfully and the chapter keeps its research-gap claim provisional until the direct cross-media literature review is completed.
 
 ## 2026-09-01 - Visual-corpus reset and manual intake structure
 
