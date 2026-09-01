@@ -11,7 +11,7 @@ subagents: none
 ## Thirty-day writing programme
 
 - The active working agreement is `00_project/collaboration_contract.md`.
-- Start with the Days 1–3 evidence dashboard, chapter outline, source-research queue and method/data-gap audit.
+- The evidence dashboard is complete at `00_project/evidence_dashboard.md`; the active task is EP-01, the source-grounded research-gap and conceptual-vocabulary pack.
 
 ## Current operating decision
 

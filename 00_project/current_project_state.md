@@ -8,6 +8,8 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
 
+`00_project/evidence_dashboard.md` now controls chapter readiness, evidence packs, evidence gates and the first writing sequence.
+
 ## Completed foundation work
 
 - Accepted proposal extracted and mapped to the thesis charter, research questions and nine-chapter architecture.

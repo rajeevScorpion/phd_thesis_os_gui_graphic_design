@@ -4,6 +4,7 @@
 
 - Established `00_project/collaboration_contract.md` as the active working agreement for research, ideation, analysis, representation, drafting, review and repository-based project memory.
 - Activated a 30-day programme to produce an evidence-traceable full thesis draft while retaining explicit verification gates for missing data, sources, rights and final claims.
+- Added `00_project/evidence_dashboard.md`, a chapter-readiness and evidence-pack plan; reset Chapter 5's stale candidate-list language to the approved manual visual-intake workflow.
 
 ## 2026-09-01 - Visual-corpus reset and manual intake structure
 

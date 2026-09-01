@@ -1,8 +1,8 @@
 ---
 chapter: 5
 title: Cross-Media Case Studies and Visual Analysis
-status: seed
-updated: 2026-08-30
+status: evidence-gated scaffold
+updated: 2026-09-01
 ---
 
 # Chapter 5: Cross-Media Case Studies and Visual Analysis
@@ -22,17 +22,19 @@ Test proposed influence pathways through systematically selected, time-bounded a
 - Adaptive grids and modular organisation in spatial or environmental graphics
 - Interface iconography and simplification in identity systems
 
-## Balanced visual-reference sampling frame
+These are research prompts, not claims or selected cases.
 
-The first-pass 1998–2025 coverage matrix is maintained in [`01_sources/cross_domain_visual_reference_matrix.md`](../01_sources/cross_domain_visual_reference_matrix.md). It contains 30 anchor candidates across six time bands and five non-digital media strata. These candidates are planning references, not thesis findings; each must pass corpus-coverage, provenance, rights and coder-reliability checks before analysis.
+## Manual visual-reference sampling frame
 
-The matrix deliberately retains counterexamples such as the iPod silhouette campaign, the Obama *HOPE* poster, *Bloomberg Businessweek*, and retro-derived Burger King/THIX work. Their presence prevents a chronology of visual similarity from being mistaken for a one-directional GUI influence narrative.
+The corpus is reset to zero registered cases. Rajeev will supply candidate visual files through `04_assets/visual_references/incoming_unregistered/`; only files that pass direct-source, provenance, rights and coding checks will become cases. The coverage matrix retains six time bands and five non-digital media strata, with India-origin, international and comparative/deviant positions.
 
-## Case selection criteria to develop
+Counterexamples are a required sampling position, not an optional add-on. They prevent a chronology of visual similarity from being mistaken for one-directional GUI influence.
+
+## Case selection criteria
 
 - direct relevance to a registered research question;
 - clear date boundaries;
-- accessible primary artefacts;
+- accessible primary artefacts and source documentation;
 - evidence of circulation or adoption;
 - more than superficial visual similarity;
 - opportunity to test alternative explanations;
@@ -49,3 +51,7 @@ The matrix deliberately retains counterexamples such as the iPod silhouette camp
 7. Alternative explanations
 8. Findings and confidence level
 9. Relevance to RQ1/RQ2/RQ3
+
+## Evidence gate
+
+No case-level finding will be drafted until the source-grounded visual, relevant documentation, visual codes, evidence-ladder assessment and rival explanation are recorded.
