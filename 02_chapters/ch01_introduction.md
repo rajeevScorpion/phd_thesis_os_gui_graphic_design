@@ -137,17 +137,14 @@ Chapter 2 develops the conceptual and theoretical foundations of the study. It d
 
 Chapter 3 provides a documented history of OS GUI design language. It traces key periods in Windows and macOS development and identifies the visual and technological attributes that later chapters compare across media.
 
-Chapter 4 explains the research design. It sets out the pragmatist mixed-method orientation, sampling, visual codebook, evidence ladder, case selection rules, provenance requirements and procedures for integrating historical, visual, participant and foresight evidence.
+Chapter 4 presents the cross-media visual-analysis design and comparative case-study approach. It sets out sampling, the visual codebook, evidence ladder, case-selection rules, provenance requirements and procedures for relating historical, visual and participant evidence.
 
-Chapter 5 presents the cross-media case studies and visual analysis. It will include only cases supported by registered visual material, direct sources and explicit consideration of alternative explanations.
+Chapter 5 presents empirical research and findings. It will report only material for which the relevant study records, analysis trail and evidence limitations have been audited.
 
-Chapter 6 reports the empirical findings from the actual content analysis, survey, interviews and Delphi work. It will distinguish descriptive results from interpretation and will report disagreement, exclusions and limitations.
+Chapter 6 presents the GUI-driven design forecasting framework. It explains the inputs, translation pathways, scenario logic, application procedure and boundary conditions. It is an evidence-grounded proposed framework, not an empirically validated predictive tool.
 
-Chapter 7 presents the GUI-driven design forecasting framework. It explains the inputs, translation pathways, scenario logic, validation process and boundary conditions of the framework.
+Chapter 7 concludes the thesis by summarising the argument, contributions, limitations and future research directions.
 
-Chapter 8 integrates the findings in relation to the research questions. It considers the balance between technology, institutions, culture and creative agency, then discusses implications for practice and education.
-
-Chapter 9 concludes the thesis by summarising the argument, contributions, limitations and future research directions.
 
 ## Chapter conclusion
 

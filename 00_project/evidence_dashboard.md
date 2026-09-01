@@ -21,10 +21,9 @@ authority: operational planning; not a findings record
 | 3. Historical OS GUI evolution | Build with evidence | Period structure and coding dimensions | Dated primary OS artefacts/guidelines plus carefully selected historical scholarship |
 | 4. Methodology | Ready to draft as protocol | Pragmatist mixed-method rationale, codebook, evidence ladder, provenance and planned integration | Actual methods performed, sample/instrument/ethics records, deviations and analysis files |
 | 5. Cross-media cases/visual analysis | Evidence-gated | Case template, sampling rule, codebook and influence safeguards | Rajeev-supplied visual files, direct sources, completed corpus coding and documented pathways/rivals |
-| 6. Empirical findings | Evidence-gated | Reporting architecture and empty table shells | Actual corpus, survey, interview and Delphi data; analysis outputs and audit trail |
-| 7. Forecasting framework | Build with evidence | Framework architecture, assumptions, scenario logic and validation design | Historical tests, emerging-signal evidence and any expert/Delphi validation record |
-| 8. Discussion/implications | Evidence-gated | Integration structure and conditional implication logic | Verified findings from Chapters 5–7 and RQ-by-RQ synthesis |
-| 9. Conclusion | Evidence-gated | Scope of final summary, limitations and future-research structure | Actual RQ answers, contributions and validated limitations |
+| 6. Empirical findings | Evidence-gated | Reporting architecture and paper-level study summaries | Underlying survey, interview, corpus, ethics and analysis records for any reported study reused in the thesis |
+| 7. Forecasting framework | Build with evidence | Framework architecture, assumptions, scenario logic and future-validation agenda | Historical and cross-media evidence sufficient to derive the framework. Empirical validation is outside thesis scope. |
+| 7. Conclusion, limitations and future recommendations | Evidence-gated | Integrated RQ-by-RQ synthesis and implications | Verified findings from Chapters 3–6 and a final contribution audit |
 
 ## Table 1.4: Chapter Progress Control
 
@@ -33,14 +32,12 @@ This is the live project-management table requested for chapter progress. It is 
 | Chapter | Current status | Evidence status | Next writing action | Completion check |
 |---|---|---|---|---|
 | 1. Introduction and Research Context | First draft complete | Initial conceptual sources registered. Gap claim remains preliminary. | Expand cross-media literature review then revise the gap section. | Source audit, style check and Quarto render. |
-| 2. Conceptual and Theoretical Foundations | First draft complete | Initial EP-01 sources mapped. Broader theory and direct diffusion review remain in progress. | Extend EP-01 and EP-03, then revise the source base and conceptual model. | Claim-to-source audit and chapter render. |
-| 3. Historical Evolution of OS GUI Design Language | First draft complete | Initial EP-02 primary chronology set registered. Screenshot and independent-history records remain incomplete. | Extend EP-02, then revise period detail and the chronology figure. | Date and source audit with GUI evidence register. |
-| 4. Research Design and Methodology | Protocol seed | Method protocol available. Actual study records pending. | Convert protocol into chapter prose and mark unverified actual-method fields. | Method coherence and evidence audit. |
-| 5. Cross-Media Case Studies and Visual Analysis | Evidence-gated scaffold | Manual visual corpus is empty. | Register and code Rajeev-supplied cases. | Corpus, provenance, code and rival-explanation audit. |
-| 6. Empirical Findings | Evidence-gated scaffold | No empirical records linked in repository. | Ingest verified data and report actual outputs. | Data, analysis and table audit. |
-| 7. Forecasting Framework | Outline only | Framework seed available. Validation evidence pending. | Draft framework logic and validation plan. | Historical test and expert-evidence audit. |
-| 8. Discussion and Implications | Evidence-gated scaffold | Depends on findings. | Integrate verified answers by research question. | RQ traceability audit. |
-| 9. Conclusion | Evidence-gated scaffold | Depends on completed argument. | Draft final synthesis after Chapter 8. | Contribution and limitation audit. |
+| 2. Literature Review and Conceptual Foundations | First draft complete | Initial EP-01 sources mapped. Broader theory and direct diffusion review remain in progress. | Extend EP-01 and EP-03, then revise the source base and conceptual model. | Claim-to-source audit and chapter render. |
+| 3. Historical and Archival Analysis of OS GUI Design Language | First draft complete | Initial EP-02 primary chronology set registered. Screenshot and independent-history records remain incomplete. | Extend EP-02, then revise period detail and the chronology figure. | Date and source audit with GUI evidence register. |
+| 4. Cross-Media Visual Analysis and Comparative Case Studies | Evidence-gated scaffold | Manual visual corpus is empty. SRC-0015 has a reported but unverified 200-artefact study. | Register and code Rajeev-supplied cases and audit any reusable paper records. | Corpus, provenance, code and rival-explanation audit. |
+| 5. Empirical Research and Findings | Evidence-gated scaffold | Three supplied papers report empirical material, but no underlying records are linked. | Audit and ingest reusable data before reporting actual outputs. | Data, analysis, ethics and table audit. |
+| 6. GUI-Driven Design Forecasting Framework | Evidence-gated scaffold | Framework seed available. Formal validation is excluded from scope. | Draft framework logic, assumptions, application procedure and future-validation agenda. | Evidence-boundary and RQ traceability audit. |
+| 7. Conclusion, Limitations and Future Recommendations | Evidence-gated scaffold | Depends on completed argument. | Draft final synthesis after Chapters 3 to 6. | Contribution and limitation audit. |
 
 ## Evidence packs to build
 
@@ -52,16 +49,16 @@ This is the live project-management table requested for chapter progress. It is 
 | EP-04: Method and evidence-control | Make the mixed-method design reproducible and proportionate | Existing protocol plus actual instruments/data supplied by Rajeev | Chapter 4; Chapters 5–7 |
 | EP-05: Cross-media cases | Test claims at case level | Rajeev-supplied visual artefacts, provenance records and designer/client documentation | Chapter 5 |
 | EP-06: Empirical record | Present what was actually done and found | Corpus, survey, interview, Delphi, ethics and analysis materials supplied by Rajeev | Chapter 6; Chapters 7–9 |
-| EP-07: Forecasting validation | Test a conditional framework | Historical cases, scenario record, expert outputs and hindcast protocol | Chapter 7; Chapters 8–9 |
+| EP-07: Forecasting framework derivation | Build a conditional framework without claiming predictive validation | Historical cases, cross-media analysis and explicit assumptions | Chapter 7; Chapters 8–9 |
 
 ## Evidence only Rajeev must supply
 
 1. Actual study corpus and the status of its coding/reliability work.
 2. Survey data, participant counts, instruments, recruitment and exclusions.
 3. Interview transcripts/notes, consent status and analysis records.
-4. Delphi instruments, panel details, rounds, outputs, consensus rule and dissent.
+4. Any Delphi instruments, panel details, rounds, outputs, consensus rule and dissent that are available. These are not required for framework validation, which is outside scope.
 5. Ethics approval/exemption and data-handling documentation.
-6. Taylor & Francis publication DOI/final citation, if it is to be claimed.
+6. Exact publication or presentation status and DOI/final citation for each supplied research paper, plus the underlying artefact, interview and analysis records needed for thesis reuse.
 7. University citation, formatting and submission requirements.
 
 ## First writing sequence

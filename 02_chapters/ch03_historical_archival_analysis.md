@@ -1,6 +1,6 @@
 ---
 chapter: 3
-title: Historical Evolution of OS GUI Design Language
+title: Historical and Archival Analysis of OS GUI Design Language
 status: first draft
 source_basis: accepted proposal and EP-02 initial primary chronology set
 updated: 2026-09-01
@@ -8,11 +8,11 @@ updated: 2026-09-01
 
 ## Chapter orientation
 
-This chapter develops a working history of OS GUI design language for the thesis. Its purpose is not to treat interface history as a smooth movement from old to new, or to assume that an operating system directly determines graphic-design change. It identifies significant platform shifts, the visual and interaction principles associated with them and the conditions that later comparison must take into account. The resulting chronology supports RQ1 and provides historical inputs for the forecasting framework in Chapter 7.
+This chapter develops a working history of OS GUI design language for the thesis. Its purpose is not to treat interface history as a smooth movement from old to new, or to assume that an operating system directly determines graphic-design change. It identifies significant platform shifts, the visual and interaction principles associated with them and the conditions that later comparison must take into account. The resulting chronology supports RQ1 and provides historical inputs for the forecasting framework in Chapter 6.
 
 The primary focus is the desktop GUI, particularly Windows and macOS. Windows is useful because it established widely encountered conventions in mass-market personal computing. The Mac line is equally important because it developed a distinctive approach to desktop appearance, application behaviour and system coherence. Mobile systems, web design systems and spatial interfaces are treated as contextual comparators where needed, not as replacements for the study's desktop focus.
 
-Historical platform accounts require care. Corporate release records reliably document stated features, release positioning and official design language. They do not independently prove usability, public reception or cross-media influence. The chapter therefore describes interface changes first. Claims about their circulation into branding, editorial work, packaging or environmental graphics remain for the evidence-controlled case analysis in Chapter 5.
+Historical platform accounts require care. Corporate release records reliably document stated features, release positioning and official design language. They do not independently prove usability, public reception or cross-media influence. The chapter therefore describes interface changes first. Claims about their circulation into branding, editorial work, packaging or environmental graphics remain for the evidence-controlled case analysis in Chapter 4.
 
 ## Desktop metaphor and early graphical conventions
 
@@ -46,7 +46,7 @@ The early 2010s saw a marked revaluation of interface density, texture and ornam
 
 This shift is often narrated as a move from skeuomorphism to flat design. The phrase is useful as a rough historical marker, but it can become too simple. Flatness did not mean the disappearance of hierarchy or interaction feedback. In the Metro approach, hierarchy could be carried by scale, type weight, spacing, cropping and motion. A tile was not merely a coloured rectangle. It was a bounded unit within a navigation and information system. The language therefore combined visual reduction with new ways of organising attention.
 
-For RQ1.2, the Windows XP to Windows 8 contrast is a relevant comparison point. The historical question is not whether flat design automatically redefined editorial layout or branding. It is whether dated cross-media evidence can demonstrate a relationship between platform-level changes in hierarchy and the later use of related visual principles. Chapter 5 will examine this through paired cases. Chapter 3 only establishes that Windows 8 offered an official design language in which typography, colour and motion were explicitly foregrounded.
+For RQ1.2, the Windows XP to Windows 8 contrast is a relevant comparison point. The historical question is not whether flat design automatically redefined editorial layout or branding. It is whether dated cross-media evidence can demonstrate a relationship between platform-level changes in hierarchy and the later use of related visual principles. Chapter 4 will examine this through paired cases. Chapter 3 only establishes that Windows 8 offered an official design language in which typography, colour and motion were explicitly foregrounded.
 
 ## Systematised design language and adaptive appearance
 
@@ -78,4 +78,4 @@ Proposed author-created timeline: Windows 95, Mac OS X/Aqua, Windows Vista/Aero,
 
 The chronology also exposes the current evidence gaps. The source pack must be expanded with dated records for Windows 98, XP, 7 and 10 along with Mac OS 8/9, original Mac OS X, Yosemite, Mojave and Ventura. A screenshot register is required before the chapter can report detailed visual coding. Independent design-history scholarship is needed to contextualise corporate platform accounts. These are revision requirements, not reasons to invent continuity where the record is thin.
 
-The next chapter explains how the historical dimensions, visual codebook and influence-evidence ladder will be operationalised in the research design. Chapter 5 will then determine whether individual cross-media cases support resemblance, temporal co-occurrence, a plausible pathway, documented influence or triangulated influence. Until that work is completed, this chapter provides a chronology of interface language, not a history of proven graphic-design effects.
+The next chapter explains how the historical dimensions, visual codebook and influence-evidence ladder will be operationalised through cross-media analysis. It will determine whether individual cases support resemblance, temporal co-occurrence, a plausible pathway, documented influence or triangulated influence. Until that work is completed, this chapter provides a chronology of interface language, not a history of proven graphic-design effects.

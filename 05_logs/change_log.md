@@ -39,3 +39,15 @@
 
 - Preserved the Karnavati School of Research synopsis, thesis and synopsis-submission templates at `08_university_formats/`.
 - Added `08_university_formats/README.md` to record the required order, APA 7th edition reference requirement, binding instructions, submission paperwork and the unresolved final chapter-mapping decision.
+## 2026-09-01 - Research-paper evidence ingestion and forecasting-scope decision
+
+- Preserved and registered three papers supplied by Rajeev Kumar as SRC-0014 through SRC-0016.
+- Added separate Markdown evidence extractions that distinguish manuscript-reported methods and findings from verified thesis evidence.
+- Recorded that SRC-0015 is only a reviewer-response note and requires the full paper.
+- Adopted DEC-009: empirical validation of the GUI-driven forecasting framework is excluded from the thesis scope.
+- Replaced the temporary SRC-0015 reviewer-note record with Rajeev's subsequently supplied full print-digital manuscript.
+## 2026-09-02 - Seven-chapter university-aligned architecture
+
+- Replaced the prior nine-chapter book structure with a seven-chapter architecture aligned to the KSR methodology-plus-results requirement.
+- Retained and retitled the drafted Chapters 1 to 3, created evidence-gated Chapters 4 to 6 and integrated the former standalone discussion scaffold into the methodology chapters and conclusion.
+- Revised Chapter 1 roadmap, progress controls, research alignment and cross-chapter traceability. Full Quarto render passed.

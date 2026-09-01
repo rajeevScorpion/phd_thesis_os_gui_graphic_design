@@ -7,9 +7,9 @@ updated: 2026-08-07
 
 | Objective | Questions | Evidence required | Proposed methods | Principal thesis locations |
 |---|---|---|---|---|
-| RO1: Historical evolution and correlation | RQ1, RQ1.1, RQ1.2 | Dated GUI artefacts, OS guidelines, release documentation, contemporaneous graphic design artefacts, historical scholarship | Archival research, visual content analysis, comparative timelines, selected case studies | Chapters 2, 3 and 5 |
-| RO2: Bidirectional influence | RQ2, RQ2.1, RQ2.2 | Paired GUI and graphic-design examples, designer testimony, design-system documentation, usability literature | Comparative case studies, expert interviews, thematic analysis, visual analysis | Chapters 2, 5, 6 and 8 |
-| RO3: Forecasting framework | RQ3, RQ3.1, RQ3.2 | Historical lag patterns, emerging GUI signals, survey results, expert expectations, scenario evidence | Survey, trend mapping, Delphi-style expert validation, scenario planning, limited statistical analysis | Chapters 4, 6, 7 and 8 |
+| RO1: Historical evolution and correlation | RQ1, RQ1.1, RQ1.2 | Dated GUI artefacts, OS guidelines, release documentation, contemporaneous graphic design artefacts, historical scholarship | Archival research, visual content analysis, comparative timelines and selected case studies | Chapters 2, 3 and 4 |
+| RO2: Bidirectional influence | RQ2, RQ2.1, RQ2.2 | Paired GUI and graphic-design examples, designer testimony, design-system documentation and usability literature | Comparative case studies, interviews where records permit, thematic analysis and visual analysis | Chapters 2, 4 and 5 |
+| RO3: Forecasting framework | RQ3, RQ3.1, RQ3.2 | Historical patterns, emerging GUI signals, cross-media evidence and stated assumptions | Trend mapping, scenario planning and evidence-grounded framework derivation. Formal validation is outside scope. | Chapters 3 to 6 |
 
 ## Question-level traceability
 
@@ -32,4 +32,3 @@ updated: 2026-08-07
 - RQ2.2 connects usability metrics with cross-disciplinary graphic-design norms; the causal bridge must be clearly theorised and measurable.
 - RO3 includes non-digital contexts, while some examples in RQ3 are digital or spatial-digital.
 - The proposed methods collectively create a very wide study. Feasibility, sample size and priority must be formally resolved.
-

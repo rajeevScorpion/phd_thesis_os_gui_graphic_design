@@ -4,7 +4,7 @@ session_id: codex-app-2026-08-31-150-corpus-batch-01
 surface: codex-app
 model: gpt-5.6-terra
 reasoning_effort: medium
-task: Ingest Karnavati University synopsis, thesis and synopsis-submission format pack and record its requirements
+task: Replace the incomplete print-digital paper record with the supplied full manuscript and finalise its evidence extraction
 started_at: 2026-08-31T11:20:00+05:30
 files_expected_to_change:
   - 01_sources/cross_domain_visual_reference_matrix.md
@@ -28,9 +28,9 @@ files_expected_to_change:
   - 01_sources/citation_linkage_register.md
   - 04_assets/visual_asset_ledger.md
   - 02_chapters/ch03_historical_evolution.md
-last_updated: 2026-09-01T21:50:00+05:30
+last_updated: 2026-09-02T00:20:00+05:30
 ---
 
 # Active session
 
-University format pack reviewed and committed. No chapter drafting changes were made.
+Full print-digital manuscript ingested and seven-chapter architecture implemented. The next work unit is Chapter 4 cross-media visual analysis.

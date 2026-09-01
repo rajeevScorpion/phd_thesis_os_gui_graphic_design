@@ -16,14 +16,12 @@ book:
     - part: "Thesis chapters"
       chapters:
         - 02_chapters/ch01_introduction.md
-        - 02_chapters/ch02_conceptual_theoretical_foundations.md
-        - 02_chapters/ch03_historical_evolution.md
-        - 02_chapters/ch04_methodology.md
-        - 02_chapters/ch05_case_studies_visual_analysis.md
-        - 02_chapters/ch06_empirical_findings.md
-        - 02_chapters/ch07_forecasting_framework.md
-        - 02_chapters/ch08_discussion_implications.md
-        - 02_chapters/ch09_conclusion.md
+        - 02_chapters/ch02_literature_review_conceptual_foundations.md
+        - 02_chapters/ch03_historical_archival_analysis.md
+        - 02_chapters/ch04_cross_media_visual_analysis.md
+        - 02_chapters/ch05_empirical_research_findings.md
+        - 02_chapters/ch06_forecasting_framework.md
+        - 02_chapters/ch07_conclusion.md
 
 format:
   html:

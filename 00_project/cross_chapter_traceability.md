@@ -36,20 +36,20 @@ Codex will state the impact in its user update. It will not wait for a later ful
 
 | Origin of new material | Likely affected chapters | Typical question to check |
 |---|---|---|
-| Chapter 2 theory or literature | 1, 4, 5, 7, 8, 9 | Does the framework, gap statement or permitted interpretation change? |
-| Chapter 3 historical evidence | 1, 5, 7, 8, 9 | Does the chronology alter a claimed transition, comparison or leading signal? |
-| Chapter 4 method decision or actual protocol | 1, 5, 6, 7, 8, 9 | Does the scope, evidence strength or wording of any claim change? |
-| Chapter 5 visual case result | 1, 2, 6, 7, 8, 9 | Does a case strengthen, weaken or complicate a proposed pathway? |
-| Chapter 6 empirical result | 1, 2, 4, 5, 7, 8, 9 | Does an observed result revise the problem framing, theory, method limits or forecast? |
-| Chapter 7 forecasting result | 1, 2, 4, 6, 8, 9 | Does validation alter the claimed contribution or future implication? |
-| Chapter 8 synthesis | 1, 2, 5, 6, 7, 9 | Are the discussion and conclusion fully consistent with the underlying evidence? |
+| Chapter 2 theory or literature | 1, 3, 4, 5, 6, 7 | Does the framework, gap statement or permitted interpretation change? |
+| Chapter 3 historical evidence | 1, 4, 5, 6, 7 | Does the chronology alter a claimed transition, comparison or leading signal? |
+| Chapter 4 cross-media analysis | 1, 2, 3, 5, 6, 7 | Does a case strengthen, weaken or complicate a proposed pathway? |
+| Chapter 5 empirical result | 1, 2, 4, 6, 7 | Does an observed result revise the problem framing, theory, method limits or framework? |
+| Chapter 6 forecasting framework | 1, 2, 4, 5, 7 | Does its evidence boundary or practical implication change? |
+| Chapter 7 conclusion | 1, 2, 3, 4, 5, 6 | Is the synthesis fully consistent with the underlying evidence? |
 
 ## Live change register
 
 | ID | New material or decision | Origin | Evidence status | Affected chapters | Impact level | Proposed action | Rajeev decision | Final action and verification |
 |---|---|---|---|---|---:|---|---|---|
-| CCT-001 | Chapter 1 research gap is preliminary pending direct cross-media literature review. | EP-01 and Chapter 1 | Initial sources verified. Gap not yet confirmed. | 1, 2, 5, 7, 8, 9 | 2 | Expand the literature review before making stronger gap, contribution or forecasting claims. Revise dependent wording if the review changes the position. | Pending | Open. |
-| CCT-002 | Actual visual corpus and empirical records are not yet linked in the repository. | Project evidence audit | Confirmed absent from repository. | 4, 5, 6, 7, 8, 9 | 3 | Keep methods as protocol and results as evidence-gated. Request actual records before drafting findings or final contribution claims. | Pending | Open. |
+| CCT-001 | Chapter 1 research gap is preliminary pending direct cross-media literature review. | EP-01 and Chapter 1 | Initial sources verified. Gap not yet confirmed. | 1, 2, 4, 6, 7 | 2 | Expand the literature review before making stronger gap, contribution or forecasting claims. Revise dependent wording if the review changes the position. | Pending | Open. |
+| CCT-002 | Actual visual corpus and empirical records are not yet linked in the repository. | Project evidence audit | Confirmed absent from repository. | 4, 5, 6, 7 | 3 | Keep methods as protocol and results as evidence-gated. Request actual records before drafting findings or final contribution claims. | Pending | Open. |
+| CCT-003 | Framework validation is excluded from thesis scope. | Rajeev's 2026-09-01 decision, DEC-009 | Confirmed scope decision. | 1, 4, 5, 6, 7 | 2 | Frame the forecasting contribution as an evidence-grounded, analytically derived framework. Remove validation promises and retain a future validation agenda. | Confirmed | Implemented in the seven-chapter architecture. |
 
 ## Chapter consistency check
 

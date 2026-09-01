@@ -1,6 +1,6 @@
 ---
 chapter: 2
-title: Conceptual and Theoretical Foundations
+title: Literature Review and Conceptual Foundations
 status: first draft
 source_basis: accepted proposal and EP-01 initial source set
 updated: 2026-09-01
@@ -92,7 +92,7 @@ Proposed author-created diagram: OS GUI conditions and visible conventions feed 
 
 The conceptual model for the thesis can be stated as follows. An OS GUI introduces or normalises a set of visual and interaction conventions. These conventions become available to designers through direct use, software ecosystems, public media, design education and commercial circulation. Designers and organisations may adopt, adapt, quote or reject them according to their own aims and constraints. A later graphic artefact can therefore be analysed for visual correspondence, transmission evidence, purpose and rival explanations. Only after these stages can the relationship be described as a stronger form of influence.
 
-This model guides the rest of the thesis. Chapter 3 supplies the historical chronology of major OS-GUI changes. Chapter 4 translates the concepts into a documented research design and coding procedure. Chapter 5 applies the codebook to registered visual cases. Chapter 6 reports empirical evidence only when the underlying records are available. Chapter 7 uses the resulting historical and empirical evidence to test whether particular interface changes can function as conditional signals for design forecasting. In this sequence, theory is not a substitute for evidence. It is the means by which evidence can be compared, questioned and interpreted with care.
+This model guides the rest of the thesis. Chapter 3 supplies the historical chronology of major OS-GUI changes. Chapter 4 translates the concepts into a cross-media analysis and coding procedure. Chapter 5 reports empirical evidence only when the underlying records are available. Chapter 6 develops the resulting historical and empirical evidence into a conditional forecasting framework. In this sequence, theory is not a substitute for evidence. It is the means by which evidence can be compared, questioned and interpreted with care.
 
 ## Chapter summary
 

@@ -1,10 +1,10 @@
 # Current Project State
 
-Updated: 2026-09-01
+Updated: 2026-09-02
 
 ## Overall state
 
-The accepted proposal has been ingested and mapped into a modular nine-chapter Markdown thesis workspace. The project is not yet a complete thesis draft.
+The accepted proposal has been ingested and mapped into a modular seven-chapter Markdown thesis workspace aligned to the KSR methodology-plus-results format. The project is not yet a complete thesis draft.
 
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
 
@@ -15,6 +15,8 @@ Chapters 1 to 3 are now complete first drafts. Chapter 3 uses an initial EP-02 p
 `00_project/cross_chapter_traceability.md` now controls dependencies and change proposals across chapters. It records two open constraints: the preliminary literature-gap formulation and the absence of linked empirical records.
 
 The thesis now has a visual asset ledger for figures, charts and tables plus a citation linkage register and generated bibliography workflow. Chapters 1 to 3 use linked cite keys and each includes one author-created figure placeholder. The generated bibliography is presented as a numbered left-aligned list; final citation styling still awaits the university requirement.
+
+Three author-supplied research-paper records have now been ingested. The dark-mode paper, print-digital manuscript and taskbar manuscript report studies that may strengthen the historical, cross-media and empirical chapters. Their datasets, instruments, artefact registers, coding materials, ethics records and publication metadata are not yet in the repository, so their reported results remain paper-level claims rather than verified thesis findings.
 
 ## Completed foundation work
 
@@ -32,9 +34,8 @@ The thesis now has a visual asset ledger for figures, charts and tables plus a c
 
 ## Immediate priority queue
 
-1. Obtain an approved mapping between the nine-chapter drafting architecture and the KSR final-thesis sequence before final manuscript packaging. The university format pack is preserved at `08_university_formats/`.
-2. Draft Chapter 4 from the established method protocol, preserving explicit placeholders for absent study records.
-3. Extend EP-02 with missing Windows and macOS archival sources, screenshot records and independent history sources, then revise Chapter 3.
+1. Develop Chapter 4 as the cross-media visual-analysis and comparative case-study work unit, preserving explicit evidence gates for absent visual records.
+2. Extend EP-02 with missing Windows and macOS archival sources, screenshot records and independent history sources, then revise Chapter 3.
 4. Extend EP-01 and EP-03 with a transparent direct cross-media, diffusion and theory literature search, then revise Chapters 1 and 2.
 5. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
 6. Audit the actual empirical material before writing findings or conclusions.

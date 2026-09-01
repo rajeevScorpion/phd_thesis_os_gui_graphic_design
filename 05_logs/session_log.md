@@ -1,5 +1,20 @@
 # Session Log
 
+## 2026-09-02 - Seven-chapter architecture
+
+- Adopted the university-aligned seven-chapter structure under DEC-010.
+- Preserved all drafted Chapter 1 to 3 prose while retitling and relocating its chapter files.
+- Replaced the old methodology, case-study, empirical, forecasting, discussion and conclusion scaffolds with integrated Chapters 4 to 7.
+- Confirmed that the full Quarto book rendered successfully after the restructure.
+
+## 2026-09-01 - Research-paper ingestion
+
+- Inspected the three author-supplied research-paper files and preserved each original in the repository.
+- Created source records and Markdown evidence extractions for the dark-mode paper, print-digital reviewer-response note and Windows-taskbar work-in-progress manuscript.
+- Kept unverified publication metadata, reported data, ethics claims and findings explicitly outside verified thesis evidence.
+- Recorded the confirmed decision to derive, rather than empirically validate, the forecasting framework within this thesis.
+- Replaced the initial SRC-0015 reviewer-note assessment with a full-manuscript extraction after Rajeev supplied the correct Word file.
+
 ## 2026-09-01 - University format-pack ingestion
 
 - Reviewed the supplied KSR requirements PDF, two synopsis templates, three thesis templates and five synopsis-submission forms.
