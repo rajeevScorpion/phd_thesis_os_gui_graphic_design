@@ -1,5 +1,10 @@
 # Thesis Change Log
 
+## 2026-09-01 - Thirty-day thesis collaboration contract
+
+- Established `00_project/collaboration_contract.md` as the active working agreement for research, ideation, analysis, representation, drafting, review and repository-based project memory.
+- Activated a 30-day programme to produce an evidence-traceable full thesis draft while retaining explicit verification gates for missing data, sources, rights and final claims.
+
 ## 2026-09-01 - Visual-corpus reset and manual intake structure
 
 ### Decision

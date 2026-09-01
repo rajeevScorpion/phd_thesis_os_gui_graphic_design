@@ -6,6 +6,8 @@ Updated: 2026-09-01
 
 The accepted proposal has been ingested and mapped into a modular nine-chapter Markdown thesis workspace. The project is not yet a complete thesis draft.
 
+The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
+
 ## Completed foundation work
 
 - Accepted proposal extracted and mapped to the thesis charter, research questions and nine-chapter architecture.

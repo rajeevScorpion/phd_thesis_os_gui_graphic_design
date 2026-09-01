@@ -1,10 +1,10 @@
 ---
-active: false
+active: true
 session_id: codex-app-2026-08-31-150-corpus-batch-01
 surface: codex-app
 model: gpt-5.6-terra
 reasoning_effort: medium
-task: Support text-based source research and prepare manual visual-reference intake for Rajeev
+task: Establish the 30-day thesis collaboration contract and durable project-memory system
 started_at: 2026-08-31T11:20:00+05:30
 files_expected_to_change:
   - 01_sources/cross_domain_visual_reference_matrix.md
@@ -19,11 +19,12 @@ files_expected_to_change:
   - 05_logs/change_log.md
   - 05_logs/session_log.md
   - 04_assets/visual_references/README.md
-last_updated: 2026-09-01T10:10:00+05:30
+  - 00_project/collaboration_contract.md
+last_updated: 2026-09-01T14:25:00+05:30
 ---
 
 # Active session
 
-Manual visual-intake structure created and prior visual corpus purged. Rajeev will
-supply candidates manually; do not resume autonomous image acquisition. The next
-session should prioritise text-based research. The board is empty.
+Thirty-day full-draft goal active. Establish the collaboration contract and living
+project-memory system, then progress through source-grounded evidence packs and
+chapter drafting. Rajeev supplies visual candidates manually; the board is empty.

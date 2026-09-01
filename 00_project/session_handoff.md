@@ -8,6 +8,11 @@ subagents: none
 
 # Session Handoff
 
+## Thirty-day writing programme
+
+- The active working agreement is `00_project/collaboration_contract.md`.
+- Start with the Days 1–3 evidence dashboard, chapter outline, source-research queue and method/data-gap audit.
+
 ## Current operating decision
 
 - Rajeev will acquire visual candidates manually. Do not download or select further images unless he explicitly reverses this decision.
