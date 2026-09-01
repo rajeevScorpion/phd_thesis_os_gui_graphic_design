@@ -22,3 +22,6 @@ Thumbs.db
 # a purpose-specific ignore rule before storing identifiable participant data.
 **/participant_data/
 **/identifiable_participants/
+
+/.quarto/
+**/*.quarto_ipynb
