@@ -82,6 +82,11 @@ h1, h2, h3, h4, .sidebar-title, .navbar-title {
   width: 1.75rem;
 }
 
+#refs .csl-entry a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
 .table-responsive, .cell-output-display {
   overflow-x: auto;
 }
