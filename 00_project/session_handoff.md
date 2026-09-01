@@ -28,6 +28,12 @@ subagents: none
 - Codex checks the source, records provenance and rights status, assigns a stable `VIS-####` ID, moves the file to its category folder and performs preliminary coding only after inspection.
 - Continue text-based source research, evidence extraction and analysis support. The Excalidraw board is currently empty.
 
+## University format pack
+
+- The Karnavati School of Research format pack is preserved at `08_university_formats/` with an operational summary in `08_university_formats/README.md`.
+- The supplied 08-07-2025 requirements specify APA 7th edition references, prescribed synopsis and thesis front-matter order, submission forms and binding requirements.
+- The final thesis sequence in the requirements differs from the current nine-chapter drafting architecture. Preserve the working architecture until Rajeev and the supervisor or KSR approve a final chapter-mapping decision.
+
 ## Verification completed
 
 - The empty board parses as Excalidraw JSON.

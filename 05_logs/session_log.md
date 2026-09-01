@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-09-01 - University format-pack ingestion
+
+- Reviewed the supplied KSR requirements PDF, two synopsis templates, three thesis templates and five synopsis-submission forms.
+- Recorded their operational requirements and the final chapter-mapping issue in `08_university_formats/README.md`.
+- No thesis content or accepted research baseline was changed.
+
 ## 2026-09-01 - Codex app
 
 - Reset the visual corpus at Rajeev's request and removed the associated downloaded files and active records.

@@ -32,12 +32,13 @@ The thesis now has a visual asset ledger for figures, charts and tables plus a c
 
 ## Immediate priority queue
 
-1. Draft Chapter 4 from the established method protocol, preserving explicit placeholders for absent study records.
-2. Extend EP-02 with missing Windows and macOS archival sources, screenshot records and independent history sources, then revise Chapter 3.
-3. Extend EP-01 and EP-03 with a transparent direct cross-media, diffusion and theory literature search, then revise Chapters 1 and 2.
-4. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
-5. Audit the actual empirical material before writing findings or conclusions.
-6. Verify proposal references and obtain university citation and formatting requirements.
+1. Obtain an approved mapping between the nine-chapter drafting architecture and the KSR final-thesis sequence before final manuscript packaging. The university format pack is preserved at `08_university_formats/`.
+2. Draft Chapter 4 from the established method protocol, preserving explicit placeholders for absent study records.
+3. Extend EP-02 with missing Windows and macOS archival sources, screenshot records and independent history sources, then revise Chapter 3.
+4. Extend EP-01 and EP-03 with a transparent direct cross-media, diffusion and theory literature search, then revise Chapters 1 and 2.
+5. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
+6. Audit the actual empirical material before writing findings or conclusions.
+7. Apply the confirmed APA 7th edition citation style in the final submission build.
 
 ## Do not assume
 

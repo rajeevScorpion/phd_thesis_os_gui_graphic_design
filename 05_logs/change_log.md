@@ -35,3 +35,7 @@
 ## Retained foundation
 
 - The accepted proposal, thesis charter, methodology/provenance protocols, chapter architecture and Quarto configuration remain intact.
+## 2026-09-01 - University format pack ingested
+
+- Preserved the Karnavati School of Research synopsis, thesis and synopsis-submission templates at `08_university_formats/`.
+- Added `08_university_formats/README.md` to record the required order, APA 7th edition reference requirement, binding instructions, submission paperwork and the unresolved final chapter-mapping decision.
