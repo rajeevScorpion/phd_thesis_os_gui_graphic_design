@@ -14,6 +14,7 @@ subagents: none
 - Use `00_project/cross_chapter_traceability.md` whenever new evidence, a method decision or a chapter result affects another chapter. CCT-001 and CCT-002 are open and must not be bypassed.
 - Chapter 1 has been drafted at `02_chapters/ch01_introduction.md` and the full Quarto book rendered successfully on 2026-09-01. It follows `00_project/chapter_writing_style_guide.md` and uses linked citations pending the final university citation-style decision.
 - Chapter 2 has been drafted at `02_chapters/ch02_conceptual_theoretical_foundations.md` and the full Quarto book rendered successfully on 2026-09-01. It defines the study's OS GUI, visual-language, aesthetics/usability, mediation, influence-evidence and conditional-forecasting vocabulary. It uses only the initial verified source set and requires broader theory and direct diffusion-literature review before final revision.
+- Chapter 3 has been drafted at `02_chapters/ch03_historical_evolution.md` from `01_sources/research_papers/ep02_os_gui_chronology_notes.md`. It uses registered official records for Windows 95, Aqua, Vista/Aero, Windows 8 Metro, macOS Big Sur and Windows 11. Missing platform records, screenshot registration and independent history sources remain explicit revision needs.
 - The Quarto chapter structure was corrected: metadata now supplies the single rendered chapter title, Quarto supplies section numbering and the home page is unnumbered. Chapters 1 to 9 now carry the intended numbers.
 - Citation control is now at `01_sources/references.bib` and `01_sources/citation_linkage_register.md`. Chapter 1 citations are live Quarto cite keys and the bibliography renders from the BibTeX file. `04_assets/visual_asset_ledger.md` controls every planned or inserted figure, chart and table. The current Figure 1.1 is a placeholder only.
 - The evidence dashboard is complete at `00_project/evidence_dashboard.md`; the active task is EP-01, the source-grounded research-gap and conceptual-vocabulary pack.
@@ -34,4 +35,4 @@ subagents: none
 
 ## Next recommended task
 
-Build EP-02 from direct, authoritative material on Windows and macOS GUI evolution, then draft Chapter 3's evidence-led chronology. Do not make findings claims before the evidence base is reviewed.
+Draft Chapter 4 from the established method protocol. Keep actual-method and results fields explicitly unverified until Rajeev supplies the underlying records.

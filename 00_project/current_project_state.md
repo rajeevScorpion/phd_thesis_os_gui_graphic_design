@@ -8,13 +8,13 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
 
-Chapters 1 and 2 are now complete first drafts grounded in the accepted proposal and initial EP-01 sources. Chapter 2 establishes the working conceptual model, but its broader theory and direct diffusion review remain in progress. Chapter 1's research-gap formulation remains explicitly preliminary pending the broader literature review.
+Chapters 1 to 3 are now complete first drafts. Chapter 3 uses an initial EP-02 primary chronology set and keeps all cross-media influence claims for later evidence-controlled analysis. Chapter 2 establishes the working conceptual model, but its broader theory and direct diffusion review remain in progress. Chapter 1's research-gap formulation remains explicitly preliminary pending the broader literature review.
 
 `00_project/evidence_dashboard.md` now controls chapter readiness, evidence packs, evidence gates and the first writing sequence.
 
 `00_project/cross_chapter_traceability.md` now controls dependencies and change proposals across chapters. It records two open constraints: the preliminary literature-gap formulation and the absence of linked empirical records.
 
-The thesis now has a visual asset ledger for figures, charts and tables plus a citation linkage register and generated bibliography workflow. Chapters 1 and 2 use linked cite keys and each includes one author-created figure placeholder. The generated bibliography is presented as a numbered left-aligned list; final citation styling still awaits the university requirement.
+The thesis now has a visual asset ledger for figures, charts and tables plus a citation linkage register and generated bibliography workflow. Chapters 1 to 3 use linked cite keys and each includes one author-created figure placeholder. The generated bibliography is presented as a numbered left-aligned list; final citation styling still awaits the university requirement.
 
 ## Completed foundation work
 
@@ -32,11 +32,12 @@ The thesis now has a visual asset ledger for figures, charts and tables plus a c
 
 ## Immediate priority queue
 
-1. Build EP-02 with primary OS chronology sources and draft Chapter 3.
-2. Extend EP-01 and EP-03 with a transparent direct cross-media, diffusion and theory literature search, then revise Chapters 1 and 2.
-3. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
-4. Audit the actual empirical material before writing findings or conclusions.
-5. Verify proposal references and obtain university citation and formatting requirements.
+1. Draft Chapter 4 from the established method protocol, preserving explicit placeholders for absent study records.
+2. Extend EP-02 with missing Windows and macOS archival sources, screenshot records and independent history sources, then revise Chapter 3.
+3. Extend EP-01 and EP-03 with a transparent direct cross-media, diffusion and theory literature search, then revise Chapters 1 and 2.
+4. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
+5. Audit the actual empirical material before writing findings or conclusions.
+6. Verify proposal references and obtain university citation and formatting requirements.
 
 ## Do not assume
 

@@ -28,6 +28,12 @@ Quarto citations use the form `@citekey` for narrative citations and `[@citekey]
 | CIT-004 | SRC-0005 | `vered2002televisual` | Chapter 1, sections 1.2 and 1.4; Chapter 2, section 2.6 | Cross-media interface-aesthetic comparison | Abstract and metadata checked. Single media-historical case. |
 | CIT-005 | SRC-0006 | `andersenpold2011interface` | Chapter 1, section 1.1; Chapter 2, section 2.2 | Interface cultural and aesthetic framing | Publisher description checked. Specific chapter claims require direct reading. |
 | CIT-006 | SRC-0007 | `manovich2013software` | Chapter 1, section 1.1; Chapter 2, section 2.2 | Software-culture framing | Publisher description checked. Not case-level causal evidence. |
+| CIT-007 | SRC-0008 | `microsoft1995windows95` | Chapter 3, Windows 95 section | Windows 95 interface features | Official release record read. Documents platform features only. |
+| CIT-008 | SRC-0009 | `apple2015aqua` | Chapter 3, Aqua section | Aqua terminology and characteristics | Official technical documentation read. Later documentation, so limited for original feature dating. |
+| CIT-009 | SRC-0010 | `microsoft2006vista` | Chapter 3, Aqua section | Vista/Aero interface features | Official product record read. Documents corporate feature description only. |
+| CIT-010 | SRC-0011 | `microsoft2012metro` | Chapter 3, Windows 8 section | Metro design-language features | Official design presentation read. Does not evidence external diffusion. |
+| CIT-011 | SRC-0012 | `apple2020bigsur` | Chapter 3, adaptive appearance section | macOS Big Sur design changes | Official release record read. Documents Apple’s stated design position only. |
+| CIT-012 | SRC-0013 | `microsoft2021windows11` | Chapter 3, Windows 11 section | Windows 11 interface features | Official preview record read. Documents platform features only. |
 
 ## Citation reconciliation procedure
 

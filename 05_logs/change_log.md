@@ -13,6 +13,7 @@
 - Adjusted the rendered bibliography stylesheet so entries display as a left-aligned numbered list with consistent wrapped-line alignment. Citation metadata and source records were not changed.
 - Completed the Chapter 2 first draft. It provides controlled working definitions and a conceptual model for conditional OS-GUI influence inquiry, updates the citation linkage record and registers Figure 2.1 as an author-created placeholder. The full book HTML render passed.
 - Corrected Quarto book heading structure. Chapter titles are now generated only from document metadata and section numbers only by Quarto. The unnumbered home page no longer consumes Chapter 1, so Chapters 1 to 9 follow the intended numbering.
+- Built initial EP-02 and completed the Chapter 3 first draft. Six official OS records are registered and linked to Chapter 3 citations; Figure 3.1 is controlled as a placeholder. The full Quarto HTML render passed.
 
 ## 2026-09-01 - Visual-corpus reset and manual intake structure
 

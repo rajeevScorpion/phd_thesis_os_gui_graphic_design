@@ -4,7 +4,7 @@ session_id: codex-app-2026-08-31-150-corpus-batch-01
 surface: codex-app
 model: gpt-5.6-terra
 reasoning_effort: medium
-task: Draft Chapter 2, Conceptual and Theoretical Foundations, under the 30-day full-draft sequence
+task: Build the OS GUI chronology evidence pack and draft Chapter 3, Historical Evolution of OS GUI Design Language
 started_at: 2026-08-31T11:20:00+05:30
 files_expected_to_change:
   - 01_sources/cross_domain_visual_reference_matrix.md
@@ -27,11 +27,11 @@ files_expected_to_change:
   - 01_sources/references.bib
   - 01_sources/citation_linkage_register.md
   - 04_assets/visual_asset_ledger.md
-last_updated: 2026-09-01T16:45:00+05:30
+  - 02_chapters/ch03_historical_evolution.md
+last_updated: 2026-09-01T18:10:00+05:30
 ---
 
 # Active session
 
-Chapter 2 first draft completed and rendered. The next writing unit is Chapter 3,
-following the construction of EP-02. Rajeev supplies visual candidates manually;
-the board is empty.
+Chapter 3 first draft completed and rendered. The next writing unit is Chapter 4.
+Rajeev supplies visual candidates manually; the board is empty.
