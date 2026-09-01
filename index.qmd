@@ -15,7 +15,7 @@ This is an evolving doctoral research workspace. Seed material, proposed methods
 **Enrollment number:** 202204023<br>
 **Institution:** Unitedworld Institute of Design, Karnavati University
 
-This thesis examines operating-system graphical user interfaces (OS GUIs) as functional systems and visual-cultural artefacts, with particular attention to their relationships with emerging graphic-design practices.
+This thesis examines operating-system graphical user interfaces (OS GUIs) as functional systems and visual-cultural artefacts. It focuses on their relationships with emerging graphic-design practices.
 
 ## Accepted objectives
 
@@ -25,18 +25,20 @@ This thesis examines operating-system graphical user interfaces (OS GUIs) as fun
 
 ## Chapter progress
 
+This table is updated after every meaningful chapter checkpoint. Detailed evidence, the next action and completion checks are maintained in the project evidence dashboard.
+
 | Chapter | Current status |
 |---|---|
-| 1. Introduction and Research Context | Seed |
-| 2. Conceptual and Theoretical Foundations | Seed |
-| 3. Historical Evolution of OS GUI Design Language | Seed |
-| 4. Research Design and Methodology | Seed |
-| 5. Cross-Media Case Studies and Visual Analysis | Seed |
-| 6. Empirical Findings | Placeholder |
-| 7. GUI-Driven Design Forecasting Framework | Seed |
-| 8. Discussion and Implications | Placeholder with proposal seed |
-| 9. Conclusion | Placeholder |
+| 1. Introduction and Research Context | First draft complete |
+| 2. Conceptual and Theoretical Foundations | Outline only |
+| 3. Historical Evolution of OS GUI Design Language | Outline only |
+| 4. Research Design and Methodology | Protocol seed. Actual study records pending. |
+| 5. Cross-Media Case Studies and Visual Analysis | Evidence-gated scaffold. Visual corpus pending. |
+| 6. Empirical Findings | Evidence-gated scaffold. Empirical records pending. |
+| 7. GUI-Driven Design Forecasting Framework | Outline only |
+| 8. Discussion and Implications | Evidence-gated scaffold. Depends on findings. |
+| 9. Conclusion | Evidence-gated scaffold. Depends on completed argument. |
 
 ## Last project update
 
-30 August 2026 — shared Codex workflow, baseline version control and the Quarto Book source configuration established. See the project state and session handoff records for operational detail.
+1 September 2026: Chapter 1 first draft completed and the chapter progress table updated. See the project state and session handoff records for operational detail.
