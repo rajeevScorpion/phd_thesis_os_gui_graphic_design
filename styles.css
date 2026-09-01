@@ -57,6 +57,31 @@ h1, h2, h3, h4, .sidebar-title, .navbar-title {
   margin-bottom: 0;
 }
 
+#refs {
+  counter-reset: thesis-reference;
+  margin: 1.5rem 0;
+  padding: 0;
+  text-align: left;
+}
+
+#refs .csl-entry {
+  counter-increment: thesis-reference;
+  margin: 0 0 0.75rem;
+  padding-left: 2.25rem;
+  position: relative;
+  text-align: left;
+  text-indent: 0;
+}
+
+#refs .csl-entry::before {
+  content: counter(thesis-reference) ".";
+  left: 0;
+  position: absolute;
+  text-align: right;
+  top: 0;
+  width: 1.75rem;
+}
+
 .table-responsive, .cell-output-display {
   overflow-x: auto;
 }

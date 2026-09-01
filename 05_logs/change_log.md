@@ -10,6 +10,7 @@
 - Replaced the Chapter 1 seed with a complete 3,191-word first draft. The book renders successfully and the chapter keeps its research-gap claim provisional until the direct cross-media literature review is completed.
 - Added a live cross-chapter traceability register. It requires impact review and Rajeev notification before new evidence or decisions silently alter dependent chapter arguments.
 - Added a thesis-wide visual asset management ledger and citation linkage register. Chapter 1 now uses linked in-text citations and has a controlled Figure 1.1 placeholder. The Quarto bibliography renders successfully from `references.bib`.
+- Adjusted the rendered bibliography stylesheet so entries display as a left-aligned numbered list with consistent wrapped-line alignment. Citation metadata and source records were not changed.
 
 ## 2026-09-01 - Visual-corpus reset and manual intake structure
 
