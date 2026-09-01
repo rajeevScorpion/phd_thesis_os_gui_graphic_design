@@ -33,7 +33,7 @@ This is the live project-management table requested for chapter progress. It is 
 | Chapter | Current status | Evidence status | Next writing action | Completion check |
 |---|---|---|---|---|
 | 1. Introduction and Research Context | First draft complete | Initial conceptual sources registered. Gap claim remains preliminary. | Expand cross-media literature review then revise the gap section. | Source audit, style check and Quarto render. |
-| 2. Conceptual and Theoretical Foundations | Outline only | EP-01 and EP-03 in progress. | Build theory synthesis and draft sections 2.1 to 2.9. | Claim-to-source audit and chapter render. |
+| 2. Conceptual and Theoretical Foundations | First draft complete | Initial EP-01 sources mapped. Broader theory and direct diffusion review remain in progress. | Extend EP-01 and EP-03, then revise the source base and conceptual model. | Claim-to-source audit and chapter render. |
 | 3. Historical Evolution of OS GUI Design Language | Outline only | EP-02 not yet built. | Register primary OS chronology sources and draft period analysis. | Date and source audit with GUI evidence register. |
 | 4. Research Design and Methodology | Protocol seed | Method protocol available. Actual study records pending. | Convert protocol into chapter prose and mark unverified actual-method fields. | Method coherence and evidence audit. |
 | 5. Cross-Media Case Studies and Visual Analysis | Evidence-gated scaffold | Manual visual corpus is empty. | Register and code Rajeev-supplied cases. | Corpus, provenance, code and rival-explanation audit. |

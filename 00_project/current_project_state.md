@@ -8,13 +8,13 @@ The accepted proposal has been ingested and mapped into a modular nine-chapter M
 
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
 
-Chapter 1 is now a complete first draft grounded in the accepted proposal and initial EP-01 sources. Its research-gap formulation remains explicitly preliminary pending the broader literature review.
+Chapters 1 and 2 are now complete first drafts grounded in the accepted proposal and initial EP-01 sources. Chapter 2 establishes the working conceptual model, but its broader theory and direct diffusion review remain in progress. Chapter 1's research-gap formulation remains explicitly preliminary pending the broader literature review.
 
 `00_project/evidence_dashboard.md` now controls chapter readiness, evidence packs, evidence gates and the first writing sequence.
 
 `00_project/cross_chapter_traceability.md` now controls dependencies and change proposals across chapters. It records two open constraints: the preliminary literature-gap formulation and the absence of linked empirical records.
 
-The thesis now has a visual asset ledger for figures, charts and tables plus a citation linkage register and generated bibliography workflow. Chapter 1 uses linked cite keys and includes one author-created figure placeholder. Final bibliography styling awaits the university citation requirement.
+The thesis now has a visual asset ledger for figures, charts and tables plus a citation linkage register and generated bibliography workflow. Chapters 1 and 2 use linked cite keys and each includes one author-created figure placeholder. The generated bibliography is presented as a numbered left-aligned list; final citation styling still awaits the university requirement.
 
 ## Completed foundation work
 
@@ -32,10 +32,11 @@ The thesis now has a visual asset ledger for figures, charts and tables plus a c
 
 ## Immediate priority queue
 
-1. Extend EP-01 with a transparent direct cross-media/diffusion literature search, then map its verified claims into Chapter 1 and Chapter 2.
-2. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
-3. Audit the actual empirical material before writing findings or conclusions.
-4. Verify proposal references and obtain university citation/formatting requirements.
+1. Build EP-02 with primary OS chronology sources and draft Chapter 3.
+2. Extend EP-01 and EP-03 with a transparent direct cross-media, diffusion and theory literature search, then revise Chapters 1 and 2.
+3. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
+4. Audit the actual empirical material before writing findings or conclusions.
+5. Verify proposal references and obtain university citation and formatting requirements.
 
 ## Do not assume
 

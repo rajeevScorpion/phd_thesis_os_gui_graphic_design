@@ -41,6 +41,7 @@ An author-created diagram still needs a ledger entry. A reproduced image needs p
 | ID | Kind | Title and chapter location | Analytical purpose | Source or data basis | Rights and citation link | Status | Next action |
 |---|---|---|---|---|---|---|---|
 | FIG-01-001 | Conceptual diagram placeholder | Chapter 1, after section 1.4. `From OS GUI change to conditional cross-media inquiry` | Shows that the thesis tests pathways and rival explanations rather than assuming direct influence. | Author-created conceptual diagram based on the accepted proposal and evidence protocol. | No external visual reproduction. Cite relevant theory sources in surrounding text. | Placeholder | Create after Chapter 2 concepts and Chapter 4 method are stable. |
+| FIG-02-001 | Conceptual diagram placeholder | Chapter 2, section 2.9. `Conceptual framework for conditional OS-GUI influence inquiry` | Maps OS GUI conditions, mediation, designer interpretation, cross-media translation and rival explanations to the study's evidence ladder and conditional forecasting stage. | Author-created conceptual diagram based on the accepted proposal, the evidence protocol and Chapter 2 synthesis. | No external visual reproduction. Cite relevant theory sources in surrounding text. | Placeholder | Create after Chapter 3 chronology and Chapter 4 method are stable. |
 
 ## Final insertion checklist
 
