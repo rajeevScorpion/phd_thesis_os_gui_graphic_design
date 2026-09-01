@@ -12,6 +12,7 @@ subagents: none
 
 - The active working agreement is `00_project/collaboration_contract.md`.
 - The evidence dashboard is complete at `00_project/evidence_dashboard.md`; the active task is EP-01, the source-grounded research-gap and conceptual-vocabulary pack.
+- EP-01 has an initial six-source note at `01_sources/research_papers/ep01_interface_visual_culture_notes.md` and corresponding `SRC-0002`–`SRC-0007` records. It establishes adjacent interface-aesthetics, cultural-interface and software-culture fields, but does not yet confirm the proposed cross-media research gap.
 
 ## Current operating decision
 

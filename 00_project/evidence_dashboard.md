@@ -60,4 +60,4 @@ authority: operational planning; not a findings record
 
 | Date | Evidence added/verified | Chapter prose added/revised | Decisions/gaps | Next action |
 |---|---|---|---|---|
-| 2026-09-01 | Dashboard created; no new external source yet registered | None | Empirical and visual records remain unavailable | Build EP-01 source register and Chapter 1 evidence map |
+| 2026-09-01 | Registered SRC-0002–SRC-0007; initial EP-01 notes distinguish interface-aesthetics/cultural theory from cross-media influence evidence | None | Empirical and visual records remain unavailable; literature gap remains preliminary | Expand direct cross-media/diffusion search and map Chapter 1 claims |

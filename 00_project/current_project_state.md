@@ -26,7 +26,7 @@ The 30-day, evidence-traceable full-draft programme is active under `00_project/
 
 ## Immediate priority queue
 
-1. Build a text-based, directly sourced evidence base aligned with the accepted objectives and questions.
+1. Extend EP-01 with a transparent direct cross-media/diffusion literature search, then map its verified claims into Chapter 1 and Chapter 2.
 2. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
 3. Audit the actual empirical material before writing findings or conclusions.
 4. Verify proposal references and obtain university citation/formatting requirements.
