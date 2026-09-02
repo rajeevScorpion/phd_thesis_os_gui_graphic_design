@@ -65,3 +65,9 @@
 - Removed the obsolete Chapter 1 wording that implied formal forecasting-framework validation within the thesis. DEC-009 remains in force.
 - Updated the working architecture to the accepted seven-chapter structure and added a manuscript-extent tracker. It records the 8,264-word Chapter 1 to 3 baseline and requires full context in first drafts while excluding repetition and unsupported padding.
 - Full Quarto HTML render passed.
+
+## 2026-09-02 - APA 7-style methodological table insertion
+
+- Added Table 1.1 in Chapter 1 and Tables 2.1 and 2.2 in Chapter 2 from the accepted scope, evidence protocol and SRC-0017 framework controls.
+- Used a consistent APA 7-style presentation: bold table number, italic title, concise column headings and an explanatory table note.
+- Registered all three author-created tables in the visual asset ledger. Full Quarto HTML render passed.

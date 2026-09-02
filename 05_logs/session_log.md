@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-09-02 - APA 7-style methodological table insertion
+
+- Inserted and rendered Table 1.1, Table 2.1 and Table 2.2 as author-created methodological tables.
+- Confirmed that they are scope, coding and claim-boundary controls only. They do not report cases, sample counts or findings.
+
 ## 2026-09-02 - Chapter 1 to 3 framework alignment
 
 - Revised Chapters 1 to 3 in a focused pass after Rajeev approved the SRC-0017 alignment. No accepted question, scope decision, case finding or empirical claim was changed.

@@ -38,6 +38,30 @@ For this purpose, the working codebook separates ten visual and interaction fami
 
 The codebook is an analytic instrument rather than a vocabulary of impressions. Inclusion and exclusion examples will be frozen after a stratified pilot. A reliability subset will use two coders where feasible, with disagreements and revisions retained as part of the record. Reliability supports consistency of coding. It does not establish a transmission pathway or settle the meaning of a visual artefact.
 
+Table 2.1 sets out the cross-domain codebook that will guide the paired comparison of OS GUI and graphic-media artefacts.
+
+::: {.apa-table #tab-02-001}
+**Table 2.1**
+
+*Cross-Domain Visual Codebook for OS GUI and Graphic-Media Comparison*
+
+| Code family | Decision dimensions | Comparative use |
+|---|---|---|
+| Geometry | Rectilinear, rounded or organic forms, corner-radius class and modular shape language | Records the structure of forms and containers. |
+| Depth and material | Flat, outline, shadow, bevel, texture, translucency or glass and 3D volume | Distinguishes surface and material cues. |
+| Iconography | Pictorial or skeuomorphic, glyph, outline, filled, duotone and consistency | Records symbolic style and visual-system coherence. |
+| Typography | Family class, weight contrast, size ratio, case, alignment and density | Records hierarchy and textual character. |
+| Colour | Dominant hues, palette size, saturation, contrast, gradients and light or dark mode | Records colour organisation and tonal treatment. |
+| Spatial organisation | Grid, modularity, alignment, whitespace, density, centring and asymmetry | Records composition and information arrangement. |
+| Hierarchy | Levels, focal dominance, grouping and progressive disclosure | Records how attention and sequence are organised. |
+| Imagery and rendering | Photography, illustration, vector, collage, 3D or CGI and generative imagery | Records image-making and rendering approach. |
+| Affordance and interaction | Controls, signifiers, feedback, touch optimisation and motion or gesture cues | GUI-primary. Use `not applicable` for static graphics where required. |
+| Adaptivity | Responsive, reflowing, personalised and context-aware behaviour | GUI-primary. Use `not applicable` for static graphics where required. |
+| Cross-media relation | Same-form, adapted-form, metaphor transfer, shared external source or none | Records a comparison hypothesis. It does not establish influence. |
+
+*Note.* The codebook records visible or documented attributes. It is applied after source and date verification and does not turn similarity into evidence of causation.
+:::
+
 ## Aesthetics, usability and user experience
 
 Interface aesthetics concern how a system is perceived and felt through its visible and experiential qualities. Usability concerns whether people can understand, learn and use it effectively in relation to particular tasks. User experience is broader again, bringing together pragmatic, affective, social and contextual aspects of interaction. These constructs overlap, but they should not be collapsed into one another.
@@ -77,6 +101,25 @@ Mediation is the term used here for the processes between a technical form and a
 Diffusion is a useful but limited way of thinking about how an innovation or convention becomes more widely adopted. In this study, it does not mean that a visual feature moves unchanged from an operating system into every other design field. What moves may be a technical pattern, a style, a metaphor, a production method or an expectation of how information should be arranged. Translation is often a more accurate word because the form is altered by the medium and its purpose.
 
 The study will use six distinct claim levels. Juxtaposition identifies visual resemblance only. Sequence records dated order and a plausible lag. Association requires a repeated cross-case pattern. Transmission requires traceable contact, a design brief, a quotation or documented borrowing. Mechanism evidence adds rival tests and a negative case. Replication requires converging support across multiple cases or sources. This ladder is deliberately conservative. It allows the thesis to discuss likely relationships without presenting stylistic coincidence as causation.
+
+Table 2.2 translates this distinction into the permitted language for later case analysis.
+
+::: {.apa-table #tab-02-002}
+**Table 2.2**
+
+*Influence Evidence Ladder and Permitted Claim Language*
+
+| Level | Minimum evidence | Permitted thesis language |
+|---|---|---|
+| 0. Juxtaposition | Visual resemblance only | resembles; shares attributes with |
+| 1. Sequence | Dated order and plausible lag | precedes; follows; appears after |
+| 2. Association | Repeated pattern across cases | is associated with; co-varies with |
+| 3. Transmission | Traceable contact, brief, quotation or documented borrowing | likely informed; contributed to |
+| 4. Mechanism | Transmission evidence, rival tests and a negative case | evidence supports an influence |
+| 5. Replication | Multiple sources or cases and expert convergence | strong bounded support; not universal |
+
+*Note.* Higher levels include rather than replace the requirements of lower levels. The strongest level remains bounded by the studied cases and does not support a universal causal claim.
+:::
 
 Co-evolution provides the broader model. Operating systems, graphic-design practice, media industries, hardware, education and audience expectations may influence one another over time. The direction and strength of influence can differ by period and category. In some cases graphic-design conventions may be incorporated into interface systems. In others a highly visible interface convention may be translated into branding or editorial work. In still others, both domains may be responding to the same conditions. The study's contribution depends on preserving these differences rather than forcing them into a single story.
 

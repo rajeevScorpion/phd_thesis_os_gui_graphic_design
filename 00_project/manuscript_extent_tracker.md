@@ -24,7 +24,7 @@ The chapter ranges in `00_project/chapter_architecture.md` guide the final balan
 
 | Date | Build basis | Chapters covered | Text words | Figures, tables and charts inserted | Reviewed final pages | Interpretation |
 |---|---|---|---:|---:|---:|---|
-| 2026-09-02 | Markdown source after SRC-0017 alignment | Chapters 1 to 3 first drafts | 8,264 | 0 final assets, 3 controlled placeholders | Not yet applicable | Early drafting baseline. No page inference until a template-based Word or PDF build exists. |
+| 2026-09-02 | Markdown source after SRC-0017 alignment and APA table insertion | Chapters 1 to 3 first drafts | 8,836 | 3 drafted methodological tables, 0 final figures and 3 controlled figure placeholders | Not yet applicable | Early drafting baseline. No page inference until a template-based Word or PDF build exists. |
 
 ## Review rhythm
 

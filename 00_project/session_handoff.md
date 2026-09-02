@@ -40,7 +40,13 @@ subagents: none
 - Rajeev approved a focused consistency revision, not a rewrite. Chapters 1 to 3 now use the SRC-0017 ten-family codebook, cross-media relation code and six-step evidence ladder consistently.
 - Chapter 1 now makes the six time-band and five-stratum sampling logic explicit and removes its obsolete wording that implied framework validation within the thesis.
 - Chapter 2 defines the codebook as an analytic instrument and records the pilot and reliability boundary. Chapter 3 uses the same vocabulary as a historical comparator, not evidence of cross-media influence.
-- The full Quarto HTML book rendered successfully on 2026-09-02. The Chapter 1 to 3 Markdown baseline is 8,264 words and is recorded in `00_project/manuscript_extent_tracker.md`. The agreed approach is deliberately full first drafts followed by evidence-led consolidation, not premature shortening.
+- The full Quarto HTML book rendered successfully on 2026-09-02. The Chapter 1 to 3 Markdown baseline is recorded in `00_project/manuscript_extent_tracker.md`. The agreed approach is deliberately full first drafts followed by evidence-led consolidation, not premature shortening.
+
+## APA 7-style methodological tables
+
+- Inserted three author-created tables and rendered them successfully: Table 1.1, study scope and evidence boundaries; Table 2.1, cross-domain visual codebook; and Table 2.2, influence evidence ladder and permitted claim language.
+- Each table uses a bold table number, italic title and explanatory note. They record method controls only and make no result claims.
+- The Chapter 1 to 3 Markdown baseline is now 8,836 words. The asset ledger records `TAB-01-001`, `TAB-02-001` and `TAB-02-002` as drafted.
 
 ## University format pack
 

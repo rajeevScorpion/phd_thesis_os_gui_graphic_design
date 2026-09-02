@@ -113,6 +113,25 @@ The study does not assume that an interface feature causes a graphic-design tren
 
 The final empirical scope depends on the actual available corpus, survey, interview and Delphi records. This draft does not report participant numbers, coding reliability, consensus levels or findings because those records have not yet been linked to the thesis repository. Similarly, the visual corpus will be built only from files supplied by the researcher and directly checked sources. These are evidence limits, not weaknesses to conceal.
 
+Table 1.1 summarises the controlled scope and evidence boundaries used throughout the thesis.
+
+::: {.apa-table #tab-01-001}
+**Table 1.1**
+
+*Study Scope and Evidence Boundaries*
+
+| Dimension | Controlled position | Evidence implication |
+|---|---|---|
+| Principal study object | Windows and macOS desktop OS GUIs | Use dated interface records, official guidance and registered screenshots or reconstructions. |
+| Historical frame | 1998 to 2025, with earlier material used only as context | Compare documented changes at defined release or era boundaries. |
+| Primary graphic-media strata | Branding, editorial and print, advertising and campaign, packaging and environmental graphics | Use independently produced and dated artefacts. Do not treat one iconic example as a trend. |
+| Digital comparator | Web and interactive work, retained separately for RQ1.1 | Do not merge this evidence with the primary non-digital corpus. |
+| Sampling logic | Six time bands and maximum-variation purposive sampling | Record empty cells, deviant cases, selection rationale and rival explanations. |
+| Claim boundary | Juxtaposition, sequence, association, transmission, mechanism evidence and replication | Use only the claim language supported by the available case evidence. |
+
+*Note.* This table states the study protocol. It does not report a completed corpus, empirical result or confirmed influence claim.
+:::
+
 ## Significance of the study
 
 The study has potential significance for several groups. For design research, it brings together bodies of work that are often discussed separately: OS GUI history, visual language, cross-media graphic design and futures thinking. The intended value is methodological as well as descriptive. The thesis proposes a way to ask what kind of evidence is needed before a visual correspondence can be described as influence.

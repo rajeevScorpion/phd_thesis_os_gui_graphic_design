@@ -95,6 +95,25 @@ table {
   font-size: 0.94rem;
 }
 
+.apa-table {
+  margin: 1.5rem 0;
+}
+
+.apa-table > p:first-child {
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.apa-table > p:nth-child(2) {
+  font-style: italic;
+  margin-top: 0;
+}
+
+.apa-table > p:last-child {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
 figure img, .quarto-figure img {
   height: auto;
   max-width: 100%;

@@ -20,7 +20,7 @@ Three author-supplied research-paper records have now been ingested. The dark-mo
 
 The researcher-supplied structured working copy is now registered as SRC-0017. It consolidates the active 1998 to 2025 sampling frame, refined ten-family cross-domain codebook, influence-evidence ladder and visual-provenance controls. It is an internal framework source, not an empirical visual case or evidence of completed research activity. The controlled desktop-agent collection brief is available at `04_assets/visual_references/desktop_agent_collection_brief.md`.
 
-`00_project/manuscript_extent_tracker.md` now records the 8,264-word Chapter 1 to 3 baseline and the agreed drafting approach: retain useful early-draft context and refine later, while excluding repetition and unsupported padding. Final printable page count will be recorded from a reviewed Word or PDF submission build rather than inferred from HTML.
+`00_project/manuscript_extent_tracker.md` now records the 8,836-word Chapter 1 to 3 baseline, three drafted methodological tables and the agreed drafting approach: retain useful early-draft context and refine later, while excluding repetition and unsupported padding. Final printable page count will be recorded from a reviewed Word or PDF submission build rather than inferred from HTML.
 
 ## Completed foundation work
 
