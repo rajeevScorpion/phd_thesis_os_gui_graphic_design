@@ -51,3 +51,10 @@
 - Replaced the prior nine-chapter book structure with a seven-chapter architecture aligned to the KSR methodology-plus-results requirement.
 - Retained and retitled the drafted Chapters 1 to 3, created evidence-gated Chapters 4 to 6 and integrated the former standalone discussion scaffold into the methodology chapters and conclusion.
 - Revised Chapter 1 roadmap, progress controls, research alignment and cross-chapter traceability. Full Quarto render passed.
+
+## 2026-09-02 - Structured working-copy framework ingestion
+
+- Registered Rajeev's long-form working-framework PDF as SRC-0017 and added a complete Markdown extraction of its visual-analysis, provenance and evidence-control content.
+- Reconciled the manual visual coding register with the refined ten-family cross-domain codebook, reliability requirements and evidence boundaries.
+- Added a controlled desktop-agent collection brief that specifies the six time bands, five primary media strata, India-origin and international sampling balance, source metadata, quality threshold, preliminary coding and intake directory.
+- Preserved all reported corpus, Delphi, publication and forecasting-validation status statements as unverified confirmation items. No visual artefact has been registered and the active corpus remains zero.

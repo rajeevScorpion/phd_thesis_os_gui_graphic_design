@@ -28,6 +28,13 @@ subagents: none
 - Codex checks the source, records provenance and rights status, assigns a stable `VIS-####` ID, moves the file to its category folder and performs preliminary coding only after inspection.
 - Continue text-based source research, evidence extraction and analysis support. The Excalidraw board is currently empty.
 
+## Structured working-copy ingestion
+
+- SRC-0017, `PHD Research Work – Structured Working Copy.pdf`, was supplied by Rajeev on 2026-09-02 and visually plus textually inspected. It is an internal framework source, not a visual case or external citation.
+- Its refined ten-family codebook, influence ladder and provenance controls have been reconciled with the existing protocol. The live manual-intake version is `04_assets/visual_references/visual_coding_register.md`.
+- The reusable desktop-agent collection prompt is `04_assets/visual_references/desktop_agent_collection_brief.md`. It directs collection into `04_assets/visual_references/incoming_unregistered/2026-09-02_batch_01/` and prohibits unverified causal claims or `VIS-####` assignment.
+- The PDF contains reported progress, Delphi, publication and validation statements. They remain confirmation gates and do not reverse DEC-009, which excludes formal framework validation from the thesis scope.
+
 ## University format pack
 
 - The Karnavati School of Research format pack is preserved at `08_university_formats/` with an operational summary in `08_university_formats/README.md`.

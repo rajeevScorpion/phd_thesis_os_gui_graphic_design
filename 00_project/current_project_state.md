@@ -18,6 +18,8 @@ The thesis now has a visual asset ledger for figures, charts and tables plus a c
 
 Three author-supplied research-paper records have now been ingested. The dark-mode paper, print-digital manuscript and taskbar manuscript report studies that may strengthen the historical, cross-media and empirical chapters. Their datasets, instruments, artefact registers, coding materials, ethics records and publication metadata are not yet in the repository, so their reported results remain paper-level claims rather than verified thesis findings.
 
+The researcher-supplied structured working copy is now registered as SRC-0017. It consolidates the active 1998 to 2025 sampling frame, refined ten-family cross-domain codebook, influence-evidence ladder and visual-provenance controls. It is an internal framework source, not an empirical visual case or evidence of completed research activity. The controlled desktop-agent collection brief is available at `04_assets/visual_references/desktop_agent_collection_brief.md`.
+
 ## Completed foundation work
 
 - Accepted proposal extracted and mapped to the thesis charter, research questions and nine-chapter architecture.
@@ -38,8 +40,9 @@ Three author-supplied research-paper records have now been ingested. The dark-mo
 2. Extend EP-02 with missing Windows and macOS archival sources, screenshot records and independent history sources, then revise Chapter 3.
 4. Extend EP-01 and EP-03 with a transparent direct cross-media, diffusion and theory literature search, then revise Chapters 1 and 2.
 5. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
-6. Audit the actual empirical material before writing findings or conclusions.
-7. Apply the confirmed APA 7th edition citation style in the final submission build.
+6. Use the SRC-0017 collection brief to acquire a traceable candidate pool before making any Chapter 4 case-level findings.
+7. Audit the actual empirical material before writing findings or conclusions.
+8. Apply the confirmed APA 7th edition citation style in the final submission build.
 
 ## Do not assume
 

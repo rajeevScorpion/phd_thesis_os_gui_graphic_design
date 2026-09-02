@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-09-02 - Structured working-copy framework ingestion
+
+- Inspected Rajeev's researcher-supplied long-form PDF visually and textually and registered it as SRC-0017.
+- Converted its refined coding scheme into the live manual visual-coding register and created a reusable desktop-agent candidate-collection brief.
+- Kept the document's reported progress and validation content outside thesis findings pending project-record audit.
+
 ## 2026-09-02 - Seven-chapter architecture
 
 - Adopted the university-aligned seven-chapter structure under DEC-010.

@@ -1,36 +1,23 @@
 ---
 active: false
-session_id: codex-app-2026-08-31-150-corpus-batch-01
+session_id: codex-app-2026-09-02-structured-working-copy-ingestion
 surface: codex-app
 model: gpt-5.6-terra
 reasoning_effort: medium
-task: Replace the incomplete print-digital paper record with the supplied full manuscript and finalise its evidence extraction
-started_at: 2026-08-31T11:20:00+05:30
+task: Ingest the researcher-supplied structured working-copy PDF, reconcile its refined visual coding schema with the active protocol and create a controlled desktop-agent collection brief
+started_at: 2026-09-02T16:45:00+05:30
 files_expected_to_change:
-  - 01_sources/cross_domain_visual_reference_matrix.md
-  - 01_sources/visual_corpus_sampling_frame.md
   - 01_sources/source_register.md
-  - 04_assets/visual_references/visual_ledger.md
   - 04_assets/visual_references/visual_coding_register.md
-  - 04_assets/asset_register.md
-  - 00_project/decision_log.md
+  - 01_sources/research_papers/structured_working_copy_evidence_extraction.md
+  - 04_assets/visual_references/desktop_agent_collection_brief.md
   - 00_project/current_project_state.md
   - 00_project/session_handoff.md
   - 05_logs/change_log.md
   - 05_logs/session_log.md
-  - 04_assets/visual_references/README.md
-  - 00_project/collaboration_contract.md
-  - 00_project/chapter_writing_style_guide.md
-  - 02_chapters/ch01_introduction.md
-  - 02_chapters/ch02_conceptual_theoretical_foundations.md
-  - 01_sources/source_register.md
-  - 01_sources/references.bib
-  - 01_sources/citation_linkage_register.md
-  - 04_assets/visual_asset_ledger.md
-  - 02_chapters/ch03_historical_evolution.md
-last_updated: 2026-09-02T00:20:00+05:30
+last_updated: 2026-09-02T17:05:00+05:30
 ---
 
 # Active session
 
-Full print-digital manuscript ingested and seven-chapter architecture implemented. The next work unit is Chapter 4 cross-media visual analysis.
+The structured working-copy PDF has been registered as SRC-0017. Its codebook and collection controls are active. No visual case is registered and no thesis findings have been created.
