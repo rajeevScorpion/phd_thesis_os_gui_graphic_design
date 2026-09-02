@@ -58,3 +58,10 @@
 - Reconciled the manual visual coding register with the refined ten-family cross-domain codebook, reliability requirements and evidence boundaries.
 - Added a controlled desktop-agent collection brief that specifies the six time bands, five primary media strata, India-origin and international sampling balance, source metadata, quality threshold, preliminary coding and intake directory.
 - Preserved all reported corpus, Delphi, publication and forecasting-validation status statements as unverified confirmation items. No visual artefact has been registered and the active corpus remains zero.
+
+## 2026-09-02 - Chapter 1 to 3 framework alignment and extent control
+
+- Made a targeted, non-rewrite alignment pass across Chapters 1 to 3 following SRC-0017 ingestion. The revision adds the shared ten-family codebook, cross-media relation code and six-step influence ladder where each chapter needs it.
+- Removed the obsolete Chapter 1 wording that implied formal forecasting-framework validation within the thesis. DEC-009 remains in force.
+- Updated the working architecture to the accepted seven-chapter structure and added a manuscript-extent tracker. It records the 8,264-word Chapter 1 to 3 baseline and requires full context in first drafts while excluding repetition and unsupported padding.
+- Full Quarto HTML render passed.

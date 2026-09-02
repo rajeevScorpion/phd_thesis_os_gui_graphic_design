@@ -1,23 +1,24 @@
 ---
 active: false
-session_id: codex-app-2026-09-02-structured-working-copy-ingestion
+session_id: codex-app-2026-09-02-ch1-ch3-framework-alignment
 surface: codex-app
 model: gpt-5.6-terra
 reasoning_effort: medium
-task: Ingest the researcher-supplied structured working-copy PDF, reconcile its refined visual coding schema with the active protocol and create a controlled desktop-agent collection brief
-started_at: 2026-09-02T16:45:00+05:30
+task: Make a focused framework-alignment revision to Chapters 1 to 3 after SRC-0017 ingestion, then render and record manuscript-extent baseline
+started_at: 2026-09-02T17:20:00+05:30
 files_expected_to_change:
-  - 01_sources/source_register.md
-  - 04_assets/visual_references/visual_coding_register.md
-  - 01_sources/research_papers/structured_working_copy_evidence_extraction.md
-  - 04_assets/visual_references/desktop_agent_collection_brief.md
+  - 02_chapters/ch01_introduction.md
+  - 02_chapters/ch02_literature_review_conceptual_foundations.md
+  - 02_chapters/ch03_historical_archival_analysis.md
+  - 00_project/cross_chapter_traceability.md
+  - 00_project/manuscript_extent_tracker.md
   - 00_project/current_project_state.md
   - 00_project/session_handoff.md
   - 05_logs/change_log.md
   - 05_logs/session_log.md
-last_updated: 2026-09-02T17:05:00+05:30
+last_updated: 2026-09-02T17:40:00+05:30
 ---
 
 # Active session
 
-The structured working-copy PDF has been registered as SRC-0017. Its codebook and collection controls are active. No visual case is registered and no thesis findings have been created.
+Chapters 1 to 3 have been aligned to SRC-0017. The full Quarto HTML render passed and the 8,264-word baseline is recorded. No cases, findings or accepted questions were changed.

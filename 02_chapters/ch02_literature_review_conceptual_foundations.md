@@ -1,9 +1,9 @@
 ---
 chapter: 2
 title: Literature Review and Conceptual Foundations
-status: first draft
-source_basis: accepted proposal and EP-01 initial source set
-updated: 2026-09-01
+status: first draft, framework aligned
+source_basis: accepted proposal, EP-01 initial source set and SRC-0017 framework controls
+updated: 2026-09-02
 ---
 
 ## Chapter orientation
@@ -34,7 +34,9 @@ Design language is a broader term. It includes visual form but also the rules, c
 
 The distinction helps avoid a common analytical error. A flat colour field in a graphic artefact does not by itself show adoption of a flat-interface language. The feature may arise from print technology, brand strategy, fashion, cost, a local design tradition or another digital platform. Conversely, a graphic artefact may not resemble a GUI strongly at first sight but may share a logic of modular grouping, reduced hierarchy or responsive variation. The study will code both visible features and the contextual evidence needed to interpret them.
 
-For this purpose, the working codebook separates geometry, depth and material, iconography, typography, colour, spatial organisation, hierarchy, imagery and rendering, affordance, adaptivity and cross-media correspondence. The categories do not presume that a shared code equals influence. They create a repeatable language for comparing an OS GUI with an independently produced visual artefact. Miniukovich, Sulpizio and De Angeli's work on GUI visual complexity is particularly useful here because it shows that complexity can be operationalised rather than left as an intuitive label [@miniukovich2018complexity]. Their comparisons also caution that visual-complexity criteria may not transfer unchanged from a GUI or webpage to a book page. The thesis will therefore use the codebook as a comparative device, not as a universal scale.
+For this purpose, the working codebook separates ten visual and interaction families: geometry, depth and material, iconography, typography, colour, spatial organisation, hierarchy, imagery and rendering, affordance and interaction and adaptivity. A separate relation code distinguishes same-form, adapted-form, metaphor transfer, shared external source and no evident relation. Interaction and adaptivity fields may be not applicable for a static graphic artefact. The categories do not presume that a shared code equals influence. They create a repeatable language for comparing an OS GUI with an independently produced visual artefact. Miniukovich, Sulpizio and De Angeli's work on GUI visual complexity is particularly useful here because it shows that complexity can be operationalised rather than left as an intuitive label [@miniukovich2018complexity]. Their comparisons also caution that visual-complexity criteria may not transfer unchanged from a GUI or webpage to a book page. The thesis will therefore use the codebook as a comparative device, not as a universal scale.
+
+The codebook is an analytic instrument rather than a vocabulary of impressions. Inclusion and exclusion examples will be frozen after a stratified pilot. A reliability subset will use two coders where feasible, with disagreements and revisions retained as part of the record. Reliability supports consistency of coding. It does not establish a transmission pathway or settle the meaning of a visual artefact.
 
 ## Aesthetics, usability and user experience
 
@@ -74,7 +76,7 @@ Mediation is the term used here for the processes between a technical form and a
 
 Diffusion is a useful but limited way of thinking about how an innovation or convention becomes more widely adopted. In this study, it does not mean that a visual feature moves unchanged from an operating system into every other design field. What moves may be a technical pattern, a style, a metaphor, a production method or an expectation of how information should be arranged. Translation is often a more accurate word because the form is altered by the medium and its purpose.
 
-The study will use five distinct claim levels. First, resemblance identifies a formal similarity. Second, temporal co-occurrence notes that two changes appeared in a comparable period. Third, a plausible transmission pathway identifies a route through which a designer or organisation could have encountered and used the interface language. Fourth, documented influence is supported by direct testimony, process material or a reliable contemporary record. Fifth, triangulated influence requires more than one converging source of evidence and continued attention to rival explanations. This ladder is deliberately conservative. It allows the thesis to discuss likely relationships without presenting stylistic coincidence as causation.
+The study will use six distinct claim levels. Juxtaposition identifies visual resemblance only. Sequence records dated order and a plausible lag. Association requires a repeated cross-case pattern. Transmission requires traceable contact, a design brief, a quotation or documented borrowing. Mechanism evidence adds rival tests and a negative case. Replication requires converging support across multiple cases or sources. This ladder is deliberately conservative. It allows the thesis to discuss likely relationships without presenting stylistic coincidence as causation.
 
 Co-evolution provides the broader model. Operating systems, graphic-design practice, media industries, hardware, education and audience expectations may influence one another over time. The direction and strength of influence can differ by period and category. In some cases graphic-design conventions may be incorporated into interface systems. In others a highly visible interface convention may be translated into branding or editorial work. In still others, both domains may be responding to the same conditions. The study's contribution depends on preserving these differences rather than forcing them into a single story.
 
@@ -87,7 +89,7 @@ The proposed forecasting framework will therefore combine retrospective pattern 
 ::: {.asset-placeholder}
 **Figure 2.1 placeholder: Conceptual framework for conditional OS-GUI influence inquiry**
 
-Proposed author-created diagram: OS GUI conditions and visible conventions feed into mediation channels, designer interpretation and cross-media translation. Parallel branches show rival explanations, including technology, market, cultural and production conditions. The output is a coded claim level from resemblance to triangulated influence, followed by a conditional forecasting stage. This figure will be created after the Chapter 3 chronology and Chapter 4 method are stable.
+Proposed author-created diagram: OS GUI conditions and visible conventions feed into mediation channels, designer interpretation and cross-media translation. Parallel branches show rival explanations, including technology, market, cultural and production conditions. The output is a coded claim level from juxtaposition to replication, followed by a conditional forecasting stage. This figure will be created after the Chapter 3 chronology and Chapter 4 method are stable.
 :::
 
 The conceptual model for the thesis can be stated as follows. An OS GUI introduces or normalises a set of visual and interaction conventions. These conventions become available to designers through direct use, software ecosystems, public media, design education and commercial circulation. Designers and organisations may adopt, adapt, quote or reject them according to their own aims and constraints. A later graphic artefact can therefore be analysed for visual correspondence, transmission evidence, purpose and rival explanations. Only after these stages can the relationship be described as a stronger form of influence.

@@ -35,6 +35,13 @@ subagents: none
 - The reusable desktop-agent collection prompt is `04_assets/visual_references/desktop_agent_collection_brief.md`. It directs collection into `04_assets/visual_references/incoming_unregistered/2026-09-02_batch_01/` and prohibits unverified causal claims or `VIS-####` assignment.
 - The PDF contains reported progress, Delphi, publication and validation statements. They remain confirmation gates and do not reverse DEC-009, which excludes formal framework validation from the thesis scope.
 
+## Chapter 1 to 3 framework alignment
+
+- Rajeev approved a focused consistency revision, not a rewrite. Chapters 1 to 3 now use the SRC-0017 ten-family codebook, cross-media relation code and six-step evidence ladder consistently.
+- Chapter 1 now makes the six time-band and five-stratum sampling logic explicit and removes its obsolete wording that implied framework validation within the thesis.
+- Chapter 2 defines the codebook as an analytic instrument and records the pilot and reliability boundary. Chapter 3 uses the same vocabulary as a historical comparator, not evidence of cross-media influence.
+- The full Quarto HTML book rendered successfully on 2026-09-02. The Chapter 1 to 3 Markdown baseline is 8,264 words and is recorded in `00_project/manuscript_extent_tracker.md`. The agreed approach is deliberately full first drafts followed by evidence-led consolidation, not premature shortening.
+
 ## University format pack
 
 - The Karnavati School of Research format pack is preserved at `08_university_formats/` with an operational summary in `08_university_formats/README.md`.

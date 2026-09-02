@@ -8,7 +8,7 @@ The accepted proposal has been ingested and mapped into a modular seven-chapter 
 
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
 
-Chapters 1 to 3 are now complete first drafts. Chapter 3 uses an initial EP-02 primary chronology set and keeps all cross-media influence claims for later evidence-controlled analysis. Chapter 2 establishes the working conceptual model, but its broader theory and direct diffusion review remain in progress. Chapter 1's research-gap formulation remains explicitly preliminary pending the broader literature review.
+Chapters 1 to 3 are now complete first drafts and have been aligned to the SRC-0017 visual-analysis framework. Chapter 3 uses an initial EP-02 primary chronology set and keeps all cross-media influence claims for later evidence-controlled analysis. Chapter 2 establishes the working conceptual model, but its broader theory and direct diffusion review remain in progress. Chapter 1's research-gap formulation remains explicitly preliminary pending the broader literature review.
 
 `00_project/evidence_dashboard.md` now controls chapter readiness, evidence packs, evidence gates and the first writing sequence.
 
@@ -19,6 +19,8 @@ The thesis now has a visual asset ledger for figures, charts and tables plus a c
 Three author-supplied research-paper records have now been ingested. The dark-mode paper, print-digital manuscript and taskbar manuscript report studies that may strengthen the historical, cross-media and empirical chapters. Their datasets, instruments, artefact registers, coding materials, ethics records and publication metadata are not yet in the repository, so their reported results remain paper-level claims rather than verified thesis findings.
 
 The researcher-supplied structured working copy is now registered as SRC-0017. It consolidates the active 1998 to 2025 sampling frame, refined ten-family cross-domain codebook, influence-evidence ladder and visual-provenance controls. It is an internal framework source, not an empirical visual case or evidence of completed research activity. The controlled desktop-agent collection brief is available at `04_assets/visual_references/desktop_agent_collection_brief.md`.
+
+`00_project/manuscript_extent_tracker.md` now records the 8,264-word Chapter 1 to 3 baseline and the agreed drafting approach: retain useful early-draft context and refine later, while excluding repetition and unsupported padding. Final printable page count will be recorded from a reviewed Word or PDF submission build rather than inferred from HTML.
 
 ## Completed foundation work
 

@@ -1,9 +1,9 @@
 ---
 chapter: 3
 title: Historical and Archival Analysis of OS GUI Design Language
-status: first draft
-source_basis: accepted proposal and EP-02 initial primary chronology set
-updated: 2026-09-01
+status: first draft, framework aligned
+source_basis: accepted proposal, EP-02 initial primary chronology set and SRC-0017 framework controls
+updated: 2026-09-02
 ---
 
 ## Chapter orientation
@@ -68,7 +68,7 @@ Contemporary interface language is also increasingly connected to accessibility 
 
 ## Chronology, comparison and evidence limits
 
-The chronology developed here identifies several recurring dimensions: desktop metaphor, task orientation, material depth, transparency, typography, modularity, motion, system coherence, adaptation and accessibility. These are not a set of predetermined trends that graphic design must follow. They are historically situated interface conditions and visual languages that can be used to structure later comparison.
+The chronology developed here identifies several recurring dimensions: desktop metaphor, task orientation, geometry, material depth, iconography, typography, colour, spatial organisation, hierarchy, imagery, affordance and adaptivity. These are not a set of predetermined trends that graphic design must follow. They are historically situated interface conditions and visual languages that can be used to structure later comparison. The Chapter 4 codebook will record these dimensions consistently, while preserving `not applicable` for interaction-only fields in a static graphic artefact.
 
 ::: {.asset-placeholder}
 **Figure 3.1 placeholder: OS GUI design-language chronology, 1995 to 2021**
@@ -78,4 +78,4 @@ Proposed author-created timeline: Windows 95, Mac OS X/Aqua, Windows Vista/Aero,
 
 The chronology also exposes the current evidence gaps. The source pack must be expanded with dated records for Windows 98, XP, 7 and 10 along with Mac OS 8/9, original Mac OS X, Yosemite, Mojave and Ventura. A screenshot register is required before the chapter can report detailed visual coding. Independent design-history scholarship is needed to contextualise corporate platform accounts. These are revision requirements, not reasons to invent continuity where the record is thin.
 
-The next chapter explains how the historical dimensions, visual codebook and influence-evidence ladder will be operationalised through cross-media analysis. It will determine whether individual cases support resemblance, temporal co-occurrence, a plausible pathway, documented influence or triangulated influence. Until that work is completed, this chapter provides a chronology of interface language, not a history of proven graphic-design effects.
+The next chapter explains how the historical dimensions, visual codebook and influence-evidence ladder will be operationalised through cross-media analysis. It will determine whether individual cases support visual juxtaposition, sequence, association, transmission, mechanism evidence or replication. Until that work is completed, this chapter provides a chronology of interface language, not a history of proven graphic-design effects.

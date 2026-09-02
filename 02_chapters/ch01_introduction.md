@@ -1,9 +1,9 @@
 ---
 chapter: 1
 title: Introduction and Research Context
-status: complete first draft, evidence expansion pending
-source_basis: accepted proposal, thesis charter and EP-01
-updated: 2026-09-01
+status: complete first draft, framework alignment pending evidence expansion
+source_basis: accepted proposal, thesis charter, EP-01 and SRC-0017 framework controls
+updated: 2026-09-02
 style_guide: 00_project/chapter_writing_style_guide.md
 ---
 
@@ -57,7 +57,7 @@ The preliminary gap is not a claim that no relevant research exists. It is a foc
 
 This formulation is deliberately modest. A single cross-media example cannot settle the gap. @vered2002televisual shows that interface aesthetics can be analysed beyond the computer screen. @miniukovich2018complexity shows that visual criteria may change across media. These sources encourage comparative research but they do not provide a complete framework for tracing GUI and graphic-design relationships across historical periods and design domains.
 
-The thesis responds by combining an evidence ladder with a cross-domain codebook. The evidence ladder separates resemblance, co-occurrence, repeated lead-lag patterns, transmission pathways, mechanism evidence and triangulated cases. The codebook records geometry, depth, iconography, typography, colour, spatial organisation, hierarchy, imagery and cross-media correspondence. This approach makes the limits of a claim visible. A visual resemblance remains a resemblance unless stronger evidence is available.
+The thesis responds by combining an evidence ladder with a cross-domain codebook. The ladder separates visual juxtaposition, dated sequence, repeated association, transmission, mechanism evidence and replication across converging cases. The codebook records ten visual and interaction families: geometry, depth and material, iconography, typography, colour, spatial organisation, hierarchy, imagery and rendering, affordance and interaction and adaptivity. A separate cross-media relation code records same-form, adapted-form, metaphor transfer, a shared external source or no evident relation. This approach makes the limits of a claim visible. A visual resemblance remains a resemblance unless stronger evidence is available.
 
 ::: {.asset-placeholder}
 **Figure 1.1 placeholder: From OS GUI change to conditional cross-media inquiry**
@@ -107,9 +107,9 @@ The study has a defined core and several controlled comparison layers. Its princ
 
 The study examines graphic design through five primary non-digital strata: branding and identity systems, editorial and print work, advertising and campaign art, packaging and environmental graphics or signage. Web and interactive design are retained as a separate digital comparison layer for RQ1.1. They are not merged into the non-digital corpus when making claims about RQ1.
 
-The working historical period is 1998 to 2025. Earlier interfaces are used only as context where they help explain the origin of a visual convention. iOS, Android and major design systems may be used as supporting cases where they clarify diffusion, confounding influences or a transition that cannot be explained through desktop systems alone. They do not replace the desktop focus without an explicit scope decision.
+The working historical period is 1998 to 2025. Earlier interfaces are used only as context where they help explain the origin of a visual convention. The visual comparison uses six time bands and five non-digital media strata. It uses maximum-variation purposive sampling and retains empty cells, deviant cases and competing explanations rather than filling the corpus with convenient examples. iOS, Android and major design systems may be used as supporting cases where they clarify diffusion, confounding influences or a transition that cannot be explained through desktop systems alone. They do not replace the desktop focus without an explicit scope decision.
 
-The study does not assume that an interface feature causes a graphic-design trend. It distinguishes correlation, repeated temporal association, documented transmission and causal contribution. It also retains rival explanations such as design-software defaults, corporate design systems, mobile conventions, accessibility standards, cultural revivals, economic conditions and media-specific production requirements.
+The study does not assume that an interface feature causes a graphic-design trend. It distinguishes visual juxtaposition, sequence, association, transmission, mechanism evidence and replication across cases. It also retains rival explanations such as design-software defaults, corporate design systems, mobile conventions, accessibility standards, cultural revivals, economic conditions and media-specific production requirements.
 
 The final empirical scope depends on the actual available corpus, survey, interview and Delphi records. This draft does not report participant numbers, coding reliability, consensus levels or findings because those records have not yet been linked to the thesis repository. Similarly, the visual corpus will be built only from files supplied by the researcher and directly checked sources. These are evidence limits, not weaknesses to conceal.
 
@@ -129,7 +129,7 @@ The thesis aims to make four related contributions.
 
 First, it will provide a historically grounded account of selected OS GUI aesthetic transitions. Second, it will offer an evidence-controlled explanation of possible GUI and graphic-design influence pathways. Third, it will develop a forecasting framework that treats GUI innovations as conditional leading indicators rather than guaranteed predictors. Fourth, it will discuss implications for design practice and communication-design education where the final evidence permits.
 
-These are intended contributions, not completed findings. Their status will be tested in the later chapters through historical evidence, cross-media cases, empirical materials and forecasting validation. The contribution of the thesis will therefore depend on the quality of the evidence trail rather than the novelty of the topic alone.
+These are intended contributions, not completed findings. Their status will be assessed in the later chapters through historical evidence, cross-media cases and audited empirical materials. The forecasting framework will be analytically derived and bounded within this thesis. Formal validation remains a future research task. The contribution of the thesis will therefore depend on the quality of the evidence trail rather than the novelty of the topic alone.
 
 ## Structure of the thesis
 

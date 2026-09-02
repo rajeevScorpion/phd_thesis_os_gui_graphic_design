@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-09-02 - Chapter 1 to 3 framework alignment
+
+- Revised Chapters 1 to 3 in a focused pass after Rajeev approved the SRC-0017 alignment. No accepted question, scope decision, case finding or empirical claim was changed.
+- Established and measured the first manuscript-extent checkpoint: 8,264 words across the first three Markdown chapters. Agreed that first drafts should retain useful context for later reframing, with evidence discipline rather than early page limits controlling growth.
+- Rendered the full Quarto book successfully.
+
 ## 2026-09-02 - Structured working-copy framework ingestion
 
 - Inspected Rajeev's researcher-supplied long-form PDF visually and textually and registered it as SRC-0017.
