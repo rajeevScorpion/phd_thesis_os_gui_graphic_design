@@ -8,7 +8,7 @@ subagents: none
 
 # Session Handoff
 
-Stopped at: Scholar Method adoption completed and validated on branch `scholar-adopt`; no thesis chapter, source-register, asset-register or board content changed.
+Stopped at: Humanizer installed locally on branch `scholar-adopt`; Rajeev requests its use only for a subsequent pass when asked. The existing writing guide and evidence controls remain authoritative. No thesis prose was edited.
 
 ## Thirty-day writing programme
 

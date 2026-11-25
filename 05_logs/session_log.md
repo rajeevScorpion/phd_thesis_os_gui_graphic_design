@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-11-25 - Optional Humanizer installation
+
+- Class: routine local skill installation. Installed `blader/humanizer` 4.0.0 in the repository and recorded the requested opt-in editing boundary in `AGENTS.md`.
+- Read the upstream README and installed skill. Synthetic check: "It is important to note that the sample included 12 items" becomes "The sample included 12 items"; the count and claim are unchanged. No thesis content was edited.
+
 ## 2026-11-25 - Scholar Method adoption
 
 - Class: routine configuration and research-record integration.

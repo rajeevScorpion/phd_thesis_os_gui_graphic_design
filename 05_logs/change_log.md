@@ -1,5 +1,9 @@
 # Thesis Change Log
 
+## 2026-11-25 - Optional Humanizer installation
+
+- Installed `blader/humanizer` 4.0.0 under `.agents/skills/humanizer/` for this repository only. Rajeev requested an optional second pass only when explicitly asked, subordinate to the existing writing guide and evidence controls.
+
 ## 2026-11-25 - Scholar Method adoption
 
 - Added the Scholar Method record layer under `scholar/` and mapped it to the existing thesis status, handoff, decision, source, bibliography, style, draft, asset and board records.

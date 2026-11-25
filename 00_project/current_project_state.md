@@ -8,6 +8,8 @@ The accepted proposal has been ingested and mapped into a modular seven-chapter 
 
 Scholar Method 0.1.3 adopted 2026-11-25 (records in `scholar/`). The existing thesis records remain authoritative.
 
+Humanizer 4.0.0 is installed for this repository as an optional second-pass aid, to be used on thesis content only when Rajeev requests it. The existing chapter-writing guide and evidence rules remain authoritative.
+
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
 
 Chapters 1 to 3 are now complete first drafts and have been aligned to the SRC-0017 visual-analysis framework. Chapter 3 uses an initial EP-02 primary chronology set and keeps all cross-media influence claims for later evidence-controlled analysis. Chapter 2 establishes the working conceptual model, but its broader theory and direct diffusion review remain in progress. Chapter 1's research-gap formulation remains explicitly preliminary pending the broader literature review.

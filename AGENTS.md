@@ -97,3 +97,7 @@ Project rules (institution, venue, accepted proposal, this repo's own protocols)
 Here that means: the session coordination and model routing above stay in charge. Scholar check-out updates the existing
 files in place (`current_project_state.md`, `session_handoff.md`, `decision_log.md`, `05_logs/session_log.md`, `active_session.md`). It
 never replaces them. Scholar insights go in `scholar/insights` as provisional records, never into chapters.
+
+## Optional Humanizer pass
+
+The project-local `humanizer` skill is an optional second-pass editing aid. Use it on thesis content only when Rajeev asks for a Humanizer pass. The binding `00_project/chapter_writing_style_guide.md`, evidence rules and Rajeev's voice take precedence. Preserve claims, uncertainty, names, dates, numbers, citations and quotations; do not add facts or alter evidence. Do not edit quotations, tables, data or approved chapters in bulk. Follow applicable institutional disclosure requirements.
