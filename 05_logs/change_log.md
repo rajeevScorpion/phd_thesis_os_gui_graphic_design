@@ -1,5 +1,9 @@
 # Thesis Change Log
 
+## 2026-11-25 - Quarto preview repair
+
+- Removed an unsupported preview option from the project-local skill and restarted the server. Verified the returned page contains the thesis title and no Quarto render-error marker; HTTP status alone was insufficient.
+
 ## 2026-11-25 - Quarto preview and Scholar skill discovery
 
 - Installed Scholar Method's Codex skills project-locally and added a `preview` skill for the local Quarto workflow.

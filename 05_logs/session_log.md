@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-11-25 - Quarto preview repair
+
+- Class: routine tooling repair. The original `--no-watch-input` option was forwarded to Pandoc and caused the preview error despite HTTP 200. Restarted without the option and verified the actual HTML response and title.
+- Corrected the local preview skill and handoff. No thesis prose was changed.
+
 ## 2026-11-25 - Quarto preview and Scholar skills
 
 - Class: routine tooling. Installed the Scholar Codex skills in `.agents/skills/` and added a local preview skill; the prior adoption had added project records but not installed those skills.

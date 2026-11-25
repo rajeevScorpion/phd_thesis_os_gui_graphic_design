@@ -1,10 +1,10 @@
 ---
 active: false
-session_id: codex-app-2026-11-25-preview-commands
+session_id: codex-app-2026-11-25-preview-repair
 surface: codex-app
 model: gpt-6
 reasoning_effort: standard
-task: Start Quarto preview, install missing project-local Scholar skills and prepare a reusable preview workflow
+task: Repair Quarto preview and correct the project-local preview skill and handoff
 started_at: 2026-11-25T16:20:00+05:30
 files_expected_to_change:
   - README.md
@@ -24,4 +24,4 @@ last_updated: 2026-11-25T16:20:00+05:30
 
 # Active session
 
-Routine preview and command-discovery work completed. The local Quarto preview was running at checkout; the reusable proposal awaits review.
+Routine Quarto preview repair completed. The corrected server returned the thesis page and the preview skill was updated.
