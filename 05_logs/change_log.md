@@ -1,5 +1,11 @@
 # Thesis Change Log
 
+## 2026-11-25 - Quarto preview and Scholar skill discovery
+
+- Installed Scholar Method's Codex skills project-locally and added a `preview` skill for the local Quarto workflow.
+- Started the HTML preview and confirmed HTTP 200. Quarto reported terminating an existing preview when it started.
+- Created a generic preview-workflow harvest proposal for review; it has not been approved or shared. No thesis prose was changed.
+
 ## 2026-11-25 - Project-record reconciliation
 
 - Reconciled current guidance with DEC-010's seven chapters, DEC-008's 150-artefact target and the September visual-corpus reset. Labelled the earlier proposal content map as historical.

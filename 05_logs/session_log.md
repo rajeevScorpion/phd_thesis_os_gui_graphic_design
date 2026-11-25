@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-11-25 - Quarto preview and Scholar skills
+
+- Class: routine tooling. Installed the Scholar Codex skills in `.agents/skills/` and added a local preview skill; the prior adoption had added project records but not installed those skills.
+- Started the local Quarto server and confirmed HTTP 200. Quarto reported stopping an existing preview on start. Browser attachment was unavailable in this session.
+- Drafted a generic harvest proposal with review pending. The skill creator's Python validator could not run because PyYAML was unavailable; skill metadata was checked separately.
+
 ## 2026-11-25 - Session checkout
 
 - Class: routine handoff. Updated the existing handoff and project state in place; no new research insights were captured and no chapter prose was changed.
