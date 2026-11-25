@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-11-25 - Session checkout
+
+- Class: routine handoff. Updated the existing handoff and project state in place; no new research insights were captured and no chapter prose was changed.
+- Scholar status and validation reported zero pending insights, zero harvest proposals, zero errors and zero warnings. The next focus remains unconfirmed; Chapter 4 is the standing recommendation.
+
 ## 2026-11-25 - Project-record reconciliation
 
 - Class: routine record reconciliation. Compared the working architecture and sample target with DEC-010, DEC-008, `_quarto.yml` and the reset matrix.

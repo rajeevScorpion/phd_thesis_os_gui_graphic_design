@@ -10,6 +10,10 @@ subagents: none
 
 Stopped at: Project records reconciled on branch `scholar-adopt` with DEC-008, DEC-010, the visual-corpus reset and the supplied KSR notice. Final chapter numbering and APA 7 build implementation remain to be checked before submission. No thesis prose was edited.
 
+Next step: Read this handoff and `00_project/current_project_state.md`, check Git and the active-session record, then agree the next focus with Rajeev. The unconfirmed recommendation is Chapter 4's evidence-gated cross-media work unit; alternatives are the EP-02 chronology or EP-01/EP-03 literature search.
+
+Checkout 2026-11-25 15:58 IST: workspace `D:/PHD/phd_thesis_os_gui_graphic_design`, branch `scholar-adopt`; last substantive commit `14079ec`. The branch has not been merged or pushed. Scholar status reports no pending insights or harvest proposals and validation returned zero errors and warnings. No subagents or background processes were started in this session. Usage/quota signal was not provided. The registered visual corpus remains empty; Rajeev controls acquisition. Confirm final chapter numbering with the supervisor or KSR and implement APA 7 in the submission build.
+
 ## Thirty-day writing programme
 
 - The active working agreement is `00_project/collaboration_contract.md`.

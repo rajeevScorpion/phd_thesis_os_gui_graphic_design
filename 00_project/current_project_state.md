@@ -8,6 +8,8 @@ The accepted proposal has been ingested and mapped into a modular seven-chapter 
 
 Scholar Method 0.1.3 adopted 2026-11-25 (records in `scholar/`). The existing thesis records remain authoritative.
 
+The 2026-11-25 reconciliation is committed on `scholar-adopt`; the branch awaits Rajeev's merge or push decision. See the session handoff for the next-session starting point.
+
 Humanizer 4.0.0 is installed for this repository as an optional second-pass aid, to be used on thesis content only when Rajeev requests it. The existing chapter-writing guide and evidence rules remain authoritative.
 
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
