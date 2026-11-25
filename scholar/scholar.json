@@ -1,0 +1,67 @@
+{
+  "method_version": "0.1.3",
+  "profile": {
+    "writing_profile": null
+  },
+  "citation": {
+    "style": "apa-7",
+    "csl": null
+  },
+  "project": {
+    "kind": "thesis",
+    "kind_source": "detected-confirmed"
+  },
+  "paths": {
+    "status": "00_project/current_project_state.md",
+    "handoff": "00_project/session_handoff.md",
+    "decisions": "00_project/decision_log.md",
+    "sources": "01_sources/source_register.md",
+    "bib": "01_sources/references.bib",
+    "style_guide": "00_project/chapter_writing_style_guide.md",
+    "drafts": "02_chapters",
+    "assets": "04_assets",
+    "quarto": "_quarto.yml",
+    "visual_ledger": "04_assets/visual_asset_ledger.md",
+    "asset_register": "04_assets/asset_register.md",
+    "boards": "04_assets/boards",
+    "agents_md": "AGENTS.md",
+    "claude_md": null,
+    "codex_agents": ".codex/agents"
+  },
+  "writing": {
+    "no_dashes": true,
+    "no_oxford_comma": true,
+    "serial_comma": false,
+    "spelling": "indian",
+    "no_contractions": true,
+    "ai_register": true,
+    "protected_terms": ["OS GUI", "OS UI", "Windows 95", "Windows 8 Metro", "Vista/Aero", "macOS Big Sur", "Windows 11", "Aqua"]
+  },
+  "harvest": {
+    "allow_domains": ["docs.anthropic.com", "developers.openai.com", "quarto.org"],
+    "deny_terms": ["Interface Innovation", "Design Language", "OS GUI", "Graphic Design Practices", "Rajeev", "Kumar", "Unitedworld", "Karnavati", "KSR", "202204023", "taskbar", "dark-mode paper", "Windows 8 Metro", "Aqua", "Aero"]
+  },
+  "capture": "batch",
+  "harvest_outbox": "tracked",
+  "related_projects": [],
+  "external_ids": [
+    "SRC-0001",
+    "SRC-0002",
+    "SRC-0003",
+    "SRC-0004",
+    "SRC-0005",
+    "SRC-0006",
+    "SRC-0007",
+    "SRC-0008",
+    "SRC-0009",
+    "SRC-0010",
+    "SRC-0011",
+    "SRC-0012",
+    "SRC-0013",
+    "SRC-0014",
+    "SRC-0015",
+    "SRC-0016",
+    "SRC-0017",
+    "VIS-0101"
+  ]
+}

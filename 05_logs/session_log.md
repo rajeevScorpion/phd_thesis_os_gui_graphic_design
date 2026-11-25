@@ -1,5 +1,12 @@
 # Session Log
 
+## 2026-11-25 - Scholar Method adoption
+
+- Class: routine configuration and research-record integration.
+- Created the `scholar-adopt` branch and adopted Scholar Method 0.1.3 after reviewing the private dry run and repository protocols.
+- Added only the Scholar record layer and integrations. No thesis chapters, source or asset register entries, visual records or Excalidraw boards were changed.
+- Studio Method is disabled locally for this repository. Humanizer (`blader/humanizer`) was absent and was not installed.
+
 ## 2026-09-02 - APA 7-style methodological table insertion
 
 - Inserted and rendered Table 1.1, Table 2.1 and Table 2.2 as author-created methodological tables.

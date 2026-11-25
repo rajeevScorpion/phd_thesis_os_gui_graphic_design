@@ -1,5 +1,12 @@
 # Thesis Change Log
 
+## 2026-11-25 - Scholar Method adoption
+
+- Added the Scholar Method record layer under `scholar/` and mapped it to the existing thesis status, handoff, decision, source, bibliography, style, draft, asset and board records.
+- Added the thesis-specific Scholar protocol to `AGENTS.md`, a minimal `CLAUDE.md` bridge and a project setting that disables Studio Method for this repository.
+- Configured Scholar's terminology protection and harvest privacy boundaries; no research content, visual evidence or chapters were created or altered.
+- Recorded DEC-011 and updated the project state and handoff. The optional Humanizer was not installed.
+
 ## 2026-09-01 - Thirty-day thesis collaboration contract
 
 - Established `00_project/collaboration_contract.md` as the active working agreement for research, ideation, analysis, representation, drafting, review and repository-based project memory.

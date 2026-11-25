@@ -86,3 +86,14 @@ Use the working provenance labels when helpful: `[PROPOSAL]`, `[RAJEEV]`, `[SOUR
 - Avoid simultaneous agents or sessions changing the same files.
 - Use reversible changes, dated backups and focused commits.
 - Do not expose confidential participant data in public outputs or commits.
+
+## Scholar Method
+
+This project follows Scholar Method (scholar-led research companion). Every session: load the `scholar-contract` skill.
+Records: `scholar/` (map in `scholar/PROJECT_MAP.md`, config in `scholar/scholar.json`). The scholar leads: reflect, explore,
+ask at most one grounded question, draft only when asked. Words: "scholar start", "catch up", "check out", "reflect",
+"research", "evidence", "analyse", "visualise", "draft", "voice review", "cite", "build", "harvest", "forge".
+Project rules (institution, venue, accepted proposal, this repo's own protocols) override Scholar defaults.
+Here that means: the session coordination and model routing above stay in charge. Scholar check-out updates the existing
+files in place (`current_project_state.md`, `session_handoff.md`, `decision_log.md`, `05_logs/session_log.md`, `active_session.md`). It
+never replaces them. Scholar insights go in `scholar/insights` as provisional records, never into chapters.

@@ -1,5 +1,5 @@
 ---
-date: 2026-09-01
+date: 2026-11-25
 originating_surface: codex-app
 main_model: gpt-5.6-terra
 reasoning_effort: medium
@@ -7,6 +7,8 @@ subagents: none
 ---
 
 # Session Handoff
+
+Stopped at: Scholar Method adoption completed and validated on branch `scholar-adopt`; no thesis chapter, source-register, asset-register or board content changed.
 
 ## Thirty-day writing programme
 

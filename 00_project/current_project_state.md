@@ -1,10 +1,12 @@
 # Current Project State
 
-Updated: 2026-09-02
+Updated: 2026-11-25
 
 ## Overall state
 
 The accepted proposal has been ingested and mapped into a modular seven-chapter Markdown thesis workspace aligned to the KSR methodology-plus-results format. The project is not yet a complete thesis draft.
+
+Scholar Method 0.1.3 adopted 2026-11-25 (records in `scholar/`). The existing thesis records remain authoritative.
 
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
 
