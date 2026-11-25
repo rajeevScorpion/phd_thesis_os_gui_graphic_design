@@ -1,21 +1,27 @@
 ---
 active: false
-session_id: codex-app-2026-11-25-humanizer-install
+session_id: codex-app-2026-11-25-record-reconciliation
 surface: codex-app
 model: gpt-6
 reasoning_effort: standard
-task: Install Humanizer for this repository and record its requested use as an optional second pass
-started_at: 2026-11-25T15:24:00+05:30
+task: Reconcile chapter-count, visual-corpus target and citation-style project records against adopted decisions and university notice
+started_at: 2026-11-25T15:48:00+05:30
 files_expected_to_change:
-  - .agents/skills/humanizer/
-  - AGENTS.md
+  - README.md
+  - START_HERE_CODEX.md
+  - 08_university_formats/README.md
+  - 00_project/decision_log.md
+  - 00_project/evidence_dashboard.md
+  - 00_project/collaboration_contract.md
+  - 01_sources/proposal_content_map.md
+  - 01_sources/source_register.md
   - 00_project/current_project_state.md
   - 00_project/session_handoff.md
   - 05_logs/change_log.md
   - 05_logs/session_log.md
-last_updated: 2026-11-25T15:24:00+05:30
+last_updated: 2026-11-25T15:48:00+05:30
 ---
 
 # Active session
 
-Humanizer 4.0.0 was installed locally and validated. The requested optional second-pass protocol is recorded in `AGENTS.md`. No chapter prose was revised.
+Routine project-record reconciliation completed against DEC-008, DEC-010, the reset matrix and the supplied KSR notice. The adopted architecture and research scope are unchanged.

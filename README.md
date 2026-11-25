@@ -22,8 +22,8 @@ This workspace incrementally develops the accepted research proposal into a comp
 
 - Accepted proposal ingested and visually inspected.
 - Canonical title, objectives and questions recorded.
-- Proposal material mapped to a nine-chapter working architecture.
-- Initial chapter seed files created.
+- Proposal material mapped to the seven-chapter working architecture adopted in DEC-010.
+- Chapters 1 to 3 have first drafts; later chapters remain in development.
 - Methodological and citation issues identified for verification, not silently corrected.
 - No proposal-derived prose is yet marked as final thesis prose.
 - A migration-ready Codex/VS Code handoff and local Excalidraw workflow have been added.
@@ -54,8 +54,8 @@ Every chapter uses one of these states:
 
 ## Immediate next work
 
-1. Place `phd_research_work.excalidraw` in `04_assets/boards/`, validate it and create a baseline backup.
-2. Restructure the visual-research board against the evidence protocol and 30-case matrix.
-3. Ingest contributing papers and map each one to objectives, questions and chapters.
-4. Audit the completed empirical material and operationalise the final mixed-method sequence.
-5. Audit the proposal reference list and confirm university formatting requirements.
+1. Develop the Chapter 4 cross-media analysis work unit while preserving evidence gates for the absent visual corpus.
+2. Extend the archival and direct cross-media literature evidence packs.
+3. Register and assess visual candidates supplied manually by Rajeev. The 150-artefact frame in DEC-008 is a target; the registered corpus is currently empty.
+4. Audit the underlying empirical material and operationalise the final mixed-method sequence.
+5. Apply APA 7 references and verify the remaining university formatting requirements in the submission build.

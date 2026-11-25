@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-11-25 - Project-record reconciliation
+
+- Class: routine record reconciliation. Compared the working architecture and sample target with DEC-010, DEC-008, `_quarto.yml` and the reset matrix.
+- Read the supplied KSR notice, page 1, to distinguish its APA 7 reference requirement from pending implementation and chapter-numbering clarification.
+- Updated the project guidance, source register, state and handoff. No chapter prose, accepted objective or research finding was changed.
+
 ## 2026-11-25 - Optional Humanizer installation
 
 - Class: routine local skill installation. Installed `blader/humanizer` 4.0.0 in the repository and recorded the requested opt-in editing boundary in `AGENTS.md`.

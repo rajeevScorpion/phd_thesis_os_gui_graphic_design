@@ -18,7 +18,7 @@ Chapters 1 to 3 are now complete first drafts and have been aligned to the SRC-0
 
 `00_project/cross_chapter_traceability.md` now controls dependencies and change proposals across chapters. It records two open constraints: the preliminary literature-gap formulation and the absence of linked empirical records.
 
-The thesis now has a visual asset ledger for figures, charts and tables plus a citation linkage register and generated bibliography workflow. Chapters 1 to 3 use linked cite keys and each includes one author-created figure placeholder. The generated bibliography is presented as a numbered left-aligned list; final citation styling still awaits the university requirement.
+The thesis now has a visual asset ledger for figures, charts and tables plus a citation linkage register and generated bibliography workflow. Chapters 1 to 3 use linked cite keys and each includes one author-created figure placeholder. The current generated bibliography is an interim numbered list. The supplied KSR notice requires APA 7th edition references; the submission build still needs implementation and verification against that requirement.
 
 Three author-supplied research-paper records have now been ingested. The dark-mode paper, print-digital manuscript and taskbar manuscript report studies that may strengthen the historical, cross-media and empirical chapters. Their datasets, instruments, artefact registers, coding materials, ethics records and publication metadata are not yet in the repository, so their reported results remain paper-level claims rather than verified thesis findings.
 
@@ -28,7 +28,7 @@ The researcher-supplied structured working copy is now registered as SRC-0017. I
 
 ## Completed foundation work
 
-- Accepted proposal extracted and mapped to the thesis charter, research questions and nine-chapter architecture.
+- Accepted proposal extracted and mapped to the thesis charter and research questions; DEC-010 subsequently adopted the seven-chapter architecture.
 - Working protocol, research-alignment matrix, evidence-gap protocol and source/asset registers established.
 - Quarto Book source configured and previously rendered successfully.
 - Excalidraw is retained as a local working surface, now reset to an empty board.
@@ -44,11 +44,11 @@ The researcher-supplied structured working copy is now registered as SRC-0017. I
 
 1. Develop Chapter 4 as the cross-media visual-analysis and comparative case-study work unit, preserving explicit evidence gates for absent visual records.
 2. Extend EP-02 with missing Windows and macOS archival sources, screenshot records and independent history sources, then revise Chapter 3.
-4. Extend EP-01 and EP-03 with a transparent direct cross-media, diffusion and theory literature search, then revise Chapters 1 and 2.
-5. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
-6. Use the SRC-0017 collection brief to acquire a traceable candidate pool before making any Chapter 4 case-level findings.
-7. Audit the actual empirical material before writing findings or conclusions.
-8. Apply the confirmed APA 7th edition citation style in the final submission build.
+3. Extend EP-01 and EP-03 with a transparent direct cross-media, diffusion and theory literature search, then revise Chapters 1 and 2.
+4. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
+5. Use the SRC-0017 collection brief for a traceable candidate pool before making any Chapter 4 case-level findings; Rajeev controls visual acquisition.
+6. Audit the actual empirical material before writing findings or conclusions.
+7. Apply and verify APA 7th edition references in the final submission build and confirm final chapter numbering with the supervisor or KSR.
 
 ## Do not assume
 

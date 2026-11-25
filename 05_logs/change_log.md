@@ -1,5 +1,11 @@
 # Thesis Change Log
 
+## 2026-11-25 - Project-record reconciliation
+
+- Reconciled current guidance with DEC-010's seven chapters, DEC-008's 150-artefact target and the September visual-corpus reset. Labelled the earlier proposal content map as historical.
+- Checked the supplied KSR notice, page 1: APA 7 references are required. PDEC-006 remains partly open for implementation and the notice's chapter-numbering clarification.
+- Corrected stale source-register and citation-workflow references and the priority queue; no thesis prose or research decisions were changed.
+
 ## 2026-11-25 - Optional Humanizer installation
 
 - Installed `blader/humanizer` 4.0.0 under `.agents/skills/humanizer/` for this repository only. Rajeev requested an optional second pass only when explicitly asked, subordinate to the existing writing guide and evidence controls.

@@ -1,6 +1,6 @@
 ---
 status: active register
-updated: 2026-09-01
+updated: 2026-11-25
 ---
 
 # Source Register
@@ -9,7 +9,7 @@ This is the source register for text evidence and for sources supplied with a ma
 
 | ID | Source | Type | Provenance | Relevant objectives/questions | Intended chapter use | Verification status |
 |---|---|---|---|---|---|---|
-| SRC-0001 | *Interface Innovation and Design Language: Analyzing the Impact of OS GUI on Emerging Graphic Design Practices* | Accepted PhD proposal PDF, 69 pages | Supplied by Rajeev Kumar; complete text extraction preserved at `accepted_proposal/accepted_proposal_os_gui_graphic_design.pdf` | All | Formal baseline across Chapters 1–4 and 7–9 | Source inspected; citations not yet audited |
+| SRC-0001 | *Interface Innovation and Design Language: Analyzing the Impact of OS GUI on Emerging Graphic Design Practices* | Accepted PhD proposal PDF, 69 pages | Supplied by Rajeev Kumar; complete text extraction preserved at `accepted_proposal_extraction.md` | All | Formal baseline across the seven-chapter thesis | Source inspected; citations not yet audited |
 | SRC-0002 | Tractinsky, Katz and Ikar, “What Is Beautiful Is Usable” (2000) | Peer-reviewed HCI article | *Interacting with Computers*, 13(2), 127–145; DOI: https://doi.org/10.1016/S0953-5438(00)00031-X; inspected 2026-09-01 via Ben-Gurion University research portal | RO2; RQ2.2 | Chapter 2 aesthetics/usability distinction; Chapter 4 measurement caution | Source abstract and bibliographic metadata read. It reports an ATM-interface experiment in which system aesthetics affected post-use perceptions of aesthetics and usability; it does not test OS-GUI influence on graphic design. |
 | SRC-0003 | Lavie and Tractinsky, “Assessing Dimensions of Perceived Visual Aesthetics of Web Sites” (2004) | Peer-reviewed HCI article | *International Journal of Human-Computer Studies*, 60(3), 269–298; DOI: https://doi.org/10.1016/j.ijhcs.2003.09.002; inspected 2026-09-01 via Ben-Gurion University publication record | RO2; RQ2.2 | Chapter 2 construct definition and Chapter 4 coding/measurement boundary | Source abstract and bibliographic metadata read. The authors distinguish classical/orderly and expressive/creative perceived-aesthetics dimensions for websites; it is a web-interface measure, not evidence of cross-media causation. |
 | SRC-0004 | Miniukovich, Sulpizio and De Angeli, “Visual Complexity of Graphical User Interfaces” (2018) | Peer-reviewed HCI conference article | *AVI ’18*, article 20, pp. 1–9; DOI: https://doi.org/10.1145/3206505.3206549; inspected 2026-09-01 via ACM Digital Library | RO1; RO2; RQ1.1; RQ2.2 | Chapter 2 visual-complexity vocabulary; Chapter 4 code operationalisation | Source abstract read. It operationalises GUI visual complexity and compares GUI/webpage and book-page stimuli; its results caution against assuming identical complexity criteria across media. It does not demonstrate influence between them. |

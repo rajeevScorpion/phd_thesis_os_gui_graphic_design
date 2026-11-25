@@ -6,6 +6,8 @@ updated: 2026-08-07
 
 # Accepted Proposal Content Map
 
+This is the original 2026-08-07 proposal-era reuse map. Its chapter destinations reflect the former nine-chapter plan and are historical, not current assignments. DEC-010 and the current seven-chapter files govern the working architecture; remap individual destinations when their evidence is developed.
+
 ## Source observation
 
 The uploaded PDF contains 69 pages. Visual and textual inspection indicates:

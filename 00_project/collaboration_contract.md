@@ -41,7 +41,7 @@ Use these short prompts at any time; plain-language requests work equally well.
 | `Draft:` | Write or revise a specified section from available evidence, with verification markers where needed. |
 | `Challenge:` | Stress-test an argument for causal overreach, rival explanations, contradictions or missing evidence. |
 | `Represent:` | Create a table, chart, diagram, infographic brief or figure-ready specification from verified material. |
-| `Cite:` | Verify source metadata and claim-to-source fit; format references once the required citation style is known. |
+| `Cite:` | Verify source metadata and claim-to-source fit; implement and check APA 7 references in the submission build, as required by the supplied KSR notice. |
 | `Decide:` | Record a confirmed methodological, scope or production decision and its consequences. |
 | `Review:` | Perform an academic, structural, evidence or language review of a chapter or full draft. |
 | `Build:` | Render the current thesis output and check structural/build defects. |

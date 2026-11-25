@@ -25,4 +25,4 @@ Record material scope, method, terminology, structure and production decisions h
 | PDEC-003 | Geographic/cultural scope | Actual artefacts, participants and thesis claims |
 | PDEC-004 | Final mixed-method sequence | Actual chronology of research activity and data availability |
 | PDEC-005 | Educational implications as outcome or secondary implication | Evidence collected and supervisor direction |
-| PDEC-006 | Citation style and university formatting | Official institutional guidelines |
+| PDEC-006 | Final university formatting and chapter-numbering implementation | Partially resolved: the supplied KSR notice dated 08-07-2025, p. 1, requires APA 7 references. Apply and verify these in the submission build; confirm final chapter numbering and remaining formatting details with the supervisor or KSR. |

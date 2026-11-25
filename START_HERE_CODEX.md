@@ -22,12 +22,12 @@ This is a migration-ready research repository created from the accepted proposal
 
 - the accepted proposal extraction and proposal-to-chapter map;
 - the locked thesis charter, objectives and research questions;
-- a nine-chapter working architecture;
-- chapter seed files with findings/conclusions protected as placeholders;
+- a seven-chapter working architecture adopted in DEC-010;
+- first drafts of Chapters 1 to 3 and later chapter files with evidence-dependent content still in development;
 - a research-alignment matrix;
 - a sourced evidence-gap resolution protocol;
 - a cross-domain visual codebook and influence-evidence ladder;
-- a 30-case visual-reference planning matrix across six time bands and five graphic-media categories;
+- a reset visual-reference planning matrix across six time bands and five graphic-media categories, within the 150-artefact target in DEC-008;
 - source, reference and asset registers;
 - a change log and working protocol;
 - the complete accepted-proposal text extraction and two board screenshots.
@@ -111,15 +111,11 @@ The reported project status indicates data collection is complete, Delphi output
 - Actual survey, interview and Delphi samples, instruments, dates, thresholds, attrition and ethics records.
 - Exact role of educational implications.
 - Whether the forecasting artefact/platform was implemented and evaluated within the PhD or remains post-thesis application.
-- University formatting rules and final citation style.
+- Final application and verification of university formatting rules; the supplied KSR notice specifies APA 7th edition references.
 
-## Visual research completed so far
+## Visual research status
 
-`01_sources/cross_domain_visual_reference_matrix.md` contains 30 candidate anchors: one case for every time-band × media-category cell. Examples include BP Helios, *WIRED*, *Kid A*, Unilever, the Guardian Berliner redesign, iPod silhouettes, City of Melbourne, *Bloomberg Businessweek*, Obama *HOPE*, Metro-era Whitney identity, Share a Coke, WalkNYC, Mastercard, Spotify Wrapped, Burger King, Aperture, THIX and Paris 2024 pictograms.
-
-These entries are planning references, not findings. Each includes a provisional visual-code signature, GUI comparison hypothesis, evidence level, rival explanation and source status. Several deliberate counterexamples prevent the analysis from becoming a one-directional chronology of resemblance.
-
-Immediate visual-source weaknesses are identified in the matrix, including the original iMac G3 packaging image, precise Method SKU/date, primary New York Times redesign documentation and an Apple-origin 2015 *Shot on iPhone* source.
+The previous candidate list and visual corpus were reset on 2026-09-01 at Rajeev's direction. `01_sources/cross_domain_visual_reference_matrix.md` is an empty planning grid. DEC-008 sets a future target of 150 non-digital artefacts across six time bands and five categories; it is not a completed sample. Rajeev supplies new candidates manually for source checking and registration.
 
 ## Research-board migration
 
@@ -129,7 +125,7 @@ The new working board will be:
 
 `04_assets/boards/phd_research_work.excalidraw`
 
-The local `.excalidraw` file was not available to the migration process and therefore must be placed at that path after extraction. Codex should inspect its structure, back it up and then reorganise it using the rules in `AGENTS.md` and `04_assets/boards/README.md`.
+The board is present and was reset to an empty working surface. Follow `AGENTS.md` and `04_assets/boards/README.md` before any future board edits, including coordination with Rajeev and a backup for a large rewrite.
 
 The complete accepted-proposal extraction is included, but the PDF binary available during migration was truncated and intentionally excluded. Add your valid local PDF at `01_sources/accepted_proposal/accepted_proposal_os_gui_graphic_design.pdf`.
 
@@ -147,13 +143,11 @@ The intended visual-reference layout is one compact section per time band, five 
 
 ## Recommended first session in Codex
 
-1. Read the required files listed in `AGENTS.md`.
-2. Run `git status` and inventory the repository without changing research content.
-3. Confirm that `04_assets/boards/phd_research_work.excalidraw` exists and validate its JSON.
-4. Compare the board against the visual-reference matrix and evidence-gap protocol.
-5. Propose a board-restructuring sequence and backup plan before the first major write.
-6. Update `00_project/current_project_state.md` and the change log after completing a coherent work unit.
+1. Read the required files listed in `AGENTS.md` and the current session handoff.
+2. Inspect `git status` and the active-session record.
+3. Continue the agreed priority in `00_project/current_project_state.md`, respecting the visual-corpus reset and manual intake decision.
+4. Update the state, handoff and logs after a coherent work unit.
 
 ## Copy-paste starter prompt
 
-> Read `AGENTS.md` and `START_HERE_CODEX.md` completely, then inspect the thesis repository. Treat the accepted proposal and `00_project/thesis_charter.md` as the formal baseline. Do not change research objectives/questions or state unverified findings. Confirm the current repository status, identify the next safest work unit, and continue the Excalidraw visual-research-board migration using the source, provenance and evidence rules already documented. Create a backup and a meaningful Git checkpoint before substantial board changes.
+> Read `AGENTS.md` and `START_HERE_CODEX.md` completely, then inspect the current project state, handoff, active session and Git status. Treat the accepted proposal and `00_project/thesis_charter.md` as the formal baseline. Do not change research objectives/questions or state unverified findings. Confirm the next work unit with Rajeev and follow the existing manual visual-intake and evidence rules.

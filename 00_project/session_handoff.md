@@ -8,13 +8,13 @@ subagents: none
 
 # Session Handoff
 
-Stopped at: Humanizer installed locally on branch `scholar-adopt`; Rajeev requests its use only for a subsequent pass when asked. The existing writing guide and evidence controls remain authoritative. No thesis prose was edited.
+Stopped at: Project records reconciled on branch `scholar-adopt` with DEC-008, DEC-010, the visual-corpus reset and the supplied KSR notice. Final chapter numbering and APA 7 build implementation remain to be checked before submission. No thesis prose was edited.
 
 ## Thirty-day writing programme
 
 - The active working agreement is `00_project/collaboration_contract.md`.
 - Use `00_project/cross_chapter_traceability.md` whenever new evidence, a method decision or a chapter result affects another chapter. CCT-001 and CCT-002 are open and must not be bypassed.
-- Chapter 1 has been drafted at `02_chapters/ch01_introduction.md` and the full Quarto book rendered successfully on 2026-09-01. It follows `00_project/chapter_writing_style_guide.md` and uses linked citations pending the final university citation-style decision.
+- Chapter 1 has been drafted at `02_chapters/ch01_introduction.md` and the full Quarto book rendered successfully on 2026-09-01. It follows `00_project/chapter_writing_style_guide.md` and uses linked citations; the final build must implement and verify the KSR APA 7 reference requirement.
 - Chapter 2 has been drafted at `02_chapters/ch02_literature_review_conceptual_foundations.md` and the full Quarto book rendered successfully on 2026-09-02. It defines the study's OS GUI, visual-language, aesthetics/usability, mediation, influence-evidence and conditional-forecasting vocabulary. It uses only the initial verified source set and requires broader theory and direct diffusion-literature review before final revision.
 - Chapter 3 has been drafted at `02_chapters/ch03_historical_archival_analysis.md` from `01_sources/research_papers/ep02_os_gui_chronology_notes.md`. It uses registered official records for Windows 95, Aqua, Vista/Aero, Windows 8 Metro, macOS Big Sur and Windows 11. Missing platform records, screenshot registration and independent history sources remain explicit revision needs.
 - The Quarto chapter structure was corrected: metadata now supplies the single rendered chapter title, Quarto supplies section numbering and the home page is unnumbered. The book now carries seven university-aligned chapters, with the standalone discussion content integrated into the relevant work units and conclusion.
@@ -54,7 +54,7 @@ Stopped at: Humanizer installed locally on branch `scholar-adopt`; Rajeev reques
 
 - The Karnavati School of Research format pack is preserved at `08_university_formats/` with an operational summary in `08_university_formats/README.md`.
 - The supplied 08-07-2025 requirements specify APA 7th edition references, prescribed synopsis and thesis front-matter order, submission forms and binding requirements.
-- The final thesis sequence in the requirements differs from the current nine-chapter drafting architecture. Preserve the working architecture until Rajeev and the supervisor or KSR approve a final chapter-mapping decision.
+- DEC-010 adopted the present seven-chapter architecture. The KSR notice labels the conclusion as Chapter 8 while also permitting two to five methodology chapters; confirm the final numbering and mapping with the supervisor or KSR before submission rather than silently changing the adopted structure.
 
 ## Research papers ingested
 

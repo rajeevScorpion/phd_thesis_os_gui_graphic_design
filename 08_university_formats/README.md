@@ -32,6 +32,6 @@ The pack includes a supervisor request letter, candidate application, candidate 
 
 ## Working implication and open decision
 
-The university's prescribed final-thesis sequence does not directly match the current nine-chapter drafting architecture. The current architecture is retained for research and initial drafting. Before final formatting, Rajeev and the supervisor or KSR need to approve a chapter-mapping decision that preserves the research logic while meeting the prescribed final sequence. This is not a reason to alter accepted objectives or make unapproved structural changes now.
+DEC-010 adopted the current seven-chapter working architecture after this pack was ingested. The notice labels the conclusion as Chapter 8 while allowing two to five methodology chapters, so the final numbering and mapping should be confirmed with the supervisor or KSR before submission. Preserve the adopted architecture until that clarification; do not alter accepted objectives.
 
 The present Quarto bibliography is an interim generated list. Its final citation styling and Word or PDF production workflow must be changed to APA 7th edition when the submission build is prepared.

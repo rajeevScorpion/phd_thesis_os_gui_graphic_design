@@ -1,6 +1,6 @@
 ---
 status: active 30-day writing dashboard
-updated: 2026-09-01
+updated: 2026-11-25
 authority: operational planning; not a findings record
 ---
 
@@ -16,13 +16,12 @@ authority: operational planning; not a findings record
 
 | Chapter | Status | What can be written now | Evidence still required before a defensible full draft |
 |---|---|---|---|
-| 1. Introduction | Ready to draft | Context, problem, accepted objectives/questions, scope logic, proposed contribution and chapter roadmap | Literature-gap substantiation; final scope decisions; verified references |
-| 2. Conceptual/theoretical foundations | Build with evidence | Construct definitions; analytical model; theory structure | Peer-reviewed evidence on visual language, affordance, aesthetics/usability, diffusion, mediation/agency and forecasting |
-| 3. Historical OS GUI evolution | Build with evidence | Period structure and coding dimensions | Dated primary OS artefacts/guidelines plus carefully selected historical scholarship |
-| 4. Methodology | Ready to draft as protocol | Pragmatist mixed-method rationale, codebook, evidence ladder, provenance and planned integration | Actual methods performed, sample/instrument/ethics records, deviations and analysis files |
-| 5. Cross-media cases/visual analysis | Evidence-gated | Case template, sampling rule, codebook and influence safeguards | Rajeev-supplied visual files, direct sources, completed corpus coding and documented pathways/rivals |
-| 6. Empirical findings | Evidence-gated | Reporting architecture and paper-level study summaries | Underlying survey, interview, corpus, ethics and analysis records for any reported study reused in the thesis |
-| 7. Forecasting framework | Build with evidence | Framework architecture, assumptions, scenario logic and future-validation agenda | Historical and cross-media evidence sufficient to derive the framework. Empirical validation is outside thesis scope. |
+| 1. Introduction | First draft complete | Context, problem, accepted objectives/questions, scope logic and chapter roadmap | Literature-gap substantiation; final scope decisions; verified references |
+| 2. Conceptual/theoretical foundations | First draft complete | Construct definitions and analytical model | Broader theory, direct diffusion literature and claim-to-source audit |
+| 3. Historical OS GUI evolution | First draft complete | Period structure and initial primary chronology | Additional dated OS artefacts, screenshot records and independent historical scholarship |
+| 4. Cross-media visual analysis | Evidence-gated scaffold | Case template, sampling rule, codebook and influence safeguards | Rajeev-supplied visual files, direct sources, completed corpus coding and documented pathways/rivals |
+| 5. Empirical findings | Evidence-gated scaffold | Reporting architecture and paper-level study summaries | Underlying survey, interview, corpus, ethics and analysis records for any reported study reused in the thesis |
+| 6. Forecasting framework | Evidence-gated scaffold | Framework architecture, assumptions, scenario logic and future-validation agenda | Historical and cross-media evidence sufficient to derive the framework. Empirical validation is outside thesis scope. |
 | 7. Conclusion, limitations and future recommendations | Evidence-gated | Integrated RQ-by-RQ synthesis and implications | Verified findings from Chapters 3–6 and a final contribution audit |
 
 ## Table 1.4: Chapter Progress Control
@@ -44,12 +43,12 @@ This is the live project-management table requested for chapter progress. It is 
 | Pack | Purpose | Immediate sources/records | Supports |
 |---|---|---|---|
 | EP-01: Research-gap and conceptual vocabulary | Establish what is known, contested and missing | Peer-reviewed HCI, visual-communication, design-history and design-studies literature | Chapters 1–2 |
-| EP-02: OS GUI chronology | Document interface shifts without retrospective simplification | Official Microsoft/Apple documentation, release material, archived guidelines and historical scholarship | Chapter 3; Chapters 5 and 7 inputs |
-| EP-03: Theory of mediation and diffusion | Explain possible pathways without technological determinism | Affordance, mediation, diffusion, design-system and cultural-production scholarship | Chapters 2, 5 and 8 |
-| EP-04: Method and evidence-control | Make the mixed-method design reproducible and proportionate | Existing protocol plus actual instruments/data supplied by Rajeev | Chapter 4; Chapters 5–7 |
-| EP-05: Cross-media cases | Test claims at case level | Rajeev-supplied visual artefacts, provenance records and designer/client documentation | Chapter 5 |
-| EP-06: Empirical record | Present what was actually done and found | Corpus, survey, interview, Delphi, ethics and analysis materials supplied by Rajeev | Chapter 6; Chapters 7–9 |
-| EP-07: Forecasting framework derivation | Build a conditional framework without claiming predictive validation | Historical cases, cross-media analysis and explicit assumptions | Chapter 7; Chapters 8–9 |
+| EP-02: OS GUI chronology | Document interface shifts without retrospective simplification | Official Microsoft/Apple documentation, release material, archived guidelines and historical scholarship | Chapter 3; inputs to Chapters 4 and 6 |
+| EP-03: Theory of mediation and diffusion | Explain possible pathways without technological determinism | Affordance, mediation, diffusion, design-system and cultural-production scholarship | Chapters 2 and 4; conclusion |
+| EP-04: Method and evidence-control | Make the mixed-method design reproducible and proportionate | Existing protocol plus actual instruments/data supplied by Rajeev | Methods integrated into Chapters 3–6 |
+| EP-05: Cross-media cases | Test claims at case level | Rajeev-supplied visual artefacts, provenance records and designer/client documentation | Chapter 4 |
+| EP-06: Empirical record | Present what was actually done and found | Corpus, survey, interview, Delphi, ethics and analysis materials supplied by Rajeev | Chapter 5; inputs to Chapters 6–7 |
+| EP-07: Forecasting framework derivation | Build a conditional framework without claiming predictive validation | Historical cases, cross-media analysis and explicit assumptions | Chapter 6; conclusion |
 
 ## Evidence only Rajeev must supply
 
@@ -59,15 +58,14 @@ This is the live project-management table requested for chapter progress. It is 
 4. Any Delphi instruments, panel details, rounds, outputs, consensus rule and dissent that are available. These are not required for framework validation, which is outside scope.
 5. Ethics approval/exemption and data-handling documentation.
 6. Exact publication or presentation status and DOI/final citation for each supplied research paper, plus the underlying artefact, interview and analysis records needed for thesis reuse.
-7. University citation, formatting and submission requirements.
+7. Any newer university formatting or submission requirements and clarification of final chapter numbering. The supplied 2025 notice specifies APA 7 references.
 
-## First writing sequence
+## Current writing sequence
 
-1. Build EP-01 and draft Chapter 1's sourced context, problem, gap and scope.
-2. Build EP-03 in parallel and draft Chapter 2's conceptual synthesis.
-3. Build EP-02 and draft Chapter 3's evidence-led chronology.
-4. Convert the existing protocol into Chapter 4, inserting actual-method placeholders only where records are absent.
-5. Populate Chapters 5–9 only as their evidence gates are met; no projected findings language.
+1. Develop Chapter 4's cross-media work unit within the visual evidence gate.
+2. Extend EP-02 and revise Chapter 3's chronology where sources support it.
+3. Extend EP-01 and EP-03, then revise the preliminary gap and conceptual synthesis in Chapters 1 and 2.
+4. Develop Chapters 5–7 as their evidence gates are met; do not report projected findings.
 
 ## Daily checkpoint fields
 
