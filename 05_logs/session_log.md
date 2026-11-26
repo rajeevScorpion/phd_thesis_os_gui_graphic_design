@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-11-26 - Scholar check-out
+
+- Class: routine session coordination. Refreshed the handoff to start with the outdoor collection and local backup; recorded the next priority as filling outdoor gaps before advancing packaging and environmental graphics. Reconciled stale status wording without changing research decisions or claims.
+- No new provisional insights were identified for batch review. One existing preview-workflow harvest proposal remains pending and has not been sent. No subagents used. Image intake and backups remain local and excluded from Git; both copies are on the same drive.
+
 ## 2026-11-26 - Visual backup and outdoor collection
 
 - Class: analytical collection. Rajeev asked for local-only image backups, Git records and continuation into outdoor advertising. Added a repeatable non-overwriting backup script, ignored all intake subdirectories and the backup directory, and verified 1,684 files including images and other intake records. Both copies are on the same drive; the complete per-file manifest is local, with its hash in the tracked backup record.

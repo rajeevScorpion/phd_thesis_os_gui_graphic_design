@@ -1,5 +1,9 @@
 # Thesis Change Log
 
+## 2026-11-26 - Check-out and next collection priorities
+
+- Updated the handoff and stale status wording to reflect the completed outdoor tranche, local-only backup and remaining collection priorities. No research findings, objectives or decisions changed.
+
 ## 2026-11-26 - Local backup and outdoor-advertising tranche
 
 - At Rajeev's direction, added a local-only checksum-verified backup of the visual intake and Git-tracked backup record; all intake subdirectories and backup folders are ignored by Git (DEC-019). The source and backup share a drive.
