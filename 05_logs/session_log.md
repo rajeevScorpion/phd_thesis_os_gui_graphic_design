@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-11-26 - Pilot review and parameter discussion
+
+- Class: analytical methodology discussion. Rajeev approved the pilot grid as a presentation and workflow test, supplied an OS examination-parameter image and allowed additional parameters where needed.
+- Recorded the approved presentation practice and expanded the working codebook with provisional cross-media definitions, missingness rules and comparison boundaries. The data and scoring rules underlying the displayed heatmap are not linked; no new analysis or chapter findings were produced.
+- No subagents were used. Next steps are a stratified coding pilot, investigation of the heatmap's underlying data and continued collection, with the English/Hindi-only source rule retained.
+
 ## 2026-11-26 - Chapter 4 pilot analysis and continued collection
 
 - Class: analytical. Rajeev authorised a provisional end-to-end analysis pilot and requested a comparison grid in the chapter. Two advertising images and one GUI image were inspected, coded by one coder and documented with limitations and rival explanations; Chapter 4 carries a provisional grid and discussion, not a general influence finding.

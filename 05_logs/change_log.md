@@ -1,5 +1,10 @@
 # Thesis Change Log
 
+## 2026-11-26 - Pilot feedback and examination parameters
+
+- Recorded Rajeev's approval of the labelled, credited image-grid presentation (DEC-017) and his assessment of the initial pilot as a workflow success, without claiming a representative result.
+- Mapped the OS examination image's visual vocabulary to the existing cross-media codebook and added proposed decision rules for geometry, shadows, raised/recessed edges, light, colour, type and layout. Rajeev permitted extensions; definitions and any numerical scoring remain to be piloted before freezing. No new images were coded or results claimed.
+
 ## 2026-11-26 - Chapter 4 method pilot, figure and cross-category intake
 
 - At Rajeev's request, coded two advertising candidates and one Windows GUI comparator as a bounded method pilot, recorded provenance and rival explanations, and inserted explicitly provisional observations with a three-image figure grid in Chapter 4 (DEC-016). These are not final cases or evidence of influence.
