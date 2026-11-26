@@ -5,6 +5,8 @@
 .quarto/
 _site/
 .venv/
+.venv-visual-tools/
+/04_assets/visual_references/incoming_unregistered/tool_pilot_raw/
 venv/
 __pycache__/
 *.pyc

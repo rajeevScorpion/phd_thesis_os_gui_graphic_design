@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-11-26 - Visual collection tool and branding pilot
+
+- Class: analytical feasibility pilot. Started Docker Desktop, installed Browsertrix image and a local Python environment, tested bounded site captures and an exact-record WARC extraction helper.
+- Registered six read source pages, indexed five leads and retained local ignored captures. Two extracted images were visually inspected through PNG derivatives. No `VIS-####` cases were accepted. Browsertrix screenshot quality and artefact verification remain incomplete; gallery-dl could not handle either tested studio page.
+- The generic harvest was not created because the user's success condition is not yet met. See `00_project/visual_tool_pilot.md` for versions, evidence, limitations and recovery steps.
+
 ## 2026-11-26 - Visual collection preferences
 
 - Class: routine research-workflow coordination. Rajeev authorised academic research-reference collection without requiring an open licence and requested source URLs, access dates, citations and optional source-page screenshots for final-image provenance.

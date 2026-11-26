@@ -8,7 +8,7 @@ Source-page URLs, access dates and optional provenance screenshots are indexed i
 
 ## Registered assets
 
-No visual-reference assets are currently registered.
+No visual-reference assets are currently registered as thesis cases. Two extracted pilot files and three source-page screenshots are held as unverified, Git-ignored research candidates under `visual_references/incoming_unregistered/tool_pilot_raw/collections/`; their paths, source pages, dates, limitations and associated source IDs are in `visual_references/visual_source_url_ledger.md`. They have no `VIS-####` identities and are not eligible for thesis insertion pending inspection and registration.
 
 ## Required record for each asset
 

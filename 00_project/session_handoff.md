@@ -8,9 +8,9 @@ subagents: none
 
 # Session Handoff
 
-Stopped at: Rajeev authorised research-reference collection even where an open licence is absent or unknown, with source URLs, access dates and attribution recorded and source-page screenshots for final-image provenance where useful. DEC-012 and the visual source URL ledger record the change. No images were collected in this work unit.
+Stopped at: Installed and tested Browsertrix and gallery-dl, froze a pilot-only tool choice and searched a bounded branding list. Two image files, three screenshots and page archives are local Git-ignored research candidates; no visual case is accepted. Details and caveats: `00_project/visual_tool_pilot.md` and `00_project/ch04_branding_pilot.md`.
 
-Next step: Review the Chapter 4 anchor with Rajeev, agree criteria and pilot scope, then develop a versioned named-entity candidate list before starting collection. Keep the open category-search lane and document all source pages.
+Next step: Obtain adequate screenshots, verify artefact dates and medium and test a bounded capture without unnecessary media. Extend the independent open category-search lane beyond its initial archive lead and address early-period gaps. Only then judge whether the workflow is good enough for a generic Scholar Method harvest.
 
 Preview and skill discovery: the initial server returned an error page despite HTTP 200 because its command used an unsupported option. It was restarted without that option and the response was verified to contain the thesis title and no `quarto-render-error` marker. Check whether it is still running before reuse. Quarto reported terminating an existing preview on startup. The pending harvest proposal has an initial clean privacy scan but has not been approved or shared.
 

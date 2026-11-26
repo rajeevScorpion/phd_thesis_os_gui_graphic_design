@@ -1,5 +1,11 @@
 # Thesis Change Log
 
+## 2026-11-26 - Visual tool and branding feasibility pilot
+
+- Installed Browsertrix Crawler 1.15.4 as a Docker image and gallery-dl 1.32.21 in a project-local environment; tested single-page captures and found gallery-dl unsupported on the two studio pages.
+- Saved a versioned pilot seed list, source records SRC-0018 to SRC-0023, a tool evaluation and provenance index. Two unverified image files and three screenshots remain locally in Git-ignored intake, not in the committed corpus.
+- Selected Browsertrix for the next pilot tests only. Two extracted images were inspected using PNG derivatives. Incomplete screenshots, unknown artefact dates and excessive incidental media prevent a claim of complete success or promotion to a Scholar Method harvest.
+
 ## 2026-11-26 - Visual research collection and source traceability
 
 - Recorded Rajeev's revised research-reference collection instruction in DEC-012, superseding the manual-only acquisition rule. An absent or unknown open licence alone does not exclude a candidate; final reproduction and public sharing remain subject to review.
