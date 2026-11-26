@@ -46,6 +46,8 @@ For each attribute, a proposed first-pass value is `present`, `absent`, `unclear
 
 Compare the coded records by feature, medium and date, retaining similarities, differences, missingness and rival explanations. Repeated observations across independently produced, dated cases may later support an analysis of association or lead-lag patterns; a single juxtaposition is descriptive and cannot establish statistical correlation or influence. Any evidence of transmission must be documented separately. For print, GUI-only behaviours such as responsive reflow are `not applicable` unless an appropriate observable equivalent is explicitly defined.
 
+For proposed time-gap plots, keep the source and date range of each GUI and graphic appearance, comparison region, pairing rationale and pathway evidence. See `00_project/ch04_lag_visualisation_plan.md` for the signed-gap definition, interval treatment and safeguards against incomplete follow-up.
+
 ## Required analysis controls
 
 For every paired case, record the GUI comparator, graphic artefact, time band, media stratum, relevant code values, source and date evidence, rival explanations, negative or deviant-case status and evidence-ladder level. Use only the wording permitted at that level in analytical notes and thesis prose.

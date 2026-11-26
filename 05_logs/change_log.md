@@ -1,5 +1,10 @@
 # Thesis Change Log
 
+## 2026-11-26 - Time-gap visualisation plan and paper identification
+
+- Rajeev identified *From Mimicry to Merger* as the published paper relevant to cross-media timing. Revisited the manuscript and its figures, recorded his publication statement and the missing final publication details, and flagged a method-figure versus narrative period discrepancy for audit.
+- Added a proposed signed-appearance-gap definition, uncertainty and incomplete-follow-up controls, source requirements and three planned graph records. A shrinking gap remains a testable expectation; no numerical graph or influence result was produced from the small pilot.
+
 ## 2026-11-26 - Pilot feedback and examination parameters
 
 - Recorded Rajeev's approval of the labelled, credited image-grid presentation (DEC-017) and his assessment of the initial pilot as a workflow success, without claiming a representative result.

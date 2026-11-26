@@ -11,7 +11,7 @@ updated: 2026-09-01
 
 Title: *From Mimicry to Merger: A Human-Centered Design Strategy and HCI Perspective on Print-Digital Influence Reversal and Unified Display Ecologies (1995-2025)*.
 
-The supplied seven-page manuscript lists Rajeev Kumar and Dr. Om Singh as authors and carries paper ID `DRCIGF51`. It has a complete abstract, literature review, methodology, findings, discussion, limitations and references. The venue, presentation or publication status, DOI and final bibliographic record still require confirmation.
+The supplied seven-page manuscript lists Rajeev Kumar and Dr. Om Singh as authors and carries paper ID `DRCIGF51`. It has a complete abstract, literature review, methodology, findings, discussion, limitations and references. On 2026-11-26 Rajeev identified this as the published paper relevant to the time-lag question. The final venue, publication date, DOI and bibliographic record, and the match between this manuscript and the published version, still require confirmation.
 
 ## Stated inquiry and contribution
 
@@ -37,6 +37,10 @@ The artefact list, source/provenance records, interview guide, anonymised transc
 The paper reports an early print-to-GUI translation, a later digital-minimalism shift in print and a current convergence of print and digital design systems. It uses examples including skeuomorphic interface metaphors, flat and typographic graphics, electronic shelf labels and print-to-AR activity.
 
 The paper does not establish that all visual resemblance is direct influence. Its claimed chronology needs artefact-level provenance, alternative explanations and careful handling of its broad phase boundaries before use in the thesis. Its reference list includes a mixture of scholarly, industry and design-blog sources, which need source-by-source verification before academic citation.
+
+The manuscript's limitations describe its account as qualitative and say it does not quantitatively measure the broad patterns. Its phase narrative can inform a time-gap hypothesis, but the supplied copy does not provide a measured series demonstrating that cross-media lags decrease over time. See `00_project/ch04_lag_visualisation_plan.md` for the proposed test.
+
+The manuscript's visual-content-analysis method graphic labels its period as 2005 to 2025, whereas its title and phase narrative refer to 1995 to 2025. Resolve this discrepancy against the original study records before reusing either range as a verified sample period. Its phase illustration is a conceptual chronology, not a graph of measured lags.
 
 ## Thesis use
 

@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-11-26 - Cross-media timing and proposed graphs
+
+- Class: analytical visualisation planning. Rajeev requested graphs examining the time between OS and graphic-design appearances and the possibility of shortening gaps, and identified *From Mimicry to Merger* as the relevant published paper.
+- Read the supplied manuscript's relevant sections and inspected its two embedded figures. The narrative supplies a qualitative framework but does not measure a sequence of decreasing gaps; one method-graphic date range differs from the manuscript's wider narrative range. The publication venue, date and DOI remain to be linked.
+- Added a traceable figure plan, proposed record fields and timing safeguards. No numerical data were fabricated and no empirical lag figure was created. No subagents were used.
+
 ## 2026-11-26 - Pilot review and parameter discussion
 
 - Class: analytical methodology discussion. Rajeev approved the pilot grid as a presentation and workflow test, supplied an OS examination-parameter image and allowed additional parameters where needed.
