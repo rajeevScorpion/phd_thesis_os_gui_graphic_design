@@ -1,0 +1,4 @@
+case_id,role,artefact_date,source_ids,centred_major_content,rectangular_grouping,icons_or_logos,product_depiction_present,readable_type_hierarchy,notes
+VIS-0201,advertisement,2017-08-13,SRC-0038,yes,yes,yes,yes,yes,"Archive reports newspaper date; centred campaign heading, two product columns and small service symbols; physical issue not independently checked."
+VIS-0202,advertisement,2024-06-24,SRC-0036,yes,yes,yes,yes,yes,"Archive reports newspaper date; centred headline and product image, stacked offer rows and small financing logos; physical issue not independently checked."
+VIS-0203,GUI comparator,2021-07-08,SRC-0059;SRC-0056,unclear,yes,yes,no,yes,"English-source screenshot crops the desktop; the bright green outline is editorial annotation. Relative text hierarchy is legible but the exact typeface is unverified."

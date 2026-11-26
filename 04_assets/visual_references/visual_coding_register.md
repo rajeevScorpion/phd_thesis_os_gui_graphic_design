@@ -35,4 +35,4 @@ The codebook is frozen only after a stratified pilot. Where feasible, two coders
 
 ## Coded records
 
-No records yet.
+Exploratory single-coder records VIS-0201 to VIS-0203 are in `pilot_comparison_20261126.csv`, with operational definitions, image-specific observations, missingness, negative comparisons and limitations in `pilot_analysis_20261126.md`. The GUI comparator is contextual and does not count toward the non-digital target. These are pilot codes, not a frozen codebook or final case results; no intercoder reliability was computed.

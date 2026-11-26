@@ -34,6 +34,10 @@ Quarto citations use the form `@citekey` for narrative citations and `[@citekey]
 | CIT-010 | SRC-0011 | `microsoft2012metro` | Chapter 3, Windows 8 section | Metro design-language features | Official design presentation read. Does not evidence external diffusion. |
 | CIT-011 | SRC-0012 | `apple2020bigsur` | Chapter 3, adaptive appearance section | macOS Big Sur design changes | Official release record read. Documents Apple’s stated design position only. |
 | CIT-012 | SRC-0013 | `microsoft2021windows11` | Chapter 3, Windows 11 section | Windows 11 interface features | Official preview record read. Documents platform features only. |
+| CIT-013 | SRC-0038 | `advertgallerysamsung2017` | Chapter 4 pilot and figure | 2017 advertisement image and archive-reported newspaper date | Issue and creator require independent verification. |
+| CIT-014 | SRC-0036 | `advertgallerysamsung2024` | Chapter 4 pilot and figure | 2024 advertisement image and archive-reported newspaper date | Issue and creator require independent verification. |
+| CIT-015 | SRC-0059 | `piltch2021windows11build` | Chapter 4 pilot and figure | Windows preview image and report | English article read; publisher's green annotation is not part of the GUI. |
+| CIT-016 | SRC-0056 | `microsoft2021build2200065` | Chapter 4 pilot | Build announcement and chronology | Official English-language source read; not evidence of influence. |
 
 ## Citation reconciliation procedure
 

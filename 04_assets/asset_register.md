@@ -10,6 +10,18 @@ Source-page URLs, access dates and optional provenance screenshots are indexed i
 
 No visual-reference assets are currently registered as thesis cases. Two extracted files and three source-page screenshots from the tool pilot are held under `visual_references/incoming_unregistered/tool_pilot_raw/collections/`. Eleven advertising or campaign images from the artefact-first pilot are under `visual_references/incoming_unregistered/ad_pilot_20261126/`; 27 additional phase-one images are under `visual_references/incoming_unregistered/ad_phase1_20261126/`. Inspect them and their metadata in the two linked advertising inventories. All folders are Git-ignored. Their source links and limitations appear in the URL ledger. The candidates have no `VIS-####` identities and are not eligible for thesis insertion pending verification and registration.
 
+### Provisionally registered pilot visuals
+
+These identifiers allow traceability for the requested exploratory pilot. Registration does not establish final corpus inclusion, reproduction approval or a completed 150-case analysis. All originals remain in local Git-ignored intake and are research references with rights unknown. No image is inserted in the thesis at this stage.
+
+| Visual ID | Artefact and file | Source and date confidence | Format, transformations and status |
+|---|---|---|---|
+| VIS-0201 | Samsung Make for India ad: `visual_references/incoming_unregistered/ad_phase1_20261126/samsung_2017.png` | SRC-0038, archive reports Deccan Chronicle Hyderabad, 13 August 2017; ad itself shows 5 to 15 August 2017. Designer and independent newspaper issue unverified. | PNG, 1521 x 2070, source file unchanged, printer marks present; provisional analysis only. |
+| VIS-0202 | Samsung Galaxy S24 Ultra ad: `visual_references/incoming_unregistered/ad_phase1_20261126/samsung_2024.jpg` | SRC-0036, archive reports Times of India Delhi, 24 June 2024; independent issue and creator unverified. | JPEG, 1755 x 2560, source file unchanged; provisional analysis only. |
+| VIS-0203 | Windows 11 Start screenshot: `visual_references/incoming_unregistered/gui_analysis_pilot_20261126/windows11_start_22000_65_tomshardware_20210708.jpg` | SRC-0059, English-language Tom's Hardware article, 8 July 2021; SRC-0056 corroborates build. | JPEG, 640 x 786; publisher's green outline is an annotation, not GUI. Cropped source image; full-desktop centring and exact typeface cannot be assessed. Replaces the earlier withdrawn source image. |
+
+SHA-256 values and image URLs are in `visual_references/visual_source_url_ledger.md`; operational codes and caveats are in `visual_references/pilot_analysis_20261126.md`.
+
 ## Required record for each asset
 
 | Field | Description |

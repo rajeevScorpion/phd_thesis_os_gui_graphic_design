@@ -13,6 +13,8 @@ target: 150 source-grounded, preliminarily coded artefacts
 |---|---:|---|
 | Stored, inspected and preliminarily coded | 0 | Corpus reset at Rajeev's request on 2026-09-01. |
 | Candidate image files awaiting eligibility and source verification | 40 | Two from the earlier tool pilot, eleven from the advertising pilot and 27 new phase-one advertising images; screenshots excluded. These include holds and are not 40 accepted cases. |
+| Additional cross-category image files | 7 | Two magazine covers, one package and four environmental views from two projects; includes lower-priority contrasts. Related views are not independent cases. See `cross_category_inventory_20261126.md`. |
+| Provisional pilot records | 3 | Two advertisements and one GUI comparator coded to test the method, not accepted final corpus cases. The two advertisements are included in the candidate count above. |
 | Target | 150 | Final `n` remains the audited number, not a quota-filled claim. |
 
 ## Completion definition

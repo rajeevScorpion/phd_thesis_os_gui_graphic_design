@@ -1,5 +1,12 @@
 # Thesis Change Log
 
+## 2026-11-26 - Chapter 4 method pilot, figure and cross-category intake
+
+- At Rajeev's request, coded two advertising candidates and one Windows GUI comparator as a bounded method pilot, recorded provenance and rival explanations, and inserted explicitly provisional observations with a three-image figure grid in Chapter 4 (DEC-016). These are not final cases or evidence of influence.
+- Recorded the binding English/Hindi-only source rule (DEC-015); withdrew an ineligible GUI source used earlier in this session and recoded against an English-language replacement. Its green outline is a publisher annotation and its crop prevents a full-desktop centring judgement.
+- Saved seven additional local research images: two Digit covers, one Frooti package and four environmental views. Sources, dimensions, checksums and remaining date and use checks are in `04_assets/visual_references/cross_category_inventory_20261126.md`. Branding and wider period and geographic coverage remain incomplete.
+- The full Quarto HTML book rendered; citation and prose checks passed. Figure images remain Git-ignored and require separate backup. Visual inspection of the rendered page was blocked by the browser's local-URL security policy; rendered HTML references and output image files were checked.
+
 ## 2026-11-26 - Phased collection, advertising tranche one
 
 - Recorded the typography and composition priority and staged collection plan (DEC-014), while retaining the 150-case frame and later analysis gate.

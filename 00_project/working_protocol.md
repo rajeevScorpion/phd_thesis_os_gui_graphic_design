@@ -7,6 +7,8 @@ updated: 2026-08-07
 
 ## Ingestion process
 
+Binding source-language rule (DEC-015): fetch content and cite sources only from sources in English or Hindi. Check source language before retrieval and screen previously collected material before use; translations and search snippets do not make an ineligible source eligible.
+
 For each new paper, enquiry, image, graph, dataset, note or supervisor comment:
 
 1. Register the item in `source_register.md`.

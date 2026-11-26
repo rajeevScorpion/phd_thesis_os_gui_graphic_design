@@ -1,5 +1,12 @@
 # Session Log
 
+## 2026-11-26 - Chapter 4 pilot analysis and continued collection
+
+- Class: analytical. Rajeev authorised a provisional end-to-end analysis pilot and requested a comparison grid in the chapter. Two advertising images and one GUI image were inspected, coded by one coder and documented with limitations and rival explanations; Chapter 4 carries a provisional grid and discussion, not a general influence finding.
+- Rajeev established a hard English/Hindi-only rule for source retrieval and citation (DEC-015). A previously used ineligible source was withdrawn and the GUI image replaced by an English-language source; the altered image was re-inspected and recoded. Full retrospective screening remains open.
+- Seven additional candidate image files were saved and inspected across editorial, packaging and environmental graphics. The source and URL ledgers record access and limitations; branding still needs dated physical applications and the sampling frame remains largely unfilled.
+- Full Quarto HTML render, citation-key check and prose lint passed. Browser security blocked visual review of the local file, so checked output HTML and the three output image paths instead. No subagents were used. Local ignored images require separate backup.
+
 ## 2026-11-26 - Phased visual collection: advertising tranche one
 
 - Class: analytical data collection. Rajeev approved the pilot, requested priority for typography, icons, shapes, graphical elements and composition and asked for phased collection. Recorded DEC-014 and a six-phase collection plan.
