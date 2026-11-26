@@ -20,7 +20,7 @@ The working comparison periods are 1998 to 2000, 2001 to 2005, 2006 to 2010, 201
 
 ### Corpus and sampling
 
-The intended corpus covers branding, editorial and print, advertising and campaign art, packaging and environmental graphics. Rajeev supplies visual candidates through the manual intake workflow. A candidate becomes a thesis case only after its date, source, provenance, rights status, relevance and rival explanations are recorded.
+The intended corpus covers branding, editorial and print, advertising and campaign art, packaging and environmental graphics. Visual candidates are collected within the agreed scope under DEC-012 and documented through the intake workflow. A candidate becomes a thesis case only after its date, source, provenance, rights status, relevance and rival explanations are recorded.
 
 ### Visual codebook
 

@@ -8,13 +8,13 @@ subagents: none
 
 # Session Handoff
 
-Stopped at: Created `00_project/ch04_research_anchor.md` with a provisional methodology diagram, data requirements and a staged named-entity search proposal. Rajeev suggested choosing brands before artefact searches; no search list was frozen and no cases were collected.
+Stopped at: Rajeev authorised research-reference collection even where an open licence is absent or unknown, with source URLs, access dates and attribution recorded and source-page screenshots for final-image provenance where useful. DEC-012 and the visual source URL ledger record the change. No images were collected in this work unit.
 
-Next step: Review the Chapter 4 anchor with Rajeev, agree criteria and pilot scope, then develop a versioned named-entity candidate list together before any visual acquisition. Keep the open category-search lane and manual-intake rule.
+Next step: Review the Chapter 4 anchor with Rajeev, agree criteria and pilot scope, then develop a versioned named-entity candidate list before starting collection. Keep the open category-search lane and document all source pages.
 
 Preview and skill discovery: the initial server returned an error page despite HTTP 200 because its command used an unsupported option. It was restarted without that option and the response was verified to contain the thesis title and no `quarto-render-error` marker. Check whether it is still running before reuse. Quarto reported terminating an existing preview on startup. The pending harvest proposal has an initial clean privacy scan but has not been approved or shared.
 
-Checkout 2026-11-25 15:58 IST: workspace `D:/PHD/phd_thesis_os_gui_graphic_design`, branch `scholar-adopt`; last substantive commit `14079ec`. The branch has not been merged or pushed. Scholar status reports no pending insights or harvest proposals and validation returned zero errors and warnings. No subagents or background processes were started in this session. Usage/quota signal was not provided. The registered visual corpus remains empty; Rajeev controls acquisition. Confirm final chapter numbering with the supervisor or KSR and implement APA 7 in the submission build.
+Checkout 2026-11-25 15:58 IST (historical): workspace `D:/PHD/phd_thesis_os_gui_graphic_design`, branch `scholar-adopt`; last substantive commit at that time `14079ec`. The corpus was empty. The former manual-only acquisition rule was revised by DEC-012 on 2026-11-26. Confirm final chapter numbering with the supervisor or KSR and implement APA 7 in the submission build.
 
 ## Thirty-day writing programme
 
@@ -30,10 +30,10 @@ Checkout 2026-11-25 15:58 IST: workspace `D:/PHD/phd_thesis_os_gui_graphic_desig
 
 ## Current operating decision
 
-- Rajeev will acquire visual candidates manually. Do not download or select further images unless he explicitly reverses this decision.
+- DEC-012 permits research-reference collection within the agreed scope even when an open licence is absent or unknown. Record rights status and review final reproduction separately.
 - The visual corpus has been reset to zero registered cases. The prior downloaded files, visual-source PDFs, visual records and visual board content were purged on 2026-09-01.
 - A candidate belongs first in `04_assets/visual_references/incoming_unregistered/`, accompanied by its source URL or a concise source note.
-- Codex checks the source, records provenance and rights status, assigns a stable `VIS-####` ID, moves the file to its category folder and performs preliminary coding only after inspection.
+- Codex checks the source, records provenance and rights status, indexes the source URL and access date, assigns a stable `VIS-####` ID, moves the file to its category folder and performs preliminary coding only after inspection.
 - Continue text-based source research, evidence extraction and analysis support. The Excalidraw board is currently empty.
 
 ## Structured working-copy ingestion

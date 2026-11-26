@@ -1,5 +1,5 @@
 ---
-status: manual-intake coding register
+status: visual-intake coding register
 updated: 2026-09-02
 authority: researcher-facing analysis record; not a findings table
 corpus_target: 150
@@ -7,7 +7,7 @@ corpus_target: 150
 
 # Visual Coding Register
 
-The prior provisional visual coding was purged with the reset corpus. A code is entered only after Rajeev supplies a visual and Codex has registered and inspected it.
+The prior provisional visual coding was purged with the reset corpus. A code is entered only after a visual has been source-checked, registered and inspected in accordance with DEC-012.
 
 ## Refined codebook
 

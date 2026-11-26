@@ -1,7 +1,7 @@
 ---
 status: active collection brief
 updated: 2026-09-02
-authority: manual visual intake protocol
+authority: visual intake protocol; updated by DEC-012
 ---
 
 # Desktop-Agent Brief: Candidate Visual Collection for the PhD Corpus
@@ -54,7 +54,7 @@ Possible strong India-origin starting areas include established FMCG packaging, 
 
 ### What to collect for every candidate
 
-1. One best available lawful reference image, preferably at least 400 pixels on the shortest useful side. Do not upscale, alter colours or crop the master.
+1. One best available research-reference image, preferably at least 400 pixels across. A missing open licence alone is not an exclusion under DEC-012. Respect access controls and record restrictions; do not upscale, alter colours or crop the master.
 2. The original source URL and, where available, an archive URL.
 3. Creator, studio, publisher, client or rightsholder.
 4. Artefact title, product, campaign or screen identity.
@@ -64,6 +64,9 @@ Possible strong India-origin starting areas include established FMCG packaging, 
 8. A short preliminary visible-attributes note, maximum 120 words. It may use the codebook below but must not state causation.
 9. A rights note: licence, copyright statement, institutional or academic-use context if visible or `unknown - review required`.
 10. A source-quality note: primary, archive, studio, publisher, museum, reputable design press or unknown.
+11. For proposed final images, capture the source page where practical, including attribution and relevant context; record the screenshot path and capture date. A screenshot does not itself grant reproduction permission.
+
+Index each source page and access date in `04_assets/visual_references/visual_source_url_ledger.md` and link it to the source and asset registers when verified. Keep bibliographic fields available for a later APA 7 reference. Record licence status as unknown when not found; review final thesis reproduction and public sharing separately.
 
 ### Preliminary coding schema
 

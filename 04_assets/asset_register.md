@@ -1,6 +1,8 @@
 # Visual and Data Asset Register
 
-This directory holds or references images, GUI screenshots, diagrams, graphs, tables and datasets. The previously downloaded visual-reference assets were purged on 2026-09-01 at the researcher's request. New files are registered only after Rajeev supplies them and their source is checked.
+This directory holds or references images, GUI screenshots, diagrams, graphs, tables and datasets. The previously downloaded visual-reference assets were purged on 2026-09-01 at the researcher's request. DEC-012 permits research-reference collection within the agreed scope; register new files only after their source is checked. A missing open licence alone is not an exclusion; retain unknown rights status for final-use review.
+
+Source-page URLs, access dates and optional provenance screenshots are indexed in `visual_references/visual_source_url_ledger.md`, linked to the authoritative source and asset records.
 
 `visual_asset_ledger.md` is the live control record for every planned or inserted figure, chart and table. This register records the underlying file or dataset.
 

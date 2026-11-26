@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-11-26 - Visual collection preferences
+
+- Class: routine research-workflow coordination. Rajeev authorised academic research-reference collection without requiring an open licence and requested source URLs, access dates, citations and optional source-page screenshots for final-image provenance.
+- Recorded DEC-012, created the linked visual source URL ledger and reconciled active intake instructions. Preserved the final-use rights review and did not collect images or assert legal permission.
+
 ## 2026-11-26 - Chapter 4 enquiry anchor
 
 - Class: analytical planning. Created the Chapter 4 data and methodology anchor, including a provisional diagram and a proposed brand-first plus open-search pilot.

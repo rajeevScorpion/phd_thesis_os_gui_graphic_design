@@ -56,6 +56,6 @@ Every chapter uses one of these states:
 
 1. Develop the Chapter 4 cross-media analysis work unit while preserving evidence gates for the absent visual corpus.
 2. Extend the archival and direct cross-media literature evidence packs.
-3. Register and assess visual candidates supplied manually by Rajeev. The 150-artefact frame in DEC-008 is a target; the registered corpus is currently empty.
+3. Register and assess visual candidates collected within the agreed scope under DEC-012. The 150-artefact frame in DEC-008 is a target; the registered corpus is currently empty.
 4. Audit the underlying empirical material and operationalise the final mixed-method sequence.
 5. Apply APA 7 references and verify the remaining university formatting requirements in the submission build.

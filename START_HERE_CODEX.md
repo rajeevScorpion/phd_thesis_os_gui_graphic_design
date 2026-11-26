@@ -115,7 +115,7 @@ The reported project status indicates data collection is complete, Delphi output
 
 ## Visual research status
 
-The previous candidate list and visual corpus were reset on 2026-09-01 at Rajeev's direction. `01_sources/cross_domain_visual_reference_matrix.md` is an empty planning grid. DEC-008 sets a future target of 150 non-digital artefacts across six time bands and five categories; it is not a completed sample. Rajeev supplies new candidates manually for source checking and registration.
+The previous candidate list and visual corpus were reset on 2026-09-01 at Rajeev's direction. `01_sources/cross_domain_visual_reference_matrix.md` is an empty planning grid. DEC-008 sets a future target of 150 non-digital artefacts across six time bands and five categories; it is not a completed sample. DEC-012 permits research-reference collection within the agreed scope, including where an open licence is unknown; record sources, access dates and rights status.
 
 ## Research-board migration
 
@@ -145,9 +145,9 @@ The intended visual-reference layout is one compact section per time band, five 
 
 1. Read the required files listed in `AGENTS.md` and the current session handoff.
 2. Inspect `git status` and the active-session record.
-3. Continue the agreed priority in `00_project/current_project_state.md`, respecting the visual-corpus reset and manual intake decision.
+3. Continue the agreed priority in `00_project/current_project_state.md`, respecting the visual-corpus reset and DEC-012 intake rules.
 4. Update the state, handoff and logs after a coherent work unit.
 
 ## Copy-paste starter prompt
 
-> Read `AGENTS.md` and `START_HERE_CODEX.md` completely, then inspect the current project state, handoff, active session and Git status. Treat the accepted proposal and `00_project/thesis_charter.md` as the formal baseline. Do not change research objectives/questions or state unverified findings. Confirm the next work unit with Rajeev and follow the existing manual visual-intake and evidence rules.
+> Read `AGENTS.md` and `START_HERE_CODEX.md` completely, then inspect the current project state, handoff, active session and Git status. Treat the accepted proposal and `00_project/thesis_charter.md` as the formal baseline. Do not change research objectives/questions or state unverified findings. Confirm the next work unit with Rajeev and follow the visual-intake and evidence rules.

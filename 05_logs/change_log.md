@@ -1,5 +1,10 @@
 # Thesis Change Log
 
+## 2026-11-26 - Visual research collection and source traceability
+
+- Recorded Rajeev's revised research-reference collection instruction in DEC-012, superseding the manual-only acquisition rule. An absent or unknown open licence alone does not exclude a candidate; final reproduction and public sharing remain subject to review.
+- Added `04_assets/visual_references/visual_source_url_ledger.md` for URLs, access dates, attribution, bibliography metadata and optional source-page screenshots. Updated intake guidance, the Chapter 4 scaffold and project status to match. No images were downloaded in this work unit.
+
 ## 2026-11-26 - Chapter 4 enquiry anchor
 
 - Added `00_project/ch04_research_anchor.md` as a provisional planning note with data categories, sampling boundaries, a methodology diagram and a staged named-entity search proposal.

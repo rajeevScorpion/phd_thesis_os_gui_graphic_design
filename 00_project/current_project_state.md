@@ -43,16 +43,16 @@ The researcher-supplied structured working copy is now registered as SRC-0017. I
 
 - At Rajeev's direction, all downloaded visual-reference files, visual-source PDFs, visual ledger/source/asset records, provisional visual codes and board visual content were purged on 2026-09-01.
 - The corpus currently has zero registered cases. The 150-artefact target remains a future sampling frame, not an achieved sample.
-- Rajeev will manually add candidate files to `04_assets/visual_references/incoming_unregistered/`. Codex will then source-check, register, classify and analyse them.
-- Text-based evidence research is now the active priority. No autonomous image acquisition should occur unless Rajeev explicitly reauthorises it.
+- DEC-012 revises the manual-only acquisition restriction: visual candidates may be collected for academic research within the agreed scope, including when an open licence is absent or unknown. Place them in `04_assets/visual_references/incoming_unregistered/`, source-check and register them before analysis.
+- Record source URLs, actual access dates and attribution in `04_assets/visual_references/visual_source_url_ledger.md`; capture source-page screenshots for final-image provenance where practical. Review final thesis reproduction and public sharing separately.
 
 ## Immediate priority queue
 
 1. Develop Chapter 4 as the cross-media visual-analysis and comparative case-study work unit, preserving explicit evidence gates for absent visual records.
 2. Extend EP-02 with missing Windows and macOS archival sources, screenshot records and independent history sources, then revise Chapter 3.
 3. Extend EP-01 and EP-03 with a transparent direct cross-media, diffusion and theory literature search, then revise Chapters 1 and 2.
-4. Ingest and analyse visual candidates supplied by Rajeev through the manual intake structure.
-5. Use the SRC-0017 collection brief for a traceable candidate pool before making any Chapter 4 case-level findings; Rajeev controls visual acquisition.
+4. Collect or ingest visual candidates within the agreed pilot scope, then verify and analyse them through the intake structure.
+5. Use the SRC-0017 collection brief and source URL ledger for a traceable candidate pool before making Chapter 4 case-level findings.
 6. Audit the actual empirical material before writing findings or conclusions.
 7. Apply and verify APA 7th edition references in the final submission build and confirm final chapter numbering with the supervisor or KSR.
 

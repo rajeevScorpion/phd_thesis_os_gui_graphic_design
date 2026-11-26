@@ -6,7 +6,7 @@ authority: planning aid only; not a findings record
 
 # Cross-Domain Visual Reference Matrix
 
-The previous candidate list was purged with the visual-corpus reset. Rebuild this matrix only from visuals manually supplied by Rajeev and checked against a direct source.
+The previous candidate list was purged with the visual-corpus reset. Rebuild this matrix only from visual candidates checked against a direct source, following DEC-012 and the intake protocol.
 
 | Time band | Branding | Editorial/print | Advertising/campaign art | Packaging | Environmental graphics/signage |
 |---|---|---|---|---|---|

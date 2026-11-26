@@ -1,10 +1,10 @@
 # Visual References
 
-Store research copies or lawful links/metadata for GUI screenshots and cross-domain graphic-design artefacts here. Rajeev will now acquire candidate images manually; Codex will source-check, register and analyse only after the file and its source URL are supplied.
+Store research copies or links/metadata for GUI screenshots and cross-domain graphic-design artefacts here. Under DEC-012 candidates may be collected within the agreed scope even when an open licence is absent or unknown. Codex source-checks and registers each before analysis.
 
 Every item must be registered with creator/rightsholder, artefact date, source page, access date, rights status, transformations, selection rationale, codes and intended thesis use. Availability online does not establish permission for thesis publication.
 
-## Manual image drop zones
+## Image intake zones
 
 Put a newly found image first in `incoming_unregistered/` and add its source URL, creator/rightsholder if known, and the artefact's approximate date in the filename or a short adjacent `.md` note. Codex will move a verified file into the appropriate category only after registration.
 
@@ -17,4 +17,4 @@ Put a newly found image first in `incoming_unregistered/` and add its source URL
 
 For a strong working image, prefer at least 400 pixels on its shortest useful side. Keep the original downloaded file and do not crop, colour-correct or upscale it before the source/provenance record is made. Image availability does not establish permission for thesis publication.
 
-Direct-source review and analysis progress is tracked in `visual_ledger.md` and `visual_coding_register.md`.
+Direct-source review and analysis progress is tracked in `visual_ledger.md` and `visual_coding_register.md`. Record source URLs, access dates and optional provenance screenshots in `visual_source_url_ledger.md`, linked to source and asset registers.

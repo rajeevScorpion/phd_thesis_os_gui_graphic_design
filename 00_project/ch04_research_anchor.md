@@ -27,7 +27,7 @@ flowchart TD
     D --> E["Log leads, search coverage and exclusions"]
     E --> F{"Dated source and visual suitable?"}
     F -- "No or uncertain" --> G["Record hold, exclusion or missing cell"]
-    F -- "Yes" --> H["Rajeev supplies candidate; verify provenance and rights"]
+    F -- "Yes" --> H["Collect candidate; record provenance and rights status"]
     H --> I["Register eligible artefact and assign VIS identity"]
     I --> J["Select dated GUI comparator in a separate lane"]
     J --> K["Pilot visual codes; revise and document decisions"]
@@ -60,7 +60,7 @@ Windows and macOS GUI screenshots and documentary sources form a separate contex
 | Rivals and negative cases | Other traditions, tools, production, commercial or cultural explanations and documented non-matching examples | Challenge the initial explanation and retain deviant cases |
 | Research process | Search strings, dates, sources, result screens/records examined, criteria, decisions, missing cells, pilot changes and coder disagreements | Make selection, exclusions and analysis auditable |
 
-The approved working-board threshold is 400 pixels across at 96 dpi; preserve a higher-resolution lawful source when available. This is not a print-quality or publication-rights guarantee. In the existing manual intake process Rajeev supplies candidates; source verification and stable `VIS-####` assignment precede thesis use. A thumbnail is not publication permission.
+The approved working-board threshold is 400 pixels across at 96 dpi; preserve a higher-resolution accessible source when available. This is not a print-quality or publication-rights guarantee. Under DEC-012 an absent or unknown open licence alone does not exclude a research-reference candidate. Record the original source URL, access date and attribution in `04_assets/visual_references/visual_source_url_ledger.md`; capture a source-page screenshot for final-image provenance where practical. Source verification and stable `VIS-####` assignment precede thesis use. A thumbnail or screenshot is not publication permission.
 
 ## Proposed brand-first discovery: a staged approach
 
@@ -97,5 +97,5 @@ The outputs to develop later are a versioned named-entity search list, search lo
 - [RAJEEV] Brand-first searching suggested for discussion; no brands have been frozen.
 - [PROPOSED] Use a diverse named-entity pilot list plus open category searches and a documented versioning rule.
 - [VERIFY] Test whether named entities can yield dated, attributable artefacts for each cell; include independent and deviant work.
-- [OPEN] Agree pilot scope and candidate-list criteria with Rajeev before freezing a search list or collecting images.
+- [OPEN] Agree pilot scope and candidate-list criteria with Rajeev before freezing the search list and starting the pilot collection.
 - [OPEN] Clarify independent unit, repeated-brand handling and coder availability in the pilot record.
