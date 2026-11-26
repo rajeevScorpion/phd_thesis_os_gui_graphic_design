@@ -24,6 +24,10 @@ These identifiers allow traceability for the requested exploratory pilot. Regist
 
 SHA-256 values and image URLs are in `visual_references/visual_source_url_ledger.md`; operational codes and caveats are in `visual_references/pilot_analysis_20261126.md`.
 
+## New visual intake: branding and film posters
+
+Eighteen branding images BRP-001 to BRP-018 and four film-poster images MOV-001 to MOV-004 are preserved as local research candidates under `visual_references/incoming_unregistered/branding_phase3_20261126/` and `visual_references/incoming_unregistered/prominent_and_film_20261126/`. Browse `visual_references/branding_phase3_inventory.md` and `visual_references/movie_poster_inventory.md` for previews, source URLs, original-file links, dimensions, SHA-256 checksums and item-specific holds. Related views are not separate cases. These intake IDs are not `VIS-####` thesis-figure records; no new image has been cleared for thesis use. Originals and viewing derivatives are Git-ignored and need separate backup.
+
 ## Required record for each asset
 
 | Field | Description |

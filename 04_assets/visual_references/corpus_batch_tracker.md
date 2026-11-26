@@ -15,6 +15,8 @@ target: 150 source-grounded, preliminarily coded artefacts
 | Candidate image files awaiting eligibility and source verification | 40 | Two from the earlier tool pilot, eleven from the advertising pilot and 27 new phase-one advertising images; screenshots excluded. These include holds and are not 40 accepted cases. |
 | Additional cross-category image files | 7 | Two magazine covers, one package and four environmental views from two projects; includes lower-priority contrasts. Related views are not independent cases. See `cross_category_inventory_20261126.md`. |
 | New editorial tranche image files | 10 | Ten original cover images from 2000 to 2022, including one scan-quality hold and a text-light contrast; viewing derivatives excluded. See `editorial_phase2_inventory.md`. |
+| Branding and identity tranche image files | 18 | Nine projects, with related views, prototypes, one low-resolution hold and uncertain dates or physical deployment. Includes an outdoor Coca-Cola lead. See `branding_phase3_inventory.md`. |
+| Film-poster tranche image files | 4 | Four film titles; one Lagaan version is on date-conflict hold. Not four accepted cases. See `movie_poster_inventory.md`. |
 | Provisional pilot records | 3 | Two advertisements and one GUI comparator coded to test the method, not accepted final corpus cases. The two advertisements are included in the candidate count above. |
 | Target | 150 | Final `n` remains the audited number, not a quota-filled claim. |
 

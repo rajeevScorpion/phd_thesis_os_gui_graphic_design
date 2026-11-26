@@ -1,5 +1,11 @@
 # Thesis Change Log
 
+## 2026-11-26 - Prominent brands, film posters and outdoor scope
+
+- Recorded Rajeev's priority for prominent Indian and global brands and explicit inclusion of film posters and physical outdoor advertising within the existing advertising category (DEC-018).
+- Added 18 locally preserved branding images representing nine projects and four film-poster images, with linked galleries, source records SRC-0071 to SRC-0088, original-file hashes, dimensions and provenance. Related views are not independent cases; held Lagaan for a date conflict and Mastercard for physical-deployment uncertainty.
+- Documented an IKEA outdoor lead and a low-resolution Coca-Cola outdoor image; dedicated Indian hoarding and roadside-banner searches remain open. No new analysis or thesis findings were asserted.
+
 ## 2026-11-26 - Editorial cover collection, first dedicated tranche
 
 - Continued visual collection at Rajeev's request: saved and visually inspected ten actual cover images, EDP-003 to EDP-012, dated 2000 to 2022 across five magazine titles. The inventory includes linked previews, originals, source URLs, access dates, dimensions, hashes and outstanding credit and date checks.

@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-11-26 - Branding, film posters and outdoor collection scope
+
+- Class: analytical collection. Rajeev asked to prioritise prominent national and global brands and confirmed inclusion of film posters, hoardings, roadside banners and outdoor campaigns. These stay within the existing five-category frame and the English/Hindi source rule.
+- Inspected 18 locally saved branding images from nine projects and four movie-poster images; linked originals, previews and complete SHA-256 records in two review galleries and the URL ledger. Date, variant, origin and physical use remain provisional. A Lagaan version has a 2001 seller label but shows an Academy nomination announced in 2002; the version is held for verification. One Coca-Cola outdoor image is low resolution; IKEA Steps is a lead without a downloaded image after an HTTP 403. A Frooti outdoor search lead timed out and remains unverified.
+- No subagents used. Continue dedicated Indian and international physical outdoor collection, source/version checks, period balancing and other category gaps. Preserve separate backups of Git-ignored originals.
+
 ## 2026-11-26 - Editorial visual collection
 
 - Class: analytical collection. Rajeev asked to continue; applied the existing phased plan, English/Hindi-only source rule and preference for typography, icons, shapes and composition. Searched named magazine titles in Internet Archive and sought later publisher-hosted covers.
