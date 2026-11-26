@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-11-26 - Chapter 4 enquiry anchor
+
+- Class: analytical planning. Created the Chapter 4 data and methodology anchor, including a provisional diagram and a proposed brand-first plus open-search pilot.
+- Checked existing decisions, chapter scaffold and protocols. Example entity pages were inspected as discovery background only; they do not verify specific artefacts or GUI influence.
+- No corpus case or evidence finding was created. Researcher review and pilot/list criteria remain open.
+
 ## 2026-11-25 - Quarto preview repair
 
 - Class: routine tooling repair. The original `--no-watch-input` option was forwarded to Pandoc and caused the preview error despite HTTP 200. Restarted without the option and verified the actual HTML response and title.

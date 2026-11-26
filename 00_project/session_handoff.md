@@ -1,5 +1,5 @@
 ---
-date: 2026-11-25
+date: 2026-11-26
 originating_surface: codex-app
 main_model: gpt-5.6-terra
 reasoning_effort: medium
@@ -8,9 +8,9 @@ subagents: none
 
 # Session Handoff
 
-Stopped at: Quarto preview started at `http://127.0.0.1:4242/`; Scholar skills and a project-local `preview` skill were installed. A generic preview-workflow harvest proposal awaits review. Final chapter numbering and APA 7 build implementation remain to be checked before submission. No thesis prose was edited.
+Stopped at: Created `00_project/ch04_research_anchor.md` with a provisional methodology diagram, data requirements and a staged named-entity search proposal. Rajeev suggested choosing brands before artefact searches; no search list was frozen and no cases were collected.
 
-Next step: Read this handoff and `00_project/current_project_state.md`, check Git and the active-session record, then agree the next focus with Rajeev. The unconfirmed recommendation is Chapter 4's evidence-gated cross-media work unit; alternatives are the EP-02 chronology or EP-01/EP-03 literature search.
+Next step: Review the Chapter 4 anchor with Rajeev, agree criteria and pilot scope, then develop a versioned named-entity candidate list together before any visual acquisition. Keep the open category-search lane and manual-intake rule.
 
 Preview and skill discovery: the initial server returned an error page despite HTTP 200 because its command used an unsupported option. It was restarted without that option and the response was verified to contain the thesis title and no `quarto-render-error` marker. Check whether it is still running before reuse. Quarto reported terminating an existing preview on startup. The pending harvest proposal has an initial clean privacy scan but has not been approved or shared.
 

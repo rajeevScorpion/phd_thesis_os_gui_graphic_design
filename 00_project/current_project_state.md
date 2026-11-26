@@ -1,6 +1,6 @@
 # Current Project State
 
-Updated: 2026-11-25
+Updated: 2026-11-26
 
 ## Overall state
 
@@ -13,6 +13,8 @@ The 2026-11-25 reconciliation is committed on `scholar-adopt`; the branch awaits
 Humanizer 4.0.0 is installed for this repository as an optional second-pass aid, to be used on thesis content only when Rajeev requests it. The existing chapter-writing guide and evidence rules remain authoritative.
 
 The Scholar Method skills and a local `preview` skill are installed in `.agents/skills/`. The Quarto HTML preview was repaired on 2026-11-25 after an unsupported option caused a render-error page; the corrected response contains the thesis title. A generic preview-workflow harvest proposal awaits Rajeev's review in `scholar/harvest/pending/`.
+
+`00_project/ch04_research_anchor.md` records Chapter 4's data requirements and a provisional methodology diagram. Rajeev suggested selecting named brands before artefact searches; the note proposes a reviewable pilot list alongside open category searches. No list is frozen and no visual cases were collected.
 
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
 

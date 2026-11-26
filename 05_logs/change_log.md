@@ -1,5 +1,10 @@
 # Thesis Change Log
 
+## 2026-11-26 - Chapter 4 enquiry anchor
+
+- Added `00_project/ch04_research_anchor.md` as a provisional planning note with data categories, sampling boundaries, a methodology diagram and a staged named-entity search proposal.
+- Recorded Rajeev's suggestion to identify specific brands before artefact searches. No named list was frozen, research method decision adopted, image collected or chapter prose changed.
+
 ## 2026-11-25 - Quarto preview repair
 
 - Removed an unsupported preview option from the project-local skill and restarted the server. Verified the returned page contains the thesis title and no Quarto render-error marker; HTTP status alone was insufficient.
