@@ -9,6 +9,8 @@ scope: one-category artefact-first feasibility test
 
 This inventory holds actual downloaded images, not screenshots of agency pages. It tests the method and is not a selected sample, coded dataset or finding. Local images are in Git-ignored `incoming_unregistered/ad_pilot_20261126/`; back them up separately. The links and images below work on this machine. Each candidate ID is an intake identifier, not a `VIS-####` thesis-case identity. No image was cropped, upscaled, recoloured or annotated by us. All rights statuses are unknown; research reference only, with final use to be reviewed.
 
+Rajeev's later collection preference prioritises legible typography, icons, shapes and graphical elements in complete compositions. Review ADP-004, ADP-006, ADP-008 and ADP-010 first for this purpose; ADP-011 also has visible type but includes a publisher footer and needs a clean source. Simpler images remain available as contrasts and none has been formally accepted as a case.
+
 ## Search record, 26 November 2026
 
 - User-supplied examples: Google Images screenshots for `frooti ads 1990`, `frooti ads 2000`, `frooti ads 2010` and `frooti ads 2020`. They guided the approach; we did not extract files from those screenshots or claim to reproduce Google's rankings.

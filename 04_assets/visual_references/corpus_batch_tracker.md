@@ -12,7 +12,7 @@ target: 150 source-grounded, preliminarily coded artefacts
 | Status | Count | Notes |
 |---|---:|---|
 | Stored, inspected and preliminarily coded | 0 | Corpus reset at Rajeev's request on 2026-09-01. |
-| Candidate image files awaiting eligibility and source verification | 13 | Two from the earlier tool pilot and eleven from the advertising pilot; screenshots excluded. See the URL ledger and `advertising_pilot_inventory.md`. |
+| Candidate image files awaiting eligibility and source verification | 40 | Two from the earlier tool pilot, eleven from the advertising pilot and 27 new phase-one advertising images; screenshots excluded. These include holds and are not 40 accepted cases. |
 | Target | 150 | Final `n` remains the audited number, not a quota-filled claim. |
 
 ## Completion definition

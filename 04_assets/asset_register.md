@@ -8,7 +8,7 @@ Source-page URLs, access dates and optional provenance screenshots are indexed i
 
 ## Registered assets
 
-No visual-reference assets are currently registered as thesis cases. Two extracted files and three source-page screenshots from the tool pilot are held under `visual_references/incoming_unregistered/tool_pilot_raw/collections/`. Eleven actual advertising or campaign images from the artefact-first pilot are held under `visual_references/incoming_unregistered/ad_pilot_20261126/`; inspect them and their metadata in `visual_references/advertising_pilot_inventory.md`. Both folders are Git-ignored. Their source links and limitations appear in the URL ledger. The candidates have no `VIS-####` identities and are not eligible for thesis insertion pending verification and registration.
+No visual-reference assets are currently registered as thesis cases. Two extracted files and three source-page screenshots from the tool pilot are held under `visual_references/incoming_unregistered/tool_pilot_raw/collections/`. Eleven advertising or campaign images from the artefact-first pilot are under `visual_references/incoming_unregistered/ad_pilot_20261126/`; 27 additional phase-one images are under `visual_references/incoming_unregistered/ad_phase1_20261126/`. Inspect them and their metadata in the two linked advertising inventories. All folders are Git-ignored. Their source links and limitations appear in the URL ledger. The candidates have no `VIS-####` identities and are not eligible for thesis insertion pending verification and registration.
 
 ## Required record for each asset
 

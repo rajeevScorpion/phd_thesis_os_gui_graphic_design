@@ -1,5 +1,10 @@
 # Thesis Change Log
 
+## 2026-11-26 - Phased collection, advertising tranche one
+
+- Recorded the typography and composition priority and staged collection plan (DEC-014), while retaining the 150-case frame and later analysis gate.
+- Added 27 locally saved and visually inspected advertising images, source records SRC-0033 to SRC-0054, source URLs and a browsable gallery. The earlier 11-image pilot is retained. Items with small dimensions, thin typography or weak source evidence are labelled as holds or contrasts; no cases have been accepted.
+
 ## 2026-11-26 - Artefact-first collection and advertising inventory
 
 - Recorded Rajeev's revised collection sequence as DEC-013 and updated the Chapter 4 anchor, method diagram and collection brief without changing the 150-case frame.

@@ -16,6 +16,8 @@ The Scholar Method skills and a local `preview` skill are installed in `.agents/
 
 `00_project/ch04_research_anchor.md` now records the artefact-first Chapter 4 collection method and updated provisional methodology diagram (DEC-013). The first advertising-category pilot saved eleven actual ad or campaign-image candidates; inspect the linked images and source limitations in `04_assets/visual_references/advertising_pilot_inventory.md`. Collection and visual analysis are separate passes. No final list is frozen and no visual cases have been accepted.
 
+Rajeev approved the collection approach and requested an emphasis on typography and composition. DEC-014 and `00_project/ch04_collection_phases.md` organise collection across sessions. The first advertising tranche adds 27 locally saved images, for 38 advertising candidates including the pilot. Review them in `04_assets/visual_references/advertising_phase1_inventory.md`; several are lower-priority contrasts or quality holds, and date, medium and geographic coverage remain uneven. No thesis case has yet been accepted or coded.
+
 On 2026-11-26 a bounded branding feasibility list was frozen for the earlier tool pilot only (`00_project/ch04_branding_pilot.md`). Browsertrix captured source-page archives and two unverified candidate image files. Its pilot-only workflow and limitations are recorded in `00_project/visual_tool_pilot.md`; Browsertrix is optional for source context, not required for artefact collection.
 
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.

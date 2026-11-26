@@ -8,6 +8,7 @@ _site/
 .venv-visual-tools/
 /04_assets/visual_references/incoming_unregistered/tool_pilot_raw/
 /04_assets/visual_references/incoming_unregistered/ad_pilot_20261126/
+/04_assets/visual_references/incoming_unregistered/ad_phase1_20261126/
 venv/
 __pycache__/
 *.pyc

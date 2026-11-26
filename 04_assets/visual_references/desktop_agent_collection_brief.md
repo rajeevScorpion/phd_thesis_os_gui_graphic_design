@@ -1,7 +1,7 @@
 ---
 status: active collection brief
 updated: 2026-09-02
-authority: visual intake protocol; updated by DEC-012 and DEC-013
+authority: visual intake protocol; updated by DEC-012, DEC-013 and DEC-014
 ---
 
 # Desktop-Agent Brief: Candidate Visual Collection for the PhD Corpus
@@ -12,7 +12,7 @@ You are collecting candidate visual artefacts for Rajeev Kumar's PhD thesis, *In
 
 ### Objective
 
-Build a traceable candidate pool for a later, human-reviewed comparison of OS GUI design language and graphic-design practices between 1998 and 2025. Prioritise well-known brands, recognised cultural media, published design work and primary or authoritative sources over vague, unattributed examples.
+Build a traceable candidate pool for a later, human-reviewed comparison of OS GUI design language and graphic-design practices between 1998 and 2025. Prioritise complete images with legible typography, icons, shapes, graphic elements and inspectable composition; do not require every element in every image. Include diverse brands, regional and independent work and well-documented primary or archival sources; retain contrasting cases rather than choosing images for resemblance to a GUI. Work in the phases recorded in `00_project/ch04_collection_phases.md`.
 
 The target research frame has six time bands and five non-digital media strata. The eventual target is 150 audited artefacts: five candidates per time-band and media-stratum cell. In each cell, aim for two India-origin cases, two international cases and one comparative or deviant case. A candidate does not count toward the thesis corpus until a researcher verifies it.
 

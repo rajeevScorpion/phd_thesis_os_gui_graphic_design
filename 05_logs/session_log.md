@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-11-26 - Phased visual collection: advertising tranche one
+
+- Class: analytical data collection. Rajeev approved the pilot, requested priority for typography, icons, shapes, graphical elements and composition and asked for phased collection. Recorded DEC-014 and a six-phase collection plan.
+- Opened source pages and saved 27 additional image files locally, registering 22 new source records and recording dimensions, hashes, URLs, date claims and quality holds. Together with the pilot there are 38 advertising candidates; no case was accepted or analysed.
+- No subagents were used. Gap-filling, source/medium/date verification, image backups and later coding remain; see the phase-one inventory and session handoff.
+
 ## 2026-11-26 - Artefact-first advertising inventory
 
 - Class: analytical collection pilot. Revised the Chapter 4 plan following Rajeev's instruction to collect the images themselves before analysis; tested advertising and recorded the method and diagram under DEC-013.

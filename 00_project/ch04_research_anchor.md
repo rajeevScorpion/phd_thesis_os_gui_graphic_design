@@ -64,6 +64,8 @@ The approved working-board threshold is 400 pixels across at 96 dpi; preserve a 
 
 ## Artefact-first collection plan
 
+Rajeev's 2026-11-26 refinement prioritises readable typography, icons, shapes, graphical elements and their overall visual composition. See `00_project/ch04_collection_phases.md` for the active staged work plan. Retain labelled contrasting material and avoid selecting only designs that seem to support an expected GUI relationship.
+
 1. Select one category and a bounded list of brands or named entities; use neutral brand-plus-period queries alongside an open category or archive search. Record actual search tools, queries, date, results inspected and dead ends. Google Images is a discovery route when available; its rankings and date terms do not certify an image's date or constitute random sampling. Search results may include recirculated images, concepts and composites.
 2. Follow promising results to the page and find the highest useful available copy of the complete artefact. Save the image itself, not a search-results page or an agency-page screenshot; retain an uncropped original and record any later derivative. Manual, bounded downloads are sufficient where they work. Browsertrix is an optional provenance tool, not the required collector.
 3. Log the exact source page, direct file URL, access date, creator and client if known, source-reported creation/publication date, period confidence, medium and geography, dimensions, file checksum, rights status and visual completeness. Keep unsupported or conflicting information marked unknown. Search terms and webpage publication dates are not proof of artwork date.

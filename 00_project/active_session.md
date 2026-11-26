@@ -1,11 +1,11 @@
 ---
 active: false
-session_id: codex-app-2026-11-26-advertising-inventory
+session_id: codex-app-2026-11-26-collection-phase-one
 surface: codex-app
 model: gpt-6
 reasoning_effort: standard
-task: Revise Chapter 4 visual collection method and pilot an artefact-first advertising inventory
-started_at: 2026-11-26T12:00:34+05:30
+task: Plan staged visual collection and gather typography and composition focused advertising artefacts in phase one
+started_at: 2026-11-26T12:27:31+05:30
 files_expected_to_change:
   - 00_project/ch04_research_anchor.md
   - 00_project/decision_log.md
@@ -22,4 +22,4 @@ last_updated: 2026-11-26T12:00:34+05:30
 
 # Active session
 
-Analytical pilot completed at a coherent checkpoint: the artefact-first plan and eleven-image advertising inventory are ready for review; dates, media and coverage remain subject to verification. No cases have been accepted or coded.
+First phase-one collection tranche completed: phased plan and 27 additional advertising images recorded locally. Typography, icons, shapes and graphical elements are prioritised; verification and coverage gaps remain.
