@@ -15,7 +15,7 @@ The working target remains DEC-008: 150 eligible non-digital artefacts across si
 | Phase | Scope and intended output | Session boundary / status |
 |---|---|---|
 | 1 | Advertising and campaign art: collect actual print or other physical-ad candidates across the six periods, using named brands and neutral open searches. Record date, medium, origin and quality uncertainty. | First collection tranche completed 2026-11-26; review and targeted gap-filling remain. See `04_assets/visual_references/advertising_phase1_inventory.md` and the earlier pilot inventory. |
-| 2 | Editorial and print: magazine covers and selected editorial material. Search named titles and independent libraries/archives by issue and year. | Started: two Digit cover scans. Broader issue and period coverage pending. |
+| 2 | Editorial and print: magazine covers and selected editorial material. Search named titles and independent libraries/archives by issue and year. | First dedicated tranche: ten cover images added to the earlier two Digit scans. See `04_assets/visual_references/editorial_phase2_inventory.md`; broader regional and period coverage remains open. |
 | 3 | Branding and identity in physical use: collect coherent, dated identity applications rather than isolated logos alone. | Existing Jio lead retained; date and production unknown. More distinct, dated applications needed. |
 | 4 | Packaging: collect dated product packs, labels and systems; retain multiple views as one unit where appropriate. | Started: one Frooti package image; exact version and image date need checking. |
 | 5 | Environmental graphics: collect documented signage, wayfinding and place-based systems. | Started: two Hyderabad and two Moscow project views. Exact dates and more legible close-ups needed. |

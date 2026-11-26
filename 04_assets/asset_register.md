@@ -8,11 +8,13 @@ Source-page URLs, access dates and optional provenance screenshots are indexed i
 
 ## Registered assets
 
-No visual-reference assets are currently registered as thesis cases. Two extracted files and three source-page screenshots from the tool pilot are held under `visual_references/incoming_unregistered/tool_pilot_raw/collections/`. Eleven advertising or campaign images from the artefact-first pilot are under `visual_references/incoming_unregistered/ad_pilot_20261126/`; 27 additional phase-one images are under `visual_references/incoming_unregistered/ad_phase1_20261126/`. Inspect them and their metadata in the two linked advertising inventories. All folders are Git-ignored. Their source links and limitations appear in the URL ledger. The candidates have no `VIS-####` identities and are not eligible for thesis insertion pending verification and registration.
+No visual-reference assets are currently accepted as final thesis cases. Two extracted files and three source-page screenshots from the tool pilot are held under `visual_references/incoming_unregistered/tool_pilot_raw/collections/`. Eleven advertising or campaign images from the artefact-first pilot are under `visual_references/incoming_unregistered/ad_pilot_20261126/`; 27 additional phase-one images are under `visual_references/incoming_unregistered/ad_phase1_20261126/`. Inspect them and their metadata in the two linked advertising inventories. All folders are Git-ignored. Their source links and limitations appear in the URL ledger; two advertising images are provisionally registered below for the pilot.
+
+Ten additional editorial candidates, EDP-003 to EDP-012, are saved as original image files under `visual_references/incoming_unregistered/editorial_phase2_20261126/`, together with viewing derivatives. See `visual_references/editorial_phase2_inventory.md` for individual image links, dimensions, hashes, dates, source records SRC-0061 to SRC-0070 and quality holds. They have candidate IDs only and are not yet final cases. The earlier cross-category intake is listed in `visual_references/cross_category_inventory_20261126.md`.
 
 ### Provisionally registered pilot visuals
 
-These identifiers allow traceability for the requested exploratory pilot. Registration does not establish final corpus inclusion, reproduction approval or a completed 150-case analysis. All originals remain in local Git-ignored intake and are research references with rights unknown. No image is inserted in the thesis at this stage.
+These identifiers allow traceability for the requested exploratory pilot. Registration does not establish final corpus inclusion, reproduction approval or a completed 150-case analysis. All originals remain in local Git-ignored intake and are research references with rights unknown. The three are included provisionally in the Chapter 4 comparison grid FIG-04-001; final reproduction remains to be reviewed.
 
 | Visual ID | Artefact and file | Source and date confidence | Format, transformations and status |
 |---|---|---|---|

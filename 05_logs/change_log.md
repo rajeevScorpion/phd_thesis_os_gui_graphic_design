@@ -1,5 +1,10 @@
 # Thesis Change Log
 
+## 2026-11-26 - Editorial cover collection, first dedicated tranche
+
+- Continued visual collection at Rajeev's request: saved and visually inspected ten actual cover images, EDP-003 to EDP-012, dated 2000 to 2022 across five magazine titles. The inventory includes linked previews, originals, source URLs, access dates, dimensions, hashes and outstanding credit and date checks.
+- Added source records SRC-0061 to SRC-0070 and URL-ledger entries. One scan is a quality hold and one is a text-light contrast. All remain candidates, not accepted cases; period and geographic coverage remain incomplete. No new chapter findings or GUI-influence claims were drafted.
+
 ## 2026-11-26 - Time-gap visualisation plan and paper identification
 
 - Rajeev identified *From Mimicry to Merger* as the published paper relevant to cross-media timing. Revisited the manuscript and its figures, recorded his publication statement and the missing final publication details, and flagged a method-figure versus narrative period discrepancy for audit.
