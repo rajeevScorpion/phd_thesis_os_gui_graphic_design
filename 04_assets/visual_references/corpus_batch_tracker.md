@@ -17,6 +17,7 @@ target: 150 source-grounded, preliminarily coded artefacts
 | New editorial tranche image files | 10 | Ten original cover images from 2000 to 2022, including one scan-quality hold and a text-light contrast; viewing derivatives excluded. See `editorial_phase2_inventory.md`. |
 | Branding and identity tranche image files | 18 | Nine projects, with related views, prototypes, one low-resolution hold and uncertain dates or physical deployment. Includes an outdoor Coca-Cola lead. See `branding_phase3_inventory.md`. |
 | Film-poster tranche image files | 4 | Four film titles; one Lagaan version is on date-conflict hold. Not four accepted cases. See `movie_poster_inventory.md`. |
+| Outdoor-advertising tranche image files | 9 | Four Spotify views from one campaign, two Amul images and three related Swiggy views; a low-resolution hold and a cropped artwork included. OUT-001 is a blocked lead, not a stored image. See `outdoor_inventory_20261126.md`. |
 | Provisional pilot records | 3 | Two advertisements and one GUI comparator coded to test the method, not accepted final corpus cases. The two advertisements are included in the candidate count above. |
 | Target | 150 | Final `n` remains the audited number, not a quota-filled claim. |
 

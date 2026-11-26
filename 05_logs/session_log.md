@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-11-26 - Visual backup and outdoor collection
+
+- Class: analytical collection. Rajeev asked for local-only image backups, Git records and continuation into outdoor advertising. Added a repeatable non-overwriting backup script, ignored all intake subdirectories and the backup directory, and verified 1,684 files including images and other intake records. Both copies are on the same drive; the complete per-file manifest is local, with its hash in the tracked backup record.
+- Searched English sources and collected nine outdoor-related image files of Amul, Spotify and Swiggy, including related campaign variants, one cropped artwork and one low-resolution hold. An additional 2008 Flickr image request returned 403; no bypass attempted. Source, candidate and URL records were updated; no final case or finding is claimed.
+- No subagents used. Continue filling outdoor period/brand gaps and check physical medium, location and dating. Refresh the backup after further intake and never force-add or push local image folders.
+
 ## 2026-11-26 - Branding, film posters and outdoor collection scope
 
 - Class: analytical collection. Rajeev asked to prioritise prominent national and global brands and confirmed inclusion of film posters, hoardings, roadside banners and outdoor campaigns. These stay within the existing five-category frame and the English/Hindi source rule.

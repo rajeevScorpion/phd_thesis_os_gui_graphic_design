@@ -28,6 +28,10 @@ SHA-256 values and image URLs are in `visual_references/visual_source_url_ledger
 
 Eighteen branding images BRP-001 to BRP-018 and four film-poster images MOV-001 to MOV-004 are preserved as local research candidates under `visual_references/incoming_unregistered/branding_phase3_20261126/` and `visual_references/incoming_unregistered/prominent_and_film_20261126/`. Browse `visual_references/branding_phase3_inventory.md` and `visual_references/movie_poster_inventory.md` for previews, source URLs, original-file links, dimensions, SHA-256 checksums and item-specific holds. Related views are not separate cases. These intake IDs are not `VIS-####` thesis-figure records; no new image has been cleared for thesis use. Originals and viewing derivatives are Git-ignored and need separate backup.
 
+## Outdoor advertising intake
+
+Nine outdoor-campaign images, OUT-002 to OUT-010, are local candidates under `visual_references/incoming_unregistered/outdoor_20261126/`. `visual_references/outdoor_inventory_20261126.md` records previews, originals, sources, checksums and holds. OUT-001 remains a source lead without a downloaded image. Related views and variants do not automatically form independent cases; no new `VIS-####` has been assigned. A verified local-only intake backup and manifest are recorded in `visual_references/local_backup_record.md`.
+
 ## Required record for each asset
 
 | Field | Description |

@@ -1,5 +1,10 @@
 # Thesis Change Log
 
+## 2026-11-26 - Local backup and outdoor-advertising tranche
+
+- At Rajeev's direction, added a local-only checksum-verified backup of the visual intake and Git-tracked backup record; all intake subdirectories and backup folders are ignored by Git (DEC-019). The source and backup share a drive.
+- Collected and inspected nine image files from Amul, Spotify and Swiggy campaigns, including apparent hoardings and a footbridge banner. Registered SRC-0089 to SRC-0094, source URLs and a gallery; one 403 lead has no image and a small Amul image is held. Related views are not independent cases. No new claims of influence were made.
+
 ## 2026-11-26 - Prominent brands, film posters and outdoor scope
 
 - Recorded Rajeev's priority for prominent Indian and global brands and explicit inclusion of film posters and physical outdoor advertising within the existing advertising category (DEC-018).
