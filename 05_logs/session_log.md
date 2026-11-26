@@ -1,5 +1,11 @@
 # Session Log
 
+## 2026-11-26 - Artefact-first advertising inventory
+
+- Class: analytical collection pilot. Revised the Chapter 4 plan following Rajeev's instruction to collect the images themselves before analysis; tested advertising and recorded the method and diagram under DEC-013.
+- Opened nine relevant source pages and downloaded eleven inspectable local candidate files. Recorded source and asset provenance, checksums, uncertainty and the failed 403/placeholder leads. No registered visual cases, coding or findings were created.
+- No subagents were used. The remaining work is source/medium/date verification and broader coverage; raw files remain Git-ignored and need separate backup.
+
 ## 2026-11-26 - Visual collection tool and branding pilot
 
 - Class: analytical feasibility pilot. Started Docker Desktop, installed Browsertrix image and a local Python environment, tested bounded site captures and an exact-record WARC extraction helper.

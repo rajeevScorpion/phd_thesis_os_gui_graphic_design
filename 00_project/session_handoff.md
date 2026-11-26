@@ -1,16 +1,16 @@
 ---
 date: 2026-11-26
 originating_surface: codex-app
-main_model: gpt-5.6-terra
-reasoning_effort: medium
+main_model: gpt-6
+reasoning_effort: standard
 subagents: none
 ---
 
 # Session Handoff
 
-Stopped at: Installed and tested Browsertrix and gallery-dl, froze a pilot-only tool choice and searched a bounded branding list. Two image files, three screenshots and page archives are local Git-ignored research candidates; no visual case is accepted. Details and caveats: `00_project/visual_tool_pilot.md` and `00_project/ch04_branding_pilot.md`.
+Stopped at: Rajeev redirected collection towards actual advertisements and other visual artefacts. Revised the method and diagram under DEC-013; collected and visually inspected eleven actual ad/campaign-image candidates for one advertising pilot. The image-linked inventory, exact URLs, dates, dimensions, hashes and limitations are in `04_assets/visual_references/advertising_pilot_inventory.md`. Files are local and Git-ignored. No VIS case is accepted or coded.
 
-Next step: Obtain adequate screenshots, verify artefact dates and medium and test a bounded capture without unnecessary media. Extend the independent open category-search lane beyond its initial archive lead and address early-period gaps. Only then judge whether the workflow is good enough for a generic Scholar Method harvest.
+Next step: Review the image inventory with Rajeev; corroborate dates, original physical media and creator/issue metadata; find an unwatermarked 2021–2025 print example and expand international and comparative coverage. Inventory candidates may remain on hold while gaps are visible. Treat magazine covers as a subsequent editorial-category test. Perform coding and GUI comparison only in the later analysis pass. Browsertrix is optional provenance support.
 
 Preview and skill discovery: the initial server returned an error page despite HTTP 200 because its command used an unsupported option. It was restarted without that option and the response was verified to contain the thesis title and no `quarto-render-error` marker. Check whether it is still running before reuse. Quarto reported terminating an existing preview on startup. The pending harvest proposal has an initial clean privacy scan but has not been approved or shared.
 

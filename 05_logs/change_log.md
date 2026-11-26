@@ -1,5 +1,10 @@
 # Thesis Change Log
 
+## 2026-11-26 - Artefact-first collection and advertising inventory
+
+- Recorded Rajeev's revised collection sequence as DEC-013 and updated the Chapter 4 anchor, method diagram and collection brief without changing the 150-case frame.
+- Saved and visually inspected eleven ad or campaign images in local Git-ignored intake; added a browsable inventory, source records and URL, dimensions, access-date and checksum records. Dates and original print use are partly unverified; no thesis cases or findings were created.
+
 ## 2026-11-26 - Visual tool and branding feasibility pilot
 
 - Installed Browsertrix Crawler 1.15.4 as a Docker image and gallery-dl 1.32.21 in a project-local environment; tested single-page captures and found gallery-dl unsupported on the two studio pages.

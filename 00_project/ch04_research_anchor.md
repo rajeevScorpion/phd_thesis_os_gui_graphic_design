@@ -7,7 +7,7 @@ authority: subordinate to accepted proposal, adopted decisions and existing prot
 
 # Chapter 4: research enquiry anchor
 
-This working note records the 2026-11-25 discussion of Chapter 4 data and web discovery, and Rajeev's 2026-11-26 suggestion to identify specific brands before searching for artefacts. It is a planning aid, not a chapter draft, completed method, selected sample or finding. Read alongside `02_chapters/ch04_cross_media_visual_analysis.md`, `00_project/evidence_gap_resolution_protocol.md`, `00_project/decision_log.md` and `04_assets/visual_references/visual_coding_register.md`. Where older planning text conflicts with DEC-008, DEC-009 or the 2026-09-01 visual reset, the decisions and reset govern.
+This working note records Chapter 4 data requirements and Rajeev's 2026-11-26 correction: collect and inspect the actual visual artefacts first, and analyse them in a later pass. Discovery begins with specific brands or other named entities and open searches across periods. Agency commentary is contextual material; an agency-page screenshot is not the graphic artefact. It is a planning aid, not a chapter draft, selected sample or finding. Read alongside `02_chapters/ch04_cross_media_visual_analysis.md`, `00_project/evidence_gap_resolution_protocol.md`, `00_project/decision_log.md` and `04_assets/visual_references/visual_coding_register.md`. Where older planning text conflicts with DEC-008, DEC-009 or the 2026-09-01 visual reset, the decisions and reset govern.
 
 ## Purpose and research alignment
 
@@ -22,13 +22,13 @@ The diagram is a proposed operational sequence for discussion. It is not a recor
 ```mermaid
 flowchart TD
     A["Accepted questions and existing sampling frame"] --> B["Propose and review a diverse candidate pool"]
-    B --> C["Freeze a versioned search list for a pilot batch"]
-    C --> D["Search named entities and independent category archives"]
-    D --> E["Log leads, search coverage and exclusions"]
-    E --> F{"Dated source and visual suitable?"}
-    F -- "No or uncertain" --> G["Record hold, exclusion or missing cell"]
-    F -- "Yes" --> H["Collect candidate; record provenance and rights status"]
-    H --> I["Register eligible artefact and assign VIS identity"]
+    B --> C["Define the pilot category and version its search seeds"]
+    C --> D["Search by named entity, period and open archives"]
+    D --> E["Follow results to actual advertisements or other artefacts"]
+    E --> H["Save and inspect images; log source, date and quality"]
+    H --> F{"Enough provenance and eligibility?"}
+    F -- "No or uncertain" --> G["Retain as a candidate or record exclusion and gap"]
+    F -- "Yes" --> I["Register eligible artefact and assign VIS identity"]
     I --> J["Select dated GUI comparator in a separate lane"]
     J --> K["Pilot visual codes; revise and document decisions"]
     K --> L["Code cases; reliability subset where feasible"]
@@ -39,11 +39,11 @@ flowchart TD
     P --> B
 ```
 
-The candidate-list freeze is proposed as a versioned pilot search aid, not an irreversible commitment or a change to DEC-008. The codebook is separately frozen only after a stratified pilot. A GUI comparator does not need to be unique to each artefact. Revisit pairings where later evidence calls them into question.
+The candidate-list freeze is a versioned pilot search aid, not an irreversible commitment or a change to DEC-008. Collection and inventory are the present pass; GUI pairing, coding and inference follow later. The codebook is separately frozen only after a stratified pilot. A GUI comparator does not need to be unique to each artefact. Revisit pairings where later evidence calls them into question.
 
 ## Sampling frame and coverage
 
-DEC-008 sets a target of 150 non-digital artefacts: six time bands (1998–2000, 2001–2005, 2006–2010, 2011–2015, 2016–2020 and 2021–2025) × five strata (branding, editorial/print, advertising/campaign, packaging and environmental graphics) × five cases per cell. Each cell targets two India-origin, two international and one purposive comparative/deviant case. Record the fifth case's geographical origin separately from its analytical role. These are targets, not proof of availability or achievement; the final sample is the audited corpus. The current visual corpus is empty.
+DEC-008 sets a target of 150 non-digital artefacts: six time bands (1998–2000, 2001–2005, 2006–2010, 2011–2015, 2016–2020 and 2021–2025) × five strata (branding, editorial/print, advertising/campaign, packaging and environmental graphics) × five cases per cell. Each cell targets two India-origin, two international and one purposive comparative/deviant case. Record the fifth case's geographical origin separately from its analytical role. These are targets, not proof of availability or achievement; the final sample is the audited corpus. No visual has yet been accepted as a corpus case; current intake candidates are listed in the pilot inventory.
 
 Windows and macOS GUI screenshots and documentary sources form a separate contextual-comparator lane. Web/interactive artefacts are also separate, supporting RQ1.1 without counting toward the non-digital target. Pre-1998 antecedents can supply context without being counted in the main frame.
 
@@ -62,7 +62,19 @@ Windows and macOS GUI screenshots and documentary sources form a separate contex
 
 The approved working-board threshold is 400 pixels across at 96 dpi; preserve a higher-resolution accessible source when available. This is not a print-quality or publication-rights guarantee. Under DEC-012 an absent or unknown open licence alone does not exclude a research-reference candidate. Record the original source URL, access date and attribution in `04_assets/visual_references/visual_source_url_ledger.md`; capture a source-page screenshot for final-image provenance where practical. Source verification and stable `VIS-####` assignment precede thesis use. A thumbnail or screenshot is not publication permission.
 
-## Proposed brand-first discovery: a staged approach
+## Artefact-first collection plan
+
+1. Select one category and a bounded list of brands or named entities; use neutral brand-plus-period queries alongside an open category or archive search. Record actual search tools, queries, date, results inspected and dead ends. Google Images is a discovery route when available; its rankings and date terms do not certify an image's date or constitute random sampling. Search results may include recirculated images, concepts and composites.
+2. Follow promising results to the page and find the highest useful available copy of the complete artefact. Save the image itself, not a search-results page or an agency-page screenshot; retain an uncropped original and record any later derivative. Manual, bounded downloads are sufficient where they work. Browsertrix is an optional provenance tool, not the required collector.
+3. Log the exact source page, direct file URL, access date, creator and client if known, source-reported creation/publication date, period confidence, medium and geography, dimensions, file checksum, rights status and visual completeness. Keep unsupported or conflicting information marked unknown. Search terms and webpage publication dates are not proof of artwork date.
+4. Place downloaded candidates in Git-ignored intake and build the image-linked inventory. Use agency narratives, dated archives, news reports and page screenshots to corroborate where useful. Do not bypass restricted access. Record edition/page when a scan supplies it, and keep the original file alongside any documented extract.
+5. Screen for duplicate artwork and campaign variants, clear imagery and readable typography, genuine artefact versus mock-up or student concept, media type, date and geography. Separate non-digital print/outdoor artefacts from digital-only or unknown-medium images; the latter are contextual or comparator leads until eligible. Retain gaps and alternate explanations rather than filling quotas.
+6. Review the pilot and extend the named-entity list and neutral open searches in documented versions. Magazine covers form a separate editorial/print category, with title, issue and cover date recorded; that category is planned, not collected in this advertising test.
+7. After collection, test the existing codebook on a separate stratified subset. Proposed observation fields include typography, colour, imagery, characters, geometry, spatial layout, hierarchy, depth and rendering. Distinguish visible description from interpretation, test coder agreement where feasible and revise before freezing. GUI comparison and evidence of transmission are later steps.
+
+The first test and its query log, image links, source uncertainty and coverage gaps are in `04_assets/visual_references/advertising_pilot_inventory.md`. The user-authorised Frooti seed is complemented by a small neutral category search for earlier dated print leads. This tests collection feasibility only, not representation or saturation.
+
+## Named-entity discovery: retained planning context
 
 Rajeev's suggestion is to choose specific brands first so searches can be more precise. This is promising for tracing successive identity, packaging and campaign variants. A brand-only list, however, would underrepresent publishers, cultural work, institutions, signage and independent or less-visible design. Use a broader **named-entity pool**: brands and product lines for branding/packaging; publishers and specific titles for editorial; clients, agencies and campaign titles for advertising; and places, transit systems, institutions or design studios for environmental graphics.
 
@@ -94,8 +106,8 @@ The outputs to develop later are a versioned named-entity search list, search lo
 
 ## Decisions and next enquiry
 
-- [RAJEEV] Brand-first searching suggested for discussion; no brands have been frozen.
-- [PROPOSED] Use a diverse named-entity pilot list plus open category searches and a documented versioning rule.
+- [RAJEEV] Prioritise actual visual artefacts; use image search, named entities and period terms, then analyse later. Frooti and the advertising category are authorised pilot seeds.
+- [ADOPTED FOR PILOT] Use named-entity and open category searches with a documented versioning rule. The earlier branding list was a tool pilot, not the final sample.
 - [VERIFY] Test whether named entities can yield dated, attributable artefacts for each cell; include independent and deviant work.
-- [OPEN] Agree pilot scope and candidate-list criteria with Rajeev before freezing the search list and starting the pilot collection.
+- [OPEN] Review the first advertising inventory, expand source and geographic diversity, and fill early-period and medium-verification gaps before adopting cases.
 - [OPEN] Clarify independent unit, repeated-brand handling and coder availability in the pilot record.

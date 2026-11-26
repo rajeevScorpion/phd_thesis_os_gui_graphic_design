@@ -1,7 +1,7 @@
 ---
 status: active collection brief
 updated: 2026-09-02
-authority: visual intake protocol; updated by DEC-012
+authority: visual intake protocol; updated by DEC-012 and DEC-013
 ---
 
 # Desktop-Agent Brief: Candidate Visual Collection for the PhD Corpus
@@ -37,9 +37,9 @@ Web and interactive work is a separate digital comparator. Do not count it among
 
 ### Search strategy and keywords
 
-Search by combining a time band, geographic context, media stratum, named brand or cultural property and visual-language term. Start with official brand, studio, publisher, museum, festival, archive, design-award or client sources. Use secondary design press only when a primary source is unavailable and mark it as such.
+Search by combining a time band, media stratum and named brand or cultural property, alongside a neutral open category search. Image search and archives are discovery routes: follow results to the actual image, retain its source and check its date. Look for complete visual artefacts. A source-page screenshot is optional context and does not replace the artefact. Source authority matters for verification; use accessible agency, publisher, museum, archive, news and other pages as leads while recording their limitations.
 
-Use these visual-language terms as search modifiers: `flat design`, `skeuomorphic`, `rounded geometry`, `glass`, `translucent`, `gradient`, `bold typography`, `grid`, `modular`, `icon system`, `minimal`, `3D`, `layered`, `centred composition`, `dark mode palette`, `neon`, `duotone`, `illustrated`, `collage`.
+Use neutral searches first. Style terms such as `flat design`, `gradient`, `bold typography`, `grid` or `3D` may be supplementary, but do not select the sample solely through expected visual traits. Seek contrasting work and record the search terms.
 
 Use these category-specific search patterns:
 
@@ -61,16 +61,16 @@ Possible strong India-origin starting areas include established FMCG packaging, 
 5. Original publication or release date. Keep access date separate.
 6. Media stratum, time band and whether it is India-origin, international or comparative/deviant.
 7. A short inclusion rationale, maximum 60 words.
-8. A short preliminary visible-attributes note, maximum 120 words. It may use the codebook below but must not state causation.
+8. Collection-quality observations, such as image completeness and legibility. Defer visual coding and interpretation to the later analysis pass.
 9. A rights note: licence, copyright statement, institutional or academic-use context if visible or `unknown - review required`.
 10. A source-quality note: primary, archive, studio, publisher, museum, reputable design press or unknown.
 11. For proposed final images, capture the source page where practical, including attribution and relevant context; record the screenshot path and capture date. A screenshot does not itself grant reproduction permission.
 
 Index each source page and access date in `04_assets/visual_references/visual_source_url_ledger.md` and link it to the source and asset registers when verified. Keep bibliographic fields available for a later APA 7 reference. Record licence status as unknown when not found; review final thesis reproduction and public sharing separately.
 
-### Preliminary coding schema
+### Later visual coding schema
 
-Describe only what is visibly present or documented. Use `not applicable` for interaction-only fields on static graphics and `not legible` when a source does not permit a reliable reading.
+For the later analysis pass, describe only what is visibly present or documented. Use `not applicable` for interaction-only fields on static graphics and `not legible` when a source does not permit a reliable reading.
 
 - Geometry: rectilinear, rounded, organic, corner-radius class and modular shape language.
 - Depth and material: flat, outline, shadow, bevel, texture, translucency or glass and 3D volume.

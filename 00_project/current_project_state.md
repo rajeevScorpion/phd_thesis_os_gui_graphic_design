@@ -14,9 +14,9 @@ Humanizer 4.0.0 is installed for this repository as an optional second-pass aid,
 
 The Scholar Method skills and a local `preview` skill are installed in `.agents/skills/`. The Quarto HTML preview was repaired on 2026-11-25 after an unsupported option caused a render-error page; the corrected response contains the thesis title. A generic preview-workflow harvest proposal awaits Rajeev's review in `scholar/harvest/pending/`.
 
-`00_project/ch04_research_anchor.md` records Chapter 4's data requirements and a provisional methodology diagram. Rajeev suggested selecting named brands before artefact searches; the note proposes a reviewable pilot list alongside open category searches. No final list is frozen and no visual cases have been accepted.
+`00_project/ch04_research_anchor.md` now records the artefact-first Chapter 4 collection method and updated provisional methodology diagram (DEC-013). The first advertising-category pilot saved eleven actual ad or campaign-image candidates; inspect the linked images and source limitations in `04_assets/visual_references/advertising_pilot_inventory.md`. Collection and visual analysis are separate passes. No final list is frozen and no visual cases have been accepted.
 
-On 2026-11-26 a bounded branding feasibility list was frozen for the tool pilot only (`00_project/ch04_branding_pilot.md`). Browsertrix captured source-page archives and two unverified candidate image files. No visual case has been accepted; capture quality and individual artefact dates remain open. The selected pilot-only tool workflow and limits are recorded in `00_project/visual_tool_pilot.md`.
+On 2026-11-26 a bounded branding feasibility list was frozen for the earlier tool pilot only (`00_project/ch04_branding_pilot.md`). Browsertrix captured source-page archives and two unverified candidate image files. Its pilot-only workflow and limitations are recorded in `00_project/visual_tool_pilot.md`; Browsertrix is optional for source context, not required for artefact collection.
 
 The 30-day, evidence-traceable full-draft programme is active under `00_project/collaboration_contract.md`.
 

@@ -2,6 +2,8 @@
 
 Date: 2026-11-26. Scope: bounded public-page tests for Chapter 4 branding, not a systematic review or completed corpus. The user authorised installation, testing and a first-category pilot.
 
+Later clarification on 2026-11-26 (DEC-013): collect the actual advertisement or other artefact first. Browsertrix is optional for corroborating source context; the earlier pilot-only crawler selection is not a requirement for the collection method. See `00_project/ch04_research_anchor.md` and `04_assets/visual_references/advertising_pilot_inventory.md`.
+
 ## Versions and setup
 
 - Docker Desktop engine 28.3.3 was started for the test. Browsertrix Crawler 1.15.4 was pulled as `webrecorder/browsertrix-crawler:latest`, image ID `sha256:261da066ea1a581558ca99b77e7a70a7183e73865f77b832c1823d816a6c75f0`.

@@ -12,7 +12,7 @@ target: 150 source-grounded, preliminarily coded artefacts
 | Status | Count | Notes |
 |---|---:|---|
 | Stored, inspected and preliminarily coded | 0 | Corpus reset at Rajeev's request on 2026-09-01. |
-| Candidate files awaiting source verification | 0 | Collect within the agreed scope into `incoming_unregistered/`. |
+| Candidate image files awaiting eligibility and source verification | 13 | Two from the earlier tool pilot and eleven from the advertising pilot; screenshots excluded. See the URL ledger and `advertising_pilot_inventory.md`. |
 | Target | 150 | Final `n` remains the audited number, not a quota-filled claim. |
 
 ## Completion definition
@@ -23,5 +23,5 @@ A case counts only after it has a stable `VIS-####` ID, a directly read source, 
 
 1. Place a candidate visual and its source URL/note in `incoming_unregistered/`, following DEC-012.
 2. Codex checks the source and image, assigns its category and records provenance.
-3. Codex moves the file to the relevant category folder, registers it and performs preliminary analysis.
-4. The batch tracker and coverage audit are updated only after those gates are complete.
+3. Once provenance and eligibility are checked, register and move approved candidates to the relevant category folder. Collection and analysis are separate passes under DEC-013.
+4. A later analysis pass supplies coding, evidence-ladder assessment and rival explanations before a case counts as completed in this tracker.
