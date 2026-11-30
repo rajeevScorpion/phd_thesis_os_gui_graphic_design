@@ -173,3 +173,5 @@
 - 2026-11-30: Recorded DEC-021 Windows-first operational focus and proposal alignment gate; preserved four researcher-supplied context graphics and checked Statcounter methodology and current desktop Windows-version data.
 
 - 2026-11-30: Added source-checked Windows iconography research, seven provisional image records and three Chapter 4 review panels, claim records, a version/component coverage audit and a generated 43-image local visual gallery. Preserved source and reproduction gaps; no corpus-wide results inferred.
+
+- 2026-11-30: Expanded Chapter 3 into an illustrated historical and archetypal working draft with 11 registered visual references, source-checked Windows chronology, provisional archetype table and taskbar/dark-mode manuscript reuse audit. Recorded source-specific rights and open evidence gates.

@@ -48,6 +48,10 @@ Four researcher-supplied graphics, CTX-21 to CTX-24, are preserved locally and i
 
 VIS-0215 to VIS-0221 are seven researcher-supplied reference files registered provisionally for Chapter 4 review. [Icon intake](visual_references/icon_intake_20261130.md) records each original, checksum, working description, attribution limitations and derivative hash. The copies remove only fully transparent outside margins. Source creators, individual creation dates and reproduction rights are unknown. VIS-0217 resembles Windows-style tiles but its source and version remain unverified; the other supplied mobile and generic images are contextual and must not be treated as Windows GUI specimens. Registration is not corpus acceptance or publication permission.
 
+## Chapter 3 historical visual sequence
+
+VIS-0222 to VIS-0232 identify 11 review images used in Chapter 3. The [historical visual register](visual_references/ch03_historical_visuals_20261130.md) records the original intake identity or source, source and derivative hashes, dimensions, transformations and image-specific limitations. Eight were supplied by Rajeev; the XP image is from SRC-0122, the Windows 7 crop from SRC-0103 and the Big Sur reference from SRC-0105. Unknown provenance is not repaired by visual resemblance. The XP source states that it is all rights reserved and requires written reproduction permission. All images are research-review only until final rights and source checks are complete.
+
 ## Required record for each asset
 
 | Field | Description |
