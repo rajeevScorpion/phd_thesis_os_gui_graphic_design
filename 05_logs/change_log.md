@@ -167,3 +167,5 @@
 - 2026-11-30: DEC-020 adds a supplementary decade-context investigation and 40?50 artefacts per decade; recorded boundaries, independent lanes, sampling reconciliation and four-candidate feasibility screen.
 
 - 2026-11-30: Built and checked an 11-unit five-category media pilot, provisionally registered VIS-0204 to VIS-0214, recorded five holds and source/quality gaps, and corrected corrupted punctuation in recent planning records.
+
+- 2026-11-30: Preserved 21 researcher-supplied GUI files and added source-documented Windows 7 and macOS references with provenance and limitations. Flagged an XP-styled Windows 10 image and suspected concept; no GUI findings made.

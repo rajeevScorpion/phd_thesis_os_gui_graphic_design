@@ -132,4 +132,9 @@ Existing intake IDs retain their original page and image URL records above. The 
 | VIS-0213 | ENP-002 |
 | VIS-0214 | ENP-004 |
 
+
+### GUI batch, 2026-11-30
+
+GUI-R-00 to GUI-R-20 were supplied by Rajeev from Downloads; original screenshot URLs are unknown. GUI-O-01 to GUI-O-06 use SRC-0102 to SRC-0107. The exact direct image URLs, file paths, hashes, page numbers and verification limits are in `gui_intake_20261130.md`; visual IDs have not yet been assigned. All are local research references with reproduction status unknown.
+
 Record the actual access date, not an inferred date. Preserve creator, title, publication date, publisher and page URL when available for a future APA 7 reference; distinguish webpage date, artwork date and access date. Screenshot the source page for final-image provenance where practical, preserving relevant context and noting any crop. A screenshot is evidence of what appeared on the page at capture time, not a licence or proof of the original artwork date. Note `unknown` or `not checked` where applicable. Store files in the designated intake area; do not push or publish copyrighted files without the required review.

@@ -1,14 +1,14 @@
 ---
 active: false
-session_id: codex-2026-11-30-media-pilot
+session_id: codex-2026-11-30-gui-intake
 surface: codex-app
 model: gpt-6
 reasoning_effort: standard
-task: Build and check five-category media pilot
+task: Preserve GUI screenshots and locate source-documented additions
 started_at: 2026-11-30
 last_updated: 2026-11-30
 ---
 
 # Active session
 
-Session complete. Continue with pilot holds and media-only coding; await Rajeev's GUI screenshot folder.
+Session complete. Continue GUI provenance and historical Mac coverage as described in the handoff.

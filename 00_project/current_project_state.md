@@ -4,6 +4,8 @@ Updated: 2026-11-30
 
 ## Overall state
 
+On 2026-11-30 Rajeev supplied 21 GUI images, preserved and checksum-verified in local intake. Manufacturer documentation adds Windows 7 and macOS Tiger, Big Sur and Ventura references; exact provenance remains missing for the supplied images. The XP-looking image (9) explicitly identifies Windows 10 and image (11) is held as a likely reimagining. Legacy material is contextual. See `04_assets/visual_references/gui_intake_20261130.md`; early macOS coverage and image-specific verification remain incomplete.
+
 The five-category media pilot now contains 11 provisionally registered candidate units across Indian and international contexts, with six available for exploratory review and five held for item-level production, dating or quality gaps. The verified sources, limitations and local gallery are in `04_assets/visual_references/media_pilot_20261130.md`. No decade themes or GUI comparisons have been produced. Rajeev will prepare the OS screenshot folder; its contents are not yet available or reviewed.
 
 DEC-020 adds a supplementary decade-based investigation targeting 40-50 media artefacts per decade (160-200 total), with media and OS GUI lanes analysed independently before comparison. Pre-1998 1990s material remains contextual and 2020-2025 is an incomplete decade. Sample overlap and reconciliation with DEC-008 remain open. See `00_project/ch04_decade_context_plan.md` and the initial candidate screen `04_assets/visual_references/decade_pilot_screen_20261130.md`. No new thematic or influence findings are claimed.

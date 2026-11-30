@@ -8,6 +8,11 @@ subagents: none
 
 # Session Handoff
 
+Stopped at: Rajeev supplied 21 Windows GUI files (including six later additions), all copied and hash-verified in Git-ignored local intake. The GUI inventory `04_assets/visual_references/gui_intake_20261130.md` records the 21 images, version uncertainty and manufacturer-source additions: Windows 7 Start, macOS Tiger, Big Sur and Ventura. File (9) is XP-styled Windows 10, not XP evidence; file (11) is a suspected concept. Pre-1998 systems remain contextual. Source, build, capture date and rights remain open for supplied screenshots. Local backup refreshed.
+
+Next step: Expand source-traceable Mac OS 9, early Aqua, pre-Yosemite and Yosemite examples; obtain better Windows 7 full desktop and credible XP source. Build a version-by-component coverage matrix, verify image-specific provenance and perform media-only and GUI-only pilots before comparison. Continue to resolve five media pilot holds and 1990s coverage. Do not claim GUI collection complete.
+
+
 Stopped at: The five-category media pilot has 11 provisionally registered candidate units VIS-0204 to VIS-0214. Six are exploratory and five held for item-level gaps; see `04_assets/visual_references/media_pilot_20261130.md`. Sources and files were checked and precise limitations recorded. The sample is an unbalanced convenience pilot, not final corpus or a thematic finding. The researcher will prepare a folder of Windows/macOS screenshots; none has been supplied in this step.
 
 Next step: Resolve pilot holds and strengthen 1990s and geographic/category coverage; then pilot media-only coding with source-checked items. When Rajeev provides the screenshot folder, preserve and inventory original files, request or trace version/source/capture details as needed and analyse the GUI lane independently before comparisons. Reconcile sample targets before final freeze.

@@ -36,6 +36,10 @@ Nine outdoor-campaign images, OUT-002 to OUT-010, are local candidates under `vi
 
 VIS-0204 through VIS-0214 map to eleven local image files and their existing intake IDs in `visual_references/media_pilot_20261130.md`. That linked register records original paths, hashes, sources, source dates, geography, quality, item-level holds and intended exploratory use. Five items are on hold; all remain research references with rights unknown, not final cases or approved thesis figures. The files remain in Git-ignored intake pending normal eligibility review. No completed corpus or trend is implied.
 
+## Supplied and source-documented GUI intake
+
+Twenty-one researcher-supplied Windows images and manufacturer-sourced GUI references are preserved in Git-ignored intake. `visual_references/gui_intake_20261130.md` lists each path, SHA-256, visual identification and evidence limitation; it distinguishes legacy context, suspicious customised or conceptual examples, official product imagery and extracted PDF images. These are intake IDs only. Individual source and version checks precede VIS assignment and thesis use; image rights remain unknown.
+
 ## Required record for each asset
 
 | Field | Description |
