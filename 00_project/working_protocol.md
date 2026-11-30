@@ -22,6 +22,8 @@ For each new paper, enquiry, image, graph, dataset, note or supervisor comment:
 
 ## Writing rules
 
+- Rajeev's binding output rule: reader-facing thesis documents and derived Word, PDF and HTML files must not link to or display internal repository files, directories, asset IDs or project operations. Use ordinary academic citations and figure cross-references. Keep source IDs, provenance, image-rights checks and unresolved evidence gates in the internal research records; ensure unresolved limitations remain accurately stated in the prose.
+- The HTML book prepares local-only figure copies before rendering and runs `00_project/check_reader_output.py` afterward to catch internal links, codes and missing images. Any future Word or PDF export also requires an equivalent audit of displayed text, link targets, metadata and figure captions; the HTML check does not certify those formats.
 - Preserve Rajeev's conceptual voice while improving academic structure and precision.
 - Do not add claims merely to make a section sound complete.
 - Do not invent citations, quotations, data, participant responses or research activity.

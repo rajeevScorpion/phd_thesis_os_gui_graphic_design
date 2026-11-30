@@ -59,11 +59,7 @@ This formulation is deliberately modest. A single cross-media example cannot set
 
 The thesis responds by combining an evidence ladder with a cross-domain codebook. The ladder separates visual juxtaposition, dated sequence, repeated association, transmission, mechanism evidence and replication across converging cases. The codebook records ten visual and interaction families: geometry, depth and material, iconography, typography, colour, spatial organisation, hierarchy, imagery and rendering, affordance and interaction and adaptivity. A separate cross-media relation code records same-form, adapted-form, metaphor transfer, a shared external source or no evident relation. This approach makes the limits of a claim visible. A visual resemblance remains a resemblance unless stronger evidence is available.
 
-::: {.asset-placeholder}
-**Figure 1.1 placeholder: From OS GUI change to conditional cross-media inquiry**
-
-Proposed diagram: OS GUI change moves through exposure, design practice and possible translation pathways. The diagram will show rival explanations, evidence thresholds and conditional forecasting rather than a direct causal arrow. Asset ID: `FIG-01-001`. Status: author-created conceptual diagram pending framework and method stabilisation.
-:::
+<!-- [GAP: Prepare the conceptual diagram of conditional cross-media inquiry after the framework and method stabilise.] -->
 
 The literature review in Chapter 2 will refine or revise this preliminary gap after a broader, transparent search across HCI, design history, visual communication, media studies and design forecasting. The final thesis will not describe the gap as established until that review has been completed and its sources have been verified.
 
@@ -111,7 +107,7 @@ The working historical period is 1998 to 2025. Earlier interfaces are used only 
 
 The study does not assume that an interface feature causes a graphic-design trend. It distinguishes visual juxtaposition, sequence, association, transmission, mechanism evidence and replication across cases. It also retains rival explanations such as design-software defaults, corporate design systems, mobile conventions, accessibility standards, cultural revivals, economic conditions and media-specific production requirements.
 
-The final empirical scope depends on the actual available corpus, survey, interview and Delphi records. This draft does not report participant numbers, coding reliability, consensus levels or findings because those records have not yet been linked to the thesis repository. Similarly, the visual corpus will be built only from files supplied by the researcher and directly checked sources. These are evidence limits, not weaknesses to conceal.
+The final empirical scope depends on the available corpus, survey, interview and Delphi records. Participant numbers, coding reliability, consensus levels and findings cannot be established until the supporting records are available for verification. Similarly, the visual corpus will be built from materials supplied by the researcher and directly checked sources. These are evidence limits, not weaknesses to conceal.
 
 Table 1.1 summarises the controlled scope and evidence boundaries used throughout the thesis.
 

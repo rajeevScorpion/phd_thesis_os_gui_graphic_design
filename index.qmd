@@ -3,7 +3,7 @@
 ::: {.draft-notice}
 ## Research draft
 
-This is an evolving doctoral research workspace. Seed material, proposed methods, reported progress and planning references are not verified findings unless the surrounding text identifies their evidence and status.
+This research draft distinguishes proposed methods and provisional interpretations from verified findings.
 :::
 
 ## Thesis overview
@@ -20,20 +20,6 @@ This thesis examines operating-system graphical user interfaces (OS GUIs) as fun
 2. Examine bidirectional influence between OS GUI design principles and contemporary graphic-design practice.
 3. Develop a conditional forecasting framework that relates GUI innovations to emerging visual paradigms.
 
-## Chapter progress
+## Organisation of the thesis
 
-This table is updated after every meaningful chapter checkpoint. Detailed evidence, the next action and completion checks are maintained in the project evidence dashboard.
-
-| Chapter | Current status |
-|---|---|
-| 1. Introduction and Research Context | First draft complete |
-| 2. Literature Review and Conceptual Foundations | First draft complete |
-| 3. Historical and Archival Analysis of OS GUI Design Language | First draft complete |
-| 4. Cross-Media Visual Analysis and Comparative Case Studies | Evidence-gated scaffold. Visual corpus pending. |
-| 5. Empirical Research and Findings | Evidence-gated scaffold. Supporting records pending. |
-| 6. GUI-Driven Design Forecasting Framework | Evidence-gated scaffold. Validation is outside scope. |
-| 7. Conclusion, Limitations and Future Recommendations | Evidence-gated scaffold. Depends on Chapters 3 to 6. |
-
-## Last project update
-
-2 September 2026: The thesis was restructured into seven university-aligned chapters. Chapters 1 to 3 have first drafts. See the project state and session handoff records for operational detail.
+The thesis is organised into seven chapters covering the research context, literature, historical interface analysis, cross-media visual analysis, empirical research, a forecasting framework and the conclusion.

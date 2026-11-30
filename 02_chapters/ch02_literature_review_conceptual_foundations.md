@@ -129,11 +129,7 @@ The thesis proposes that OS-GUI change may be considered as a conditional leadin
 
 The proposed forecasting framework will therefore combine retrospective pattern checking with scenario-based reasoning. Retrospective checking asks whether a claimed interface signal appeared before a comparable graphic-design shift and whether a credible mechanism and rival-explanation review can be documented. Scenario reasoning then explores several plausible future translations instead of predicting one inevitable outcome. Expert judgement, if valid records are available, will be used to challenge and prioritise signals rather than to manufacture consensus.
 
-::: {.asset-placeholder}
-**Figure 2.1 placeholder: Conceptual framework for conditional OS-GUI influence inquiry**
-
-Proposed author-created diagram: OS GUI conditions and visible conventions feed into mediation channels, designer interpretation and cross-media translation. Parallel branches show rival explanations, including technology, market, cultural and production conditions. The output is a coded claim level from juxtaposition to replication, followed by a conditional forecasting stage. This figure will be created after the Chapter 3 chronology and Chapter 4 method are stable.
-:::
+<!-- [GAP: Prepare the conceptual framework diagram after the historical chronology and cross-media method are stable.] -->
 
 The conceptual model for the thesis can be stated as follows. An OS GUI introduces or normalises a set of visual and interaction conventions. These conventions become available to designers through direct use, software ecosystems, public media, design education and commercial circulation. Designers and organisations may adopt, adapt, quote or reject them according to their own aims and constraints. A later graphic artefact can therefore be analysed for visual correspondence, transmission evidence, purpose and rival explanations. Only after these stages can the relationship be described as a stronger form of influence.
 

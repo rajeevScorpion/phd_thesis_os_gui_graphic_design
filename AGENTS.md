@@ -73,6 +73,7 @@ Use the working provenance labels when helpful: `[PROPOSAL]`, `[RAJEEV]`, `[SOUR
 
 ## Writing standards
 
+- Binding reader-facing output rule: do not include links to repository files, directories, registers or operational records, or display internal asset/source/decision IDs in the thesis or derived documents. Use normal academic citations and figure references; retain provenance and unresolved evidence gates in internal records. Audit every HTML, Word and PDF export for internal links and metadata before delivery.
 - Preserve Rajeev's conceptual voice while improving academic precision and structure.
 - Prefer synthesis across sources over paper-by-paper summaries.
 - Separate description, analysis, interpretation and implication.

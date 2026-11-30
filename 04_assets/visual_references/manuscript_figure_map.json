@@ -1,0 +1,89 @@
+{
+  "purpose": "Local-only presentation copies; evidence IDs and provenance remain in asset records.",
+  "items": [
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ch03_history_20261130/VIS-0222.png",
+      "destination": "figures/chapter-03-01.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ch03_history_20261130/VIS-0223.png",
+      "destination": "figures/chapter-03-02.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ch03_history_20261130/VIS-0224.png",
+      "destination": "figures/chapter-03-03.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ch03_history_20261130/VIS-0225.png",
+      "destination": "figures/chapter-03-04.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ch03_history_20261130/VIS-0226.png",
+      "destination": "figures/chapter-03-05.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ch03_history_20261130/VIS-0227.png",
+      "destination": "figures/chapter-03-06.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ch03_history_20261130/VIS-0228.png",
+      "destination": "figures/chapter-03-07.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ch03_history_20261130/VIS-0229.png",
+      "destination": "figures/chapter-03-08.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ch03_history_20261130/VIS-0230.png",
+      "destination": "figures/chapter-03-09.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ch03_history_20261130/VIS-0231.png",
+      "destination": "figures/chapter-03-10.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ch03_history_20261130/VIS-0232.png",
+      "destination": "figures/chapter-03-11.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0215_transparent_margin_crop.png",
+      "destination": "figures/chapter-04-01.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0216_transparent_margin_crop.png",
+      "destination": "figures/chapter-04-02.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0217_transparent_margin_crop.png",
+      "destination": "figures/chapter-04-03.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0218_transparent_margin_crop.png",
+      "destination": "figures/chapter-04-04.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0219_transparent_margin_crop.png",
+      "destination": "figures/chapter-04-05.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0220_transparent_margin_crop.png",
+      "destination": "figures/chapter-04-06.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0221_transparent_margin_crop.png",
+      "destination": "figures/chapter-04-07.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ad_phase1_20261126/samsung_2017.png",
+      "destination": "figures/chapter-04-08.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/gui_analysis_pilot_20261126/windows11_start_22000_65_tomshardware_20210708.jpg",
+      "destination": "figures/chapter-04-09.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/ad_phase1_20261126/samsung_2024.jpg",
+      "destination": "figures/chapter-04-10.jpg"
+    }
+  ]
+}

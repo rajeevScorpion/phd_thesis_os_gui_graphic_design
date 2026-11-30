@@ -1,8 +1,13 @@
 project:
   type: book
   output-dir: 06_exports/site
+  pre-render: python 04_assets/visual_references/prepare_manuscript_figures.py
+  post-render: python 00_project/check_reader_output.py
 
 bibliography: 01_sources/references.bib
+
+filters:
+  - includes/manuscript-presentation.lua
 
 book:
   title: "Interface Innovation and Design Language"

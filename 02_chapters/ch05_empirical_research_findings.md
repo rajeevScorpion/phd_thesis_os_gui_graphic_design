@@ -10,7 +10,7 @@ updated: 2026-09-02
 
 This chapter reports the empirical material that can be verified and reused from the thesis study and its related research papers. It separates reported data, analysis and interpretation. It does not turn planned methods, manuscript claims or publication status into completed thesis findings.
 
-The current paper records identify three possible streams: dark-mode user research reported in SRC-0014, cross-media artefact and designer research reported in SRC-0015 and Windows-taskbar interviews reported in SRC-0016. Their underlying records are not yet in the repository. They will remain contextual paper-level material until their instruments, data, coding records, consent or ethics documentation and reuse status are audited.
+The related manuscripts identify three possible streams: dark-mode user research, cross-media artefact and designer research and Windows-taskbar interviews. Their underlying records have not yet been audited. They remain contextual paper-level material until their instruments, data, coding records, consent or ethics documentation and reuse status are verified.
 
 ## Reporting structure
 
@@ -32,4 +32,4 @@ Bring historical, visual and participant evidence together by research question.
 
 ## Evidence gate
 
-No numerical results, participant quotations, thematic labels, sample sizes or ethics claims from SRC-0014 through SRC-0016 will be reproduced as thesis findings until the supporting material is present and verified. If a paper remains the only available record, it may be discussed as a related research output with its limits stated clearly.
+No numerical results, participant quotations, thematic labels, sample sizes or ethics claims from the related manuscripts will be reproduced as thesis findings until the supporting material is available and verified. If a paper remains the only available record, it may be discussed as a related research output with its limits stated clearly.

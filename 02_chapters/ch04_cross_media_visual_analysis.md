@@ -20,7 +20,7 @@ The working comparison periods are 1998 to 2000, 2001 to 2005, 2006 to 2010, 201
 
 ### Corpus and sampling
 
-The intended corpus covers branding, editorial and print, advertising and campaign art, packaging and environmental graphics. Visual candidates are collected within the agreed scope under DEC-012 and documented through the intake workflow. A candidate becomes a thesis case only after its date, source, provenance, rights status, relevance and rival explanations are recorded.
+The intended corpus covers branding, editorial and print, advertising and campaign art, packaging and environmental graphics. Visual candidates are collected within the agreed scope and documented with their sources. A candidate becomes a thesis case only after its date, source, provenance, rights status, relevance and rival explanations are recorded.
 
 ### Visual codebook
 
@@ -71,33 +71,35 @@ Change also occurred within a named Windows release. Microsoft's 2015 account of
 In Rajeev's initial grouping, the first family emphasises visual cues associated with materials, light and depth: object-like rendering, texture, gloss, embossing and perspective. The illustrations in @fig-ch04-icons-skeuomorphic show detailed objects and a mobile home screen. Their visual features can be described, but the origin, production date and precise platform version are unresolved. The mobile screen includes Cydia, so it cannot be assumed to represent an unmodified default installation. It is contextual rather than a Windows case.
 
 ::: {#fig-ch04-icons-skeuomorphic layout-ncol=2}
-![VIS-0215: glossy object-icon reference, platform unverified.](../04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0215_transparent_margin_crop.png){fig-alt="Sheet of glossy, dimensional object icons including a calendar, camera, house and globe."}
+![glossy object-icon reference, platform unverified.](../figures/chapter-04-01.png){fig-alt="Sheet of glossy, dimensional object icons including a calendar, camera, house and globe."}
 
-![VIS-0216: mobile home-screen reference, version unverified.](../04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0216_transparent_margin_crop.png){fig-alt="Mobile home screen with shaded app icons, object imagery and a Cydia icon."}
+![mobile home-screen reference, version unverified.](../figures/chapter-04-02.png){fig-alt="Mobile home screen with shaded app icons, object imagery and a Cydia icon."}
 
-Researcher's object-like and material-cue references (FIG-04-005). Supplied by Rajeev, source creators and dates unknown; transparent exterior margin removed for review. The second image is a mobile example and may be customised. Rights and final reproduction remain to be verified.
+Object-like and material-cue references. Creators and dates are unknown; the second image is a mobile example and may be customised.
 :::
 
-The second family emphasises simplified shapes, planar colour, pictograms and geometric organisation. In @fig-ch04-icons-flat, the Windows-like tile sheet combines white pictograms with coloured square backgrounds, while the two contextual references show simplified app and object icons. Their forms are not identical: the app-icon sheet also uses gradients and overlapping colour. This difference makes the family useful as a prompt for coding rather than a fixed boundary. [GAP: Trace the original source and version of each image before using it as dated platform evidence.]
+The second family emphasises simplified shapes, planar colour, pictograms and geometric organisation. In @fig-ch04-icons-flat, the Windows-like tile sheet combines white pictograms with coloured square backgrounds, while the two contextual references show simplified app and object icons. Their forms are not identical: the app-icon sheet also uses gradients and overlapping colour. This difference makes the family useful as a prompt for coding rather than a fixed boundary. The images' sources and versions remain uncertain.
+
+<!-- [GAP: Trace the original source and version of each image before using it as dated platform evidence.] -->
 
 ::: {#fig-ch04-icons-flat layout-ncol=3}
-![VIS-0217: Windows-like tile and glyph reference.](../04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0217_transparent_margin_crop.png){fig-alt="Grid of coloured rectangular tiles carrying white mail, map, camera and other glyphs."}
+![Windows-like tile and glyph reference.](../figures/chapter-04-03.png){fig-alt="Grid of coloured rectangular tiles carrying white mail, map, camera and other glyphs."}
 
-![VIS-0218: mobile app-icon reference.](../04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0218_transparent_margin_crop.png){fig-alt="Grid of colourful rounded-square mobile app icons with simplified symbols and gradients."}
+![mobile app-icon reference.](../figures/chapter-04-04.png){fig-alt="Grid of colourful rounded-square mobile app icons with simplified symbols and gradients."}
 
-![VIS-0219: circular object-icon reference.](../04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0219_transparent_margin_crop.png){fig-alt="Grid of stationery and design-tool pictograms on coloured circular backgrounds."}
+![circular object-icon reference.](../figures/chapter-04-05.png){fig-alt="Grid of stationery and design-tool pictograms on coloured circular backgrounds."}
 
-Researcher's simplified and planar references (FIG-04-006). Supplied by Rajeev; the first resembles Windows-style tiles, the others are mobile or generic context. Exact sources, dates and rights are unknown. Transparent exterior margins removed for review.
+Simplified and planar references. The first resembles Windows-style tiles; the others are mobile or generic examples. Exact sources and dates are unknown.
 :::
 
-The third family groups combinations of simplified form with additional depth, translucency or soft relief. In @fig-ch04-icons-hybrid, one supplied icon set combines luminous colour with translucent layered forms; the other depicts controls with subtle light and shadow around raised and recessed surfaces. Rajeev identifies related possibilities including material design, neumorphism, flat 2.0, glassmorphism and gradients. These terms are retained as provisional labels for investigation, not as verified identities for these particular examples or as evidence that Microsoft adopted every style. VIS-0221 depicts controls rather than an icon-only system; its component type must remain visible in comparisons.
+The third family groups combinations of simplified form with additional depth, translucency or soft relief. In @fig-ch04-icons-hybrid, one supplied icon set combines luminous colour with translucent layered forms; the other depicts controls with subtle light and shadow around raised and recessed surfaces. Related possibilities include material design, neumorphism, flat 2.0, glassmorphism and gradients. These terms are retained as provisional labels for investigation, not as verified identities for these particular examples or as evidence that Microsoft adopted every style. The second image depicts controls rather than an icon-only system; its component type must remain visible in comparisons.
 
 ::: {#fig-ch04-icons-hybrid layout-ncol=2}
-![VIS-0220: layered translucent icon reference.](../04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0220_transparent_margin_crop.png){fig-alt="Set of multicoloured translucent icons with overlapping rounded shapes and highlights."}
+![layered translucent icon reference.](../figures/chapter-04-06.png){fig-alt="Set of multicoloured translucent icons with overlapping rounded shapes and highlights."}
 
-![VIS-0221: soft raised and recessed controls reference.](../04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/VIS-0221_transparent_margin_crop.png){fig-alt="Pale interface controls and charts with soft shadows and raised or recessed edges."}
+![soft raised and recessed controls reference.](../figures/chapter-04-07.png){fig-alt="Pale interface controls and charts with soft shadows and raised or recessed edges."}
 
-Researcher's mixed material-cue references (FIG-04-007). Supplied by Rajeev; creator, platform and date unknown. The second image is a control sample rather than an identified operating-system icon set. Transparent exterior margins removed for review; rights require assessment.
+Mixed material-cue references. Creator, platform and date are unknown. The second image is a control sample rather than an identified operating-system icon set.
 :::
 
 ### From visual grouping to a comparable record
@@ -108,24 +110,28 @@ For a Windows GUI specimen, the working record should distinguish: (1) the OS ve
 
 There is a documented reason to consider traffic in both directions. In Microsoft's account of the Windows 8 logo redesign, Moreau describes the International Typographic Style as an influence on Metro design philosophy and identifies collaboration with Pentagram [@moreau2012windowslogo]. Microsoft's Windows 10 preview account also reports that its icon designers explored Swiss graphic design, Dutch product design and modern architecture [@aul2015windows1010130]. These are accounts of particular design processes and potential graphic-design-to-interface pathways; they do not establish that a later graphic artefact derived from Windows. Earlier visual traditions, design education, shared tools, commercial needs and other platforms remain rival explanations in individual comparisons.
 
-The seven supplied references and their individual checksums are recorded in the [icon intake](../04_assets/visual_references/icon_intake_20261130.md). A [local visual review gallery](../04_assets/visual_references/incoming_unregistered/icon_rajeev_20261130/ch04_visual_review_gallery_20261130.html) brings together the supplied GUI images, four context graphics, seven icon references and eleven media-pilot candidates. The wider [GUI intake](../04_assets/visual_references/gui_intake_20261130.md) and [media-pilot record](../04_assets/visual_references/media_pilot_20261130.md) give their item-level holds. These materials are research documentation, not an accepted corpus. [GAP: Authenticate the screenshots and rights, complete independent GUI and media coding, and select dated cases before reporting trends or an influence pathway.]
+The illustrated examples support an exploratory comparison but do not constitute an accepted corpus. Their origins and dates require further verification before they can support historical or influence claims.
+
+<!-- [GAP: Authenticate the screenshots and rights, complete independent GUI and media coding, and select dated cases before reporting trends or an influence pathway.] -->
 
 ## Provisional pilot: advertising and a Windows GUI
 
 This pilot tests the feasibility of comparing visual features across media in relation to RO1 and RQ1.1. It uses two purposively selected Samsung newspaper advertisements, reported by an advertising archive as published in 2017 and 2024, and a reproduction of the Windows 11 Insider Build 22000.65 Start menu from 2021 [@advertgallerysamsung2017; @advertgallerysamsung2024; @piltch2021windows11build; @microsoft2021build2200065]. These three records do not represent the proposed corpus. The advertisement issue dates and creators require further verification. @fig-ch04-pilot brings the images together for visual comparison.
 
 ::: {#fig-ch04-pilot layout-ncol=3}
-![2017 Samsung advertisement (VIS-0201).](../04_assets/visual_references/incoming_unregistered/ad_phase1_20261126/samsung_2017.png){fig-alt="Samsung Make for India newspaper advertisement with a central heading, a group of people and two columns of products."}
+![2017 Samsung advertisement.](../figures/chapter-04-08.png){fig-alt="Samsung Make for India newspaper advertisement with a central heading, a group of people and two columns of products."}
 
-![2021 Windows 11 Start menu (VIS-0203).](../04_assets/visual_references/incoming_unregistered/gui_analysis_pilot_20261126/windows11_start_22000_65_tomshardware_20210708.jpg){fig-alt="Windows 11 Start menu with a search box, grid of application icons and recommended items. A green outline highlights the search box."}
+![2021 Windows 11 Start menu.](../figures/chapter-04-09.jpg){fig-alt="Windows 11 Start menu with a search box, grid of application icons and recommended items. A green outline highlights the search box."}
 
-![2024 Samsung advertisement (VIS-0202).](../04_assets/visual_references/incoming_unregistered/ad_phase1_20261126/samsung_2024.jpg){fig-alt="Samsung Galaxy S24 Ultra newspaper advertisement with a central headline, gold-coloured devices and rows of offers."}
+![2024 Samsung advertisement.](../figures/chapter-04-10.jpg){fig-alt="Samsung Galaxy S24 Ultra newspaper advertisement with a central headline, gold-coloured devices and rows of offers."}
 
-Provisional pilot comparison (FIG-04-001): two Samsung newspaper advertisements and a Windows 11 preview screenshot. The advertisements' dates are reported by Advert Gallery and require independent issue verification [@advertgallerysamsung2017; @advertgallerysamsung2024]. The screenshot is reproduced from Tom's Hardware; its green outline is a publisher annotation, not part of the interface [@piltch2021windows11build]. Images are shown for research review; final reproduction status remains to be checked.
+Provisional pilot comparison: two Samsung newspaper advertisements and a Windows 11 preview screenshot. The advertisements' dates are reported by Advert Gallery and require independent issue verification [@advertgallerysamsung2017; @advertgallerysamsung2024]. The screenshot is reproduced from Tom's Hardware; its green outline is a publisher annotation, not part of the interface [@piltch2021windows11build].
 :::
 
-The 2017 advertisement (VIS-0201) presents a prominent centred heading and two product columns. The 2024 example (VIS-0202) combines a central heading and large device images with stacked offer information. The GUI comparator (VIS-0203) shows a grid of application icons and a separate recommended area. The advertisements each have a centred major element, and all three examples display grouped content. The cropped GUI image does not show whether the panel is centred on the full desktop. These broad observations demonstrate that the proposed coding can describe layout across media; they do not by themselves establish a shared design source or a historical correlation.
+The 2017 advertisement presents a prominent centred heading and two product columns. The 2024 example combines a central heading and large device images with stacked offer information. The GUI comparator shows a grid of application icons and a separate recommended area. The advertisements each have a centred major element, and all three examples display grouped content. The cropped GUI image does not show whether the panel is centred on the full desktop. These broad observations demonstrate that the proposed coding can describe layout across media; they do not by themselves establish a shared design source or a historical correlation.
 
 The functions of apparently comparable marks also differ: application icons support navigation within the GUI, whereas the advertisements use printed brand and service marks. Product depictions are present in both advertisements. The GUI reproduction permits a broad reading of hierarchy but does not identify the typeface or establish a shared typographic system. The 2017 advertisement predates this particular 2021 GUI build, while the 2024 advertisement postdates it. Neither ordering establishes an influence pathway. Earlier interface designs, print conventions, commercial needs and campaign decisions remain possible explanations. No documentary evidence of transmission is available in this pilot.
 
-These observations are provisional and based on one coder and a small convenience sample, not a conclusion about wider graphic-design practice or bidirectional influence. The local pilot record supplies the visual files, coding definitions, source limitations and alternative explanations. [GAP: Independently corroborate advertisement issues and creators, and obtain an unannotated full-desktop GUI reproduction before accepting these as final cases.]
+These observations are provisional and based on one coder and a small convenience sample; they do not establish a conclusion about wider graphic-design practice or bidirectional influence. The advertisement issues and creators require corroboration, and the GUI image is a cropped, annotated reproduction.
+
+<!-- [GAP: Independently corroborate advertisement issues and creators, and obtain an unannotated full-desktop GUI reproduction before accepting these as final cases.] -->

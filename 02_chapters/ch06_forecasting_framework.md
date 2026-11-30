@@ -8,7 +8,7 @@ updated: 2026-09-02
 
 ## Chapter orientation
 
-This chapter develops an evidence-grounded framework for considering whether a change in OS GUI design language may function as a conditional leading signal for wider graphic-design practice. It does not claim validated prediction. Empirical validation is outside the thesis scope under DEC-009 and remains a future research requirement.
+This chapter develops an evidence-grounded framework for considering whether a change in OS GUI design language may function as a conditional leading signal for wider graphic-design practice. It does not claim validated prediction. Empirical validation is outside the thesis scope and remains a future research requirement.
 
 ## Framework components
 
