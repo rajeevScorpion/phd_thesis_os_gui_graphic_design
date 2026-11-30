@@ -8,6 +8,10 @@ subagents: none
 
 # Session Handoff
 
+Stopped at: Outdoor collection continued on 2026-11-30. Five locally saved files represent three campaigns, with related variants and one medium/quality hold; see `04_assets/visual_references/outdoor_inventory_20261130.md`. Images are unregistered candidates, not accepted cases. Sources and image URLs are registered; image-specific site, date, credits, medium and rights remain open. Two 2005 leads have no collected artefact image. The local intake backup was refreshed and checksum-verified; see `local_backup_record.md`.
+
+Next step: Continue the outdoor tranche with earlier-period and global installed physical campaigns, verify individual provenance and fill geographic gaps. Follow the English/Hindi-only rule; do not treat views as independent cases. Then continue packaging and environmental-graphics collection and refresh the local-only backup.
+
 Stopped at: The first dedicated outdoor-advertising tranche is collected and the complete local visual intake is backed up and checksum-verified. Nine outdoor files include related Amul, Spotify and Swiggy views, not nine accepted cases. See `04_assets/visual_references/outdoor_inventory_20261126.md` and `local_backup_record.md`. The chapter pilot is a workflow test; no final visual cases have been accepted.
 
 Rajeev reviewed Figure 4.1 and confirmed that the labelled image grid and descriptive caption work (DEC-017); the pilot succeeded as a workflow test, not a representative finding. He requested clearer cross-media examination parameters and permitted extensions. `04_assets/visual_references/visual_coding_register.md` maps his OS-feature vocabulary to a provisional codebook. The 0 to 10 heatmap's underlying data and scoring rules remain unlinked; do not freeze the codebook without a stratified pilot. Three images were provisionally registered and coded; no final corpus case was accepted. DEC-015 restricts source retrieval and citation to English or Hindi; screen prior sources before reuse.

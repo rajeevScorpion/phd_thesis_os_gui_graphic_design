@@ -161,3 +161,5 @@
 - Added Table 1.1 in Chapter 1 and Tables 2.1 and 2.2 in Chapter 2 from the accepted scope, evidence protocol and SRC-0017 framework controls.
 - Used a consistent APA 7-style presentation: bold table number, italic title, concise column headings and an explanatory table note.
 - Registered all three author-created tables in the visual asset ledger. Full Quarto HTML render passed.
+
+- 2026-11-30: Continued outdoor research intake with five files from three campaigns, recorded two earlier leads, checked provenance limits and refreshed local checksum backup. No cases accepted.

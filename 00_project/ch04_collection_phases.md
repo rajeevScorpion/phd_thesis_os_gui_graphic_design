@@ -41,3 +41,7 @@ For outdoor search, `IKEA Steps 2019 outdoor campaign poster walking Mother Lond
 - Source-stated dates and print classifications are starting points. A collector/seller's date, archive award date and webpage date are not necessarily the artefact's first publication date. Seek a contemporary issue or creator record for thesis selection.
 - Period and geographic quotas are targets, not grounds to infer missing data. Avoid overconcentrating in one brand, agency, archive, newspaper, region or visual style.
 - Close each tranche with count, file/metadata verification, gaps, next actions, state/handoff updates and a local commit. Copyrighted research files remain local and ignored by Git; arrange a separate backup.
+
+## Outdoor continuation, 2026-11-30
+
+Five files from three later Indian campaigns are logged in `04_assets/visual_references/outdoor_inventory_20261130.md`; related views are not independent cases. Earlier-period Apple and Cotton Gold leads lack saved artefact images. Earlier and global coverage, individual provenance and physical-medium checks remain open.

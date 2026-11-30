@@ -1,8 +1,11 @@
 # Current Project State
 
-Updated: 2026-11-26
+Updated: 2026-11-30
 
 ## Overall state
+
+On 2026-11-30 outdoor collection added five local image files from three campaigns: two related Britannia 2025 views, two related Truecaller 2024 views and one Swiggy Instamart 2021 display held for medium and legibility. See `04_assets/visual_references/outdoor_inventory_20261130.md`. City indications for the first four derive from source image filenames; exact sites, individual dates, image credits and rights remain open. Earlier 2005 Apple and Cotton Gold leads lack locally collected artefact images. None is an accepted case.
+
 
 The accepted proposal has been ingested and mapped into a modular seven-chapter Markdown thesis workspace aligned to the KSR methodology-plus-results format. The project is not yet a complete thesis draft.
 
