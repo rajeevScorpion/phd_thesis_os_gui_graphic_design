@@ -32,6 +32,10 @@ Eighteen branding images BRP-001 to BRP-018 and four film-poster images MOV-001 
 
 Nine outdoor-campaign images, OUT-002 to OUT-010, are local candidates under `visual_references/incoming_unregistered/outdoor_20261126/`. `visual_references/outdoor_inventory_20261126.md` records previews, originals, sources, checksums and holds. OUT-001 remains a source lead without a downloaded image. Related views and variants do not automatically form independent cases; no new `VIS-####` has been assigned. A verified local-only intake backup and manifest are recorded in `visual_references/local_backup_record.md`.
 
+## Provisional decade media-pilot references
+
+VIS-0204 through VIS-0214 map to eleven local image files and their existing intake IDs in `visual_references/media_pilot_20261130.md`. That linked register records original paths, hashes, sources, source dates, geography, quality, item-level holds and intended exploratory use. Five items are on hold; all remain research references with rights unknown, not final cases or approved thesis figures. The files remain in Git-ignored intake pending normal eligibility review. No completed corpus or trend is implied.
+
 ## Required record for each asset
 
 | Field | Description |

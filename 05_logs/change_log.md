@@ -165,3 +165,5 @@
 - 2026-11-30: Continued outdoor research intake with five files from three campaigns, recorded two earlier leads, checked provenance limits and refreshed local checksum backup. No cases accepted.
 
 - 2026-11-30: DEC-020 adds a supplementary decade-context investigation and 40?50 artefacts per decade; recorded boundaries, independent lanes, sampling reconciliation and four-candidate feasibility screen.
+
+- 2026-11-30: Built and checked an 11-unit five-category media pilot, provisionally registered VIS-0204 to VIS-0214, recorded five holds and source/quality gaps, and corrected corrupted punctuation in recent planning records.

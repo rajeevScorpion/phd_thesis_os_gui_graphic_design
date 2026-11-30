@@ -156,3 +156,5 @@
 - 2026-11-30: Codex catch-up and outdoor collection; read English source pages, saved five research-reference images, logged related variants and medium/quality holds. Earlier and global coverage remains open. No subagents. See outdoor_inventory_20261130.md.
 
 - 2026-11-30: Rajeev confirmed 40?50 artefacts per decade and agreed independent media/GUI analysis safeguards. Planned supplementary method, screened four existing images and documented separate GUI source leads; no new corpus cases, coding or conclusions. No subagents.
+
+- 2026-11-30: Re-read accessible English sources, visually inspected candidate images and checked file hashes and dimensions; registered 11 pilot references across five categories. Five retain holds; no thematic results or OS screenshot work. Rajeev will prepare the GUI screenshot folder. No subagents.

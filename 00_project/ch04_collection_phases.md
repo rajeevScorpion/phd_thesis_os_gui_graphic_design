@@ -4,7 +4,7 @@ updated: 2026-11-26
 authority: operational plan under DEC-008, DEC-012 and DEC-013
 ---
 
-> DEC-020 adds a supplementary four-decade context target of 40?50 artefacts per decade. See `00_project/ch04_decade_context_plan.md` for boundaries, separate analysis lanes and the unresolved relationship to DEC-008. The table below records the earlier phased workflow and is not a claim that those numbers remain the only target.
+> DEC-020 adds a supplementary four-decade context target of 40-50 artefacts per decade. See `00_project/ch04_decade_context_plan.md` for boundaries, separate analysis lanes and the unresolved relationship to DEC-008. The table below records the earlier phased workflow and is not a claim that those numbers remain the only target.
 
 # Chapter 4 visual content collection: phased plan
 

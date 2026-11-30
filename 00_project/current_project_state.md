@@ -4,7 +4,9 @@ Updated: 2026-11-30
 
 ## Overall state
 
-DEC-020 adds a supplementary decade-based investigation targeting 40?50 media artefacts per decade (160?200 total), with media and OS GUI lanes analysed independently before comparison. Pre-1998 1990s material remains contextual and 2020?2025 is an incomplete decade. Sample overlap and reconciliation with DEC-008 remain open. See `00_project/ch04_decade_context_plan.md` and the initial candidate screen `04_assets/visual_references/decade_pilot_screen_20261130.md`. No new thematic or influence findings are claimed.
+The five-category media pilot now contains 11 provisionally registered candidate units across Indian and international contexts, with six available for exploratory review and five held for item-level production, dating or quality gaps. The verified sources, limitations and local gallery are in `04_assets/visual_references/media_pilot_20261130.md`. No decade themes or GUI comparisons have been produced. Rajeev will prepare the OS screenshot folder; its contents are not yet available or reviewed.
+
+DEC-020 adds a supplementary decade-based investigation targeting 40-50 media artefacts per decade (160-200 total), with media and OS GUI lanes analysed independently before comparison. Pre-1998 1990s material remains contextual and 2020-2025 is an incomplete decade. Sample overlap and reconciliation with DEC-008 remain open. See `00_project/ch04_decade_context_plan.md` and the initial candidate screen `04_assets/visual_references/decade_pilot_screen_20261130.md`. No new thematic or influence findings are claimed.
 
 On 2026-11-30 outdoor collection added five local image files from three campaigns: two related Britannia 2025 views, two related Truecaller 2024 views and one Swiggy Instamart 2021 display held for medium and legibility. See `04_assets/visual_references/outdoor_inventory_20261130.md`. City indications for the first four derive from source image filenames; exact sites, individual dates, image credits and rights remain open. Earlier 2005 Apple and Cotton Gold leads lack locally collected artefact images. None is an accepted case.
 

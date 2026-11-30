@@ -113,4 +113,23 @@ Record a row for each source page used for a visual candidate. Link the entry to
 | OUT-014 | Truecaller Mumbai | Individual creator and photographer unverified; see SRC-0096 | Campaign/report year 2024; individual installation and photograph dates unknown | https://campaignbriefasia.com/2024/07/23/frauds-will-go-to-any-degree-shows-new-ooh-campaign-for-truecaller-india-via-talented/ | https://campaignbriefasia.com/wp-content/uploads/sites/2/2024/07/Truecaller-India-Fraud-Insurance-Mumbai-Billboard.jpg | 2026-11-30 | Not captured | SRC-0096; no VIS | Unknown; research reference | Related campaign variant, apparent board; city indicated by source filename. Exact site and print versus digital need checking. Details and hash in `outdoor_inventory_20261130.md`. |
 | OUT-015 | Swiggy Instamart | Individual creator and photographer unverified; see SRC-0097 | Campaign/report year 2021; individual installation and photograph dates unknown | https://campaignbriefasia.com/2021/12/23/havas-media-tribes-india-launches-outdoor-lead-campaign-for-swiggy-instamart/ | https://campaignbriefasia.com/wp-content/uploads/sites/2/2021/12/Swiggy-Instamart-1.jpg | 2026-11-30 | Not captured | SRC-0097; no VIS | Unknown; research reference | Installed-looking storefront display; small text soft, location unknown and physical versus digital display unverified. Hold for medium and quality. Details and hash in `outdoor_inventory_20261130.md`. |
 
+
+### Provisional media-pilot registration, 2026-11-30
+
+Existing intake IDs retain their original page and image URL records above. The following provisional visual IDs map to those same records; item-level provenance, holds, dimensions and checksums are in `media_pilot_20261130.md`. No thesis reproduction is cleared.
+
+| VIS | Existing intake ID |
+|---|---|
+| VIS-0204 | BRP-009 |
+| VIS-0205 | BRP-001 |
+| VIS-0206 | EDP-004 |
+| VIS-0207 | EDP-011 |
+| VIS-0208 | MOV-003 |
+| VIS-0209 | MOV-002 |
+| VIS-0210 | OUT-011 |
+| VIS-0211 | PKP-001 |
+| VIS-0212 | BRP-004 |
+| VIS-0213 | ENP-002 |
+| VIS-0214 | ENP-004 |
+
 Record the actual access date, not an inferred date. Preserve creator, title, publication date, publisher and page URL when available for a future APA 7 reference; distinguish webpage date, artwork date and access date. Screenshot the source page for final-image provenance where practical, preserving relevant context and noting any crop. A screenshot is evidence of what appeared on the page at capture time, not a licence or proof of the original artwork date. Note `unknown` or `not checked` where applicable. Store files in the designated intake area; do not push or publish copyrighted files without the required review.
