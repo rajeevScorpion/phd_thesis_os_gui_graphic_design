@@ -163,3 +163,5 @@
 - Registered all three author-created tables in the visual asset ledger. Full Quarto HTML render passed.
 
 - 2026-11-30: Continued outdoor research intake with five files from three campaigns, recorded two earlier leads, checked provenance limits and refreshed local checksum backup. No cases accepted.
+
+- 2026-11-30: DEC-020 adds a supplementary decade-context investigation and 40?50 artefacts per decade; recorded boundaries, independent lanes, sampling reconciliation and four-candidate feasibility screen.

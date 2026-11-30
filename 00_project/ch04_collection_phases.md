@@ -4,6 +4,8 @@ updated: 2026-11-26
 authority: operational plan under DEC-008, DEC-012 and DEC-013
 ---
 
+> DEC-020 adds a supplementary four-decade context target of 40?50 artefacts per decade. See `00_project/ch04_decade_context_plan.md` for boundaries, separate analysis lanes and the unresolved relationship to DEC-008. The table below records the earlier phased workflow and is not a claim that those numbers remain the only target.
+
 # Chapter 4 visual content collection: phased plan
 
 Rajeev approved the artefact-first pilot and requested collection in phases. Prioritise complete visual designs where legible typography works with icons, shapes, graphical elements, hierarchy and composition. An item need not contain every element, but a logo or isolated image with little inspectable graphic structure is a lower-priority candidate. Avoid selecting only striking conceptual illustrations when they offer little usable text or layout; keep a small, explicitly labelled set of contrasting candidates. Do not select only work that appears to resemble an OS GUI. Visual descriptions and file-quality checks do not constitute the later analytical coding pass.

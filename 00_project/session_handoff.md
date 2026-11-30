@@ -8,6 +8,11 @@ subagents: none
 
 # Session Handoff
 
+Stopped at: DEC-020 records Rajeev?s agreed supplementary decade-context direction: 40?50 media artefacts per decade, separate media and GUI analyses and comparison with exact dates, rivals and counterexamples. `00_project/ch04_decade_context_plan.md` documents boundaries and unresolved overlap with DEC-008. Four previously collected candidates were visually screened without GUI pairing; `04_assets/visual_references/decade_pilot_screen_20261130.md` records selection and gates. No formal coding or findings.
+
+Next step: Verify and register a stratified pilot and acquire dated, version-specific OS screenshots independently; expand weak periods, Indian and global outdoor, packaging and environmental graphics. Resolve allocation and overlap with DEC-008 before final sample freeze. Pre-1998 remains context and 2020?2025 an incomplete decade. Follow English/Hindi-only source and local-only image rules.
+
+
 Stopped at: Outdoor collection continued on 2026-11-30. Five locally saved files represent three campaigns, with related variants and one medium/quality hold; see `04_assets/visual_references/outdoor_inventory_20261130.md`. Images are unregistered candidates, not accepted cases. Sources and image URLs are registered; image-specific site, date, credits, medium and rights remain open. Two 2005 leads have no collected artefact image. The local intake backup was refreshed and checksum-verified; see `local_backup_record.md`.
 
 Next step: Continue the outdoor tranche with earlier-period and global installed physical campaigns, verify individual provenance and fill geographic gaps. Follow the English/Hindi-only rule; do not treat views as independent cases. Then continue packaging and environmental-graphics collection and refresh the local-only backup.

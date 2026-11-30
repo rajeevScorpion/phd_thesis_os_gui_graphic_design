@@ -9,6 +9,8 @@ authority: subordinate to accepted proposal, adopted decisions and existing prot
 
 This working note records Chapter 4 data requirements and Rajeev's 2026-11-26 correction: collect and inspect the actual visual artefacts first, and analyse them in a later pass. Discovery begins with specific brands or other named entities and open searches across periods. Agency commentary is contextual material; an agency-page screenshot is not the graphic artefact. It is a planning aid, not a chapter draft, selected sample or finding. Read alongside `02_chapters/ch04_cross_media_visual_analysis.md`, `00_project/evidence_gap_resolution_protocol.md`, `00_project/decision_log.md` and `04_assets/visual_references/visual_coding_register.md`. Where older planning text conflicts with DEC-008, DEC-009 or the 2026-09-01 visual reset, the decisions and reset govern.
 
+> DEC-020 adds independent decade-level media and GUI analyses before comparison. The target is 40?50 media artefacts per decade; detailed boundaries and the unresolved relationship to the earlier six-band target are in `00_project/ch04_decade_context_plan.md`. No new findings are established.
+
 ## Pilot feedback and next examination step
 
 Rajeev reviewed Figure 4.1 and confirmed that the labelled image grid and caption work for the thesis. Use this presentation where a side-by-side comparison helps the reader, with source credits and a description of what each panel shows (DEC-017). The pilot succeeded as an end-to-end workflow and presentation test; its three images and one coder cannot establish a general finding or validate the full method.

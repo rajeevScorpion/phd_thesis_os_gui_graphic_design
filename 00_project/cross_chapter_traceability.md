@@ -53,6 +53,8 @@ Codex will state the impact in its user update. It will not wait for a later ful
 | CCT-004 | SRC-0017 refined the shared visual-analysis terminology, codebook and evidence ladder. | Structured working-copy framework | Internal framework control, inspected 2026-09-02. | 1, 2, 3, 4, 5, 6 | 1 | Align framework language in Chapters 1 to 3 and retain the full operational detail for Chapter 4. | Confirmed 2026-09-02 | Implemented in Chapters 1 to 3. No findings or scope changes. Full Quarto render passed. |
 | CCT-005 | Rajeev requests graphs testing the timing of cross-media feature appearances and the possibility of shorter gaps over time, with SRC-0015 as context. | Chapter 4 visualisation planning | Testable expectation; no lag dataset or decreasing-gap result established. | 3, 4, 6 | 2 | Define comparable dated observations and uncertainty before plotting; assess any forecasting implications only if the results and evidence level support them. | Graph planning requested 2026-11-26; analysis method remains provisional. | Open; see `00_project/ch04_lag_visualisation_plan.md`. No manuscript conclusions changed. |
 
+| CCT-006 | DEC-020 adds independent decade-based media and GUI analysis, with 40?50 media artefacts per decade. | Rajeev, 2026-11-30 | Direction adopted; corpus, codebook and overlap with DEC-008 remain unfinalised. | 1, 2, 3, 4, 6, 7 | 2 | Reconcile sample design, temporal boundary and implications for existing method wording before revising manuscript arguments; retain precise dates and evidence gates. | Direction agreed; detailed operational reconciliation open. | Plan and initial feasibility screen recorded; manuscript not revised. |
+
 ## Chapter consistency check
 
 Before a chapter is marked revised, Codex checks:

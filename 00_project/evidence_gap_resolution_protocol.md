@@ -36,6 +36,8 @@ Use **OS GUI** for the study object. Use **UI** only when discussing a source th
 
 RQ1's principal outcome concerns **non-digital media**. RQ1.1's web-design evidence is retained as a **digital comparator/bridge**, reported separately rather than blended into the non-digital sample.
 
+> DEC-020 adds a supplementary decade-context layer of 40?50 artefacts per decade. Its relationship to the six-band DEC-008 frame requires documented reconciliation before the sample is frozen; see `00_project/ch04_decade_context_plan.md`. The 1990?1997 material remains context under the present core.
+
 ## 2. Sampling frame — PROTOCOL + CONFIRM
 
 Purposeful sampling is appropriate because the study needs information-rich cases, but it must be stratified so iconic examples do not substitute for coverage.
