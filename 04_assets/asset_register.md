@@ -44,6 +44,10 @@ Twenty-one researcher-supplied Windows images and manufacturer-sourced GUI refer
 
 Four researcher-supplied graphics, CTX-21 to CTX-24, are preserved locally and indexed in `visual_references/context_graphics_20261130.md`. They are reference graphics with unverified underlying data or creators, not accepted thesis visuals; their contextual role and limitations are recorded there. They are not assigned final VIS identities.
 
+## Researcher's icon and interface intake
+
+VIS-0215 to VIS-0221 are seven researcher-supplied reference files registered provisionally for Chapter 4 review. [Icon intake](visual_references/icon_intake_20261130.md) records each original, checksum, working description, attribution limitations and derivative hash. The copies remove only fully transparent outside margins. Source creators, individual creation dates and reproduction rights are unknown. VIS-0217 resembles Windows-style tiles but its source and version remain unverified; the other supplied mobile and generic images are contextual and must not be treated as Windows GUI specimens. Registration is not corpus acceptance or publication permission.
+
 ## Required record for each asset
 
 | Field | Description |
