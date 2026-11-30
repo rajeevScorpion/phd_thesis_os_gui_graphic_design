@@ -55,6 +55,9 @@ Codex will state the impact in its user update. It will not wait for a later ful
 
 | CCT-006 | DEC-020 adds independent decade-based media and GUI analysis, with 40-50 media artefacts per decade. | Rajeev, 2026-11-30 | Direction adopted; corpus, codebook and overlap with DEC-008 remain unfinalised. | 1, 2, 3, 4, 6, 7 | 2 | Reconcile sample design, temporal boundary and implications for existing method wording before revising manuscript arguments; retain precise dates and evidence gates. | Direction agreed; detailed operational reconciliation open. | Plan and initial feasibility screen recorded; manuscript not revised. |
 
+
+| CCT-007 | Rajeev directs Windows-first analysis, retaining selected macOS context. | DEC-021 and supplied market graphics | Operational direction confirmed; period-chart aggregation and original scope alignment remain open. | 1, 2, 3, 4, 6, 7 | 2 | Audit proposal wording and affected method claims; document rationale and any formal change before altering the registered baseline or manuscript argument. | Windows primary; a few macOS examples acceptable. | Collection priority updated. Thesis objectives and prose not changed. |
+
 ## Chapter consistency check
 
 Before a chapter is marked revised, Codex checks:

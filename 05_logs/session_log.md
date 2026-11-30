@@ -160,3 +160,5 @@
 - 2026-11-30: Re-read accessible English sources, visually inspected candidate images and checked file hashes and dimensions; registered 11 pilot references across five categories. Five retain holds; no thematic results or OS screenshot work. Rajeev will prepare the GUI screenshot folder. No subagents.
 
 - 2026-11-30: Ingested 21 supplied images with source-matched hashes, inspected and inventoried each. Retrieved Apple and Microsoft English sources including guides and source-identified PNG extractions, and refreshed the local backup. Mac chronology and exact image provenance remain open; no subagents.
+
+- 2026-11-30: Rajeev clarified Windows as primary GUI focus, with limited macOS context. Preserved four supplied graphics, assessed historical chart limitations and independently checked Statcounter source and methodology. No thesis findings or proposal changes. No subagents.

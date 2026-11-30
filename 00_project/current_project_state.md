@@ -4,6 +4,8 @@ Updated: 2026-11-30
 
 ## Overall state
 
+DEC-021 records Rajeev's Windows-first operational focus; selected macOS examples remain supporting context. Accepted RO1 names both platforms, so formal scope alignment remains open. Four supplied market and timeline graphics are inventoried in `04_assets/visual_references/context_graphics_20261130.md`; historical bar values need underlying-data verification. The earlier recommendation to expand macOS across all periods is superseded as a collection priority.
+
 On 2026-11-30 Rajeev supplied 21 GUI images, preserved and checksum-verified in local intake. Manufacturer documentation adds Windows 7 and macOS Tiger, Big Sur and Ventura references; exact provenance remains missing for the supplied images. The XP-looking image (9) explicitly identifies Windows 10 and image (11) is held as a likely reimagining. Legacy material is contextual. See `04_assets/visual_references/gui_intake_20261130.md`; early macOS coverage and image-specific verification remain incomplete.
 
 The five-category media pilot now contains 11 provisionally registered candidate units across Indian and international contexts, with six available for exploratory review and five held for item-level production, dating or quality gaps. The verified sources, limitations and local gallery are in `04_assets/visual_references/media_pilot_20261130.md`. No decade themes or GUI comparisons have been produced. Rajeev will prepare the OS screenshot folder; its contents are not yet available or reviewed.

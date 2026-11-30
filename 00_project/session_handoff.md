@@ -8,6 +8,11 @@ subagents: none
 
 # Session Handoff
 
+Stopped at: DEC-021 records Windows as the primary GUI focus, with limited macOS historical context at Rajeev's direction. Four supplied graphics are copied and documented in `04_assets/visual_references/context_graphics_20261130.md`. Statcounter page-view methodology and its October 2026 Windows-version snapshot were checked; original historical chart settings and data need verification. Accepted RO1 includes both Windows and macOS, so a formal method/scope alignment review remains open.
+
+Next step: Prioritise source-traceable Windows 98, XP, Vista, 7, 8, 10 and 11 images and build a component/version matrix. Retain already collected macOS material as supporting context; do not expand it as the primary task. Resolve five media-pilot holds and decade/geographic gaps, then conduct independent media and Windows GUI pilots before comparison. Preserve locked proposal wording and document any formal methodological revision.
+
+
 Stopped at: Rajeev supplied 21 Windows GUI files (including six later additions), all copied and hash-verified in Git-ignored local intake. The GUI inventory `04_assets/visual_references/gui_intake_20261130.md` records the 21 images, version uncertainty and manufacturer-source additions: Windows 7 Start, macOS Tiger, Big Sur and Ventura. File (9) is XP-styled Windows 10, not XP evidence; file (11) is a suspected concept. Pre-1998 systems remain contextual. Source, build, capture date and rights remain open for supplied screenshots. Local backup refreshed.
 
 Next step: Expand source-traceable Mac OS 9, early Aqua, pre-Yosemite and Yosemite examples; obtain better Windows 7 full desktop and credible XP source. Build a version-by-component coverage matrix, verify image-specific provenance and perform media-only and GUI-only pilots before comparison. Continue to resolve five media pilot holds and 1990s coverage. Do not claim GUI collection complete.

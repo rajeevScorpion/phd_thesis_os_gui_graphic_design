@@ -11,6 +11,8 @@ This working note records Chapter 4 data requirements and Rajeev's 2026-11-26 co
 
 > DEC-020 adds independent decade-level media and GUI analyses before comparison. The target is 40-50 media artefacts per decade; detailed boundaries and the unresolved relationship to the earlier six-band target are in `00_project/ch04_decade_context_plan.md`. No new findings are established.
 
+> DEC-021 directs a Windows-first GUI investigation; selected macOS examples remain supporting historical context. The accepted proposal's explicit platform wording remains unchanged pending alignment review. See `04_assets/visual_references/context_graphics_20261130.md`.
+
 ## Pilot feedback and next examination step
 
 Rajeev reviewed Figure 4.1 and confirmed that the labelled image grid and caption work for the thesis. Use this presentation where a side-by-side comparison helps the reader, with source credits and a description of what each panel shows (DEC-017). The pilot succeeded as an end-to-end workflow and presentation test; its three images and one coder cannot establish a general finding or validate the full method.

@@ -169,3 +169,5 @@
 - 2026-11-30: Built and checked an 11-unit five-category media pilot, provisionally registered VIS-0204 to VIS-0214, recorded five holds and source/quality gaps, and corrected corrupted punctuation in recent planning records.
 
 - 2026-11-30: Preserved 21 researcher-supplied GUI files and added source-documented Windows 7 and macOS references with provenance and limitations. Flagged an XP-styled Windows 10 image and suspected concept; no GUI findings made.
+
+- 2026-11-30: Recorded DEC-021 Windows-first operational focus and proposal alignment gate; preserved four researcher-supplied context graphics and checked Statcounter methodology and current desktop Windows-version data.

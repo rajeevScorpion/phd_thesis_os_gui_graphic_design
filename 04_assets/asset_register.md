@@ -40,6 +40,10 @@ VIS-0204 through VIS-0214 map to eleven local image files and their existing int
 
 Twenty-one researcher-supplied Windows images and manufacturer-sourced GUI references are preserved in Git-ignored intake. `visual_references/gui_intake_20261130.md` lists each path, SHA-256, visual identification and evidence limitation; it distinguishes legacy context, suspicious customised or conceptual examples, official product imagery and extracted PDF images. These are intake IDs only. Individual source and version checks precede VIS assignment and thesis use; image rights remain unknown.
 
+## Windows focus: supplied context graphics
+
+Four researcher-supplied graphics, CTX-21 to CTX-24, are preserved locally and indexed in `visual_references/context_graphics_20261130.md`. They are reference graphics with unverified underlying data or creators, not accepted thesis visuals; their contextual role and limitations are recorded there. They are not assigned final VIS identities.
+
 ## Required record for each asset
 
 | Field | Description |

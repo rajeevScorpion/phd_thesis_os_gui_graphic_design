@@ -26,6 +26,9 @@ Record material scope, method, terminology, structure and production decisions h
 
 | DEC-020 | 2026-11-30 | Add a supplementary decade-based visual-context investigation: aim for 40-50 graphic artefacts per decade, analyse media and dated OS GUI lanes independently before comparison, retain precise dates, negative cases and alternative explanations. | adopted direction; operational details pending | Rajeev proposed and confirmed 40-50 in each decade and agreed the safeguards. The 1990s before 1998 remain contextual pending a scope decision; 2020s end at 2025 under the present frame. The 160-200 target is not a completed sample; its overlap and allocation relative to DEC-008 require reconciliation before final sample freeze. | decade plan; collection plan; evidence protocol; cross-chapter register | Rajeev |
 
+
+| DEC-021 | 2026-11-30 | Prioritise Windows GUI examples and analysis as the primary operational focus; retain selected macOS material as supporting historical context where useful. | adopted operational focus; proposal alignment review open | Rajeev clarifies his intended Windows focus and supplies market-share context. The accepted RO1 explicitly includes Windows and macOS; no registered objective, question or formal scope is silently altered. Market usage is selection context, not evidence of influence. | GUI collection; decade plan; methodology alignment; Chapters 1-4 | Rajeev |
+
 ## Pending decisions
 
 | ID | Decision required | Evidence/confirmation needed |
