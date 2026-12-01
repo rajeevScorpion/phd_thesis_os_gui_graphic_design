@@ -188,3 +188,7 @@ Applied the audience-facing pass, harvested and forged the rule into Scholar Met
 ## 2026-12-01: Check-out
 
 INS-0001 recorded (accepted working hypothesis). Two harvest proposals approved (archive-index dating; archive-image checks). Thesis commits pushed.
+
+## 2026-12-01: Pack series coding and correlation run 1 (Claude Code, Opus; Sonnet blind coder, Haiku web check)
+
+Reviewed the 21 pack series (four verify_distinct flags resolved by inspection), registered them, blind-coded 50 images through a Sonnet subagent on shuffled copies, spot-checked depth-reducing pairs, verified the Frooti quote, merged all structured codes, ran the analysis (null pilot result) and planned the app lane. No chapter prose.

@@ -104,6 +104,10 @@ VIS-0313 to VIS-0334 are 22 museum-photograph files forming 20 candidate units (
 
 VIS-0335 to VIS-0354 are 20 Indian units (branding 3, advertising 7, packaging 6, environmental 4); VIS-0355 is a related view counted with VIS-0352. Sources SRC-0143 to SRC-0148; dates, flags, hashes and the search grid are in `visual_references/india_intake_20261201.md`. VIS-0351 is below 400 px (reference only). Rights largely not stated.
 
+## Brand pack series, 2026-12-01
+
+VIS-0356 to VIS-0404 are 49 pack-front versions in 21 brand series (15 Indian market, 6 international sites), retrieved from Wayback captures of official sites (SRC-0149); one redesign statement (SRC-0150, Frooti). Dates are first-capture "in market by" bounds. 29 images are below 400 px. Versions, URLs, hashes and review decisions are in `visual_references/packseries_intake_20261201.md`. Rights not stated; reference only.
+
 ## Required record for each asset
 
 | Field | Description |

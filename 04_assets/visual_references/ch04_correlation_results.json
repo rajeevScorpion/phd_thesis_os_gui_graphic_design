@@ -1,0 +1,309 @@
+{
+  "n_media_units": 89,
+  "n_gui_versions": 10,
+  "gui_step": {
+    "1998": {
+      "depth": 2.0,
+      "planar": 1.0,
+      "release": "1998-06-25"
+    },
+    "1999": {
+      "depth": 2.0,
+      "planar": 1.0,
+      "release": "1998-06-25"
+    },
+    "2000": {
+      "depth": 2.0,
+      "planar": 1.0,
+      "release": "2000-02-17"
+    },
+    "2001": {
+      "depth": 2.0,
+      "planar": 1.0,
+      "release": "2000-09-14"
+    },
+    "2002": {
+      "depth": 4.0,
+      "planar": 0.0,
+      "release": "2001-10-25"
+    },
+    "2003": {
+      "depth": 4.0,
+      "planar": 0.0,
+      "release": "2001-10-25"
+    },
+    "2004": {
+      "depth": 4.0,
+      "planar": 0.0,
+      "release": "2001-10-25"
+    },
+    "2005": {
+      "depth": 4.0,
+      "planar": 0.0,
+      "release": "2001-10-25"
+    },
+    "2006": {
+      "depth": 4.0,
+      "planar": 0.0,
+      "release": "2001-10-25"
+    },
+    "2007": {
+      "depth": 5.0,
+      "planar": 0.0,
+      "release": "2007-01-30"
+    },
+    "2008": {
+      "depth": 5.0,
+      "planar": 0.0,
+      "release": "2007-01-30"
+    },
+    "2009": {
+      "depth": 5.0,
+      "planar": 0.0,
+      "release": "2007-01-30"
+    },
+    "2010": {
+      "depth": 5.0,
+      "planar": 0.0,
+      "release": "2009-10-22"
+    },
+    "2011": {
+      "depth": 5.0,
+      "planar": 0.0,
+      "release": "2009-10-22"
+    },
+    "2012": {
+      "depth": 5.0,
+      "planar": 0.0,
+      "release": "2009-10-22"
+    },
+    "2013": {
+      "depth": 0.0,
+      "planar": 3.0,
+      "release": "2012-10-26"
+    },
+    "2014": {
+      "depth": 0.0,
+      "planar": 3.0,
+      "release": "2012-10-26"
+    },
+    "2015": {
+      "depth": 0.0,
+      "planar": 3.0,
+      "release": "2012-10-26"
+    },
+    "2016": {
+      "depth": 1.0,
+      "planar": 3.0,
+      "release": "2015-07-29"
+    },
+    "2017": {
+      "depth": 1.0,
+      "planar": 3.0,
+      "release": "2015-07-29"
+    },
+    "2018": {
+      "depth": 1.0,
+      "planar": 3.0,
+      "release": "2015-07-29"
+    },
+    "2019": {
+      "depth": 1.0,
+      "planar": 3.0,
+      "release": "2015-07-29"
+    },
+    "2020": {
+      "depth": 1.0,
+      "planar": 3.0,
+      "release": "2015-07-29"
+    },
+    "2021": {
+      "depth": 1.0,
+      "planar": 3.0,
+      "release": "2015-07-29"
+    },
+    "2022": {
+      "depth": 0.0,
+      "planar": 2.0,
+      "release": "2021-10-05"
+    },
+    "2023": {
+      "depth": 0.0,
+      "planar": 2.0,
+      "release": "2021-10-05"
+    },
+    "2024": {
+      "depth": 0.0,
+      "planar": 2.0,
+      "release": "2021-10-05"
+    },
+    "2025": {
+      "depth": 0.0,
+      "planar": 2.0,
+      "release": "2021-10-05"
+    }
+  },
+  "unit_level": {
+    "rho": -0.037,
+    "p": 0.7564,
+    "n": 75
+  },
+  "series_count": 21,
+  "year_level": {
+    "rho": -0.315,
+    "p": 0.1789,
+    "n": 20
+  },
+  "first_differences": {
+    "rho": 0.072,
+    "p": 0.776,
+    "n": 19
+  },
+  "year_series": [
+    {
+      "year": 2006,
+      "pack_mean_depth": 1.25,
+      "n_series": 2,
+      "gui_depth": 4.0
+    },
+    {
+      "year": 2007,
+      "pack_mean_depth": 1.25,
+      "n_series": 2,
+      "gui_depth": 5.0
+    },
+    {
+      "year": 2008,
+      "pack_mean_depth": 1.25,
+      "n_series": 2,
+      "gui_depth": 5.0
+    },
+    {
+      "year": 2009,
+      "pack_mean_depth": 0.833,
+      "n_series": 3,
+      "gui_depth": 5.0
+    },
+    {
+      "year": 2010,
+      "pack_mean_depth": 1.333,
+      "n_series": 6,
+      "gui_depth": 5.0
+    },
+    {
+      "year": 2011,
+      "pack_mean_depth": 1.531,
+      "n_series": 8,
+      "gui_depth": 5.0
+    },
+    {
+      "year": 2012,
+      "pack_mean_depth": 2.025,
+      "n_series": 10,
+      "gui_depth": 5.0
+    },
+    {
+      "year": 2013,
+      "pack_mean_depth": 1.771,
+      "n_series": 12,
+      "gui_depth": 0.0
+    },
+    {
+      "year": 2014,
+      "pack_mean_depth": 1.732,
+      "n_series": 14,
+      "gui_depth": 0.0
+    },
+    {
+      "year": 2015,
+      "pack_mean_depth": 1.558,
+      "n_series": 13,
+      "gui_depth": 0.0
+    },
+    {
+      "year": 2016,
+      "pack_mean_depth": 1.438,
+      "n_series": 12,
+      "gui_depth": 1.0
+    },
+    {
+      "year": 2017,
+      "pack_mean_depth": 1.656,
+      "n_series": 8,
+      "gui_depth": 1.0
+    },
+    {
+      "year": 2018,
+      "pack_mean_depth": 1.656,
+      "n_series": 8,
+      "gui_depth": 1.0
+    },
+    {
+      "year": 2019,
+      "pack_mean_depth": 1.85,
+      "n_series": 10,
+      "gui_depth": 1.0
+    },
+    {
+      "year": 2020,
+      "pack_mean_depth": 1.75,
+      "n_series": 10,
+      "gui_depth": 1.0
+    },
+    {
+      "year": 2021,
+      "pack_mean_depth": 1.591,
+      "n_series": 11,
+      "gui_depth": 1.0
+    },
+    {
+      "year": 2022,
+      "pack_mean_depth": 1.591,
+      "n_series": 11,
+      "gui_depth": 0.0
+    },
+    {
+      "year": 2023,
+      "pack_mean_depth": 1.306,
+      "n_series": 9,
+      "gui_depth": 0.0
+    },
+    {
+      "year": 2024,
+      "pack_mean_depth": 1.393,
+      "n_series": 7,
+      "gui_depth": 0.0
+    },
+    {
+      "year": 2025,
+      "pack_mean_depth": 1.464,
+      "n_series": 7,
+      "gui_depth": 0.0
+    }
+  ],
+  "redesign_counts": {
+    "2006-2011": {
+      "redesigns": 1,
+      "depth_reducing": 0
+    },
+    "2012-2018": {
+      "redesigns": 13,
+      "depth_reducing": 1
+    }
+  },
+  "depth_reducing_events": [
+    {
+      "series": "S-20",
+      "year": 2017,
+      "from": 3.0,
+      "to": 1.0
+    },
+    {
+      "series": "S-08",
+      "year": 2020,
+      "from": 3.0,
+      "to": 0.0
+    }
+  ],
+  "fisher_2012_vs_2006": 1.0
+}

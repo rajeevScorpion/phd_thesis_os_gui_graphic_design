@@ -56,7 +56,7 @@ Purpose: code graphic-media artefacts (especially pack fronts) and Windows GUI v
 
 ## Housekeeping fields
 
-`unit_id`, `visual_id` (or GUI version label), `lane` (`media` or `gui`), `category`, `series_id` and `version_id` where applicable, `date` (best date, ISO), `date_basis`, `image_px` (width x height), `image_adequate` (`y`/`n`: are all variables judgeable at this size), `coder`, `notes`.
+`unit_id`, `visual_id` (or GUI version label), `lane` (`media` or `gui`), `category`, `series_id` and `version_id` where applicable, `date` (best date, ISO), `date_basis`, `last_seen` (pack series: last capture of the version), `image_px` (width x height), `image_adequate` (`y`/`n`: are all variables judgeable at this size), `coder`, `notes`.
 
 ## Reliability
 

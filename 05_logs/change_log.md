@@ -197,3 +197,7 @@ Recorded DEC-026 (audience-facing prose at every stage; active correlation testi
 ## 2026-12-01: Correlation programme and Indian sample
 
 Registered the Indian sample (SRC-0144 to SRC-0148; VIS-0335 to VIS-0355). Added the structured codebook and the correlation analysis script (self-tested). Recorded the Campaign India image warning. Scholar Method: harvest merged, forged into scholar-writing 0.1.4 and pushed.
+
+## 2026-12-01: Pack series registration, coding and correlation run 1
+
+Registered SRC-0149, SRC-0150 and VIS-0356 to VIS-0404 (`packseries_intake_20261201.md`; S-16-V3 merged as same design). Merged Indian free-text codes into `ch04_decade_exploratory_codes_20261201.csv`. Built `ch04_structured_codes.csv` (99 rows; partial batch and GUI files removed after merge); codebook adds `last_seen`. Ran the correlation analysis (selftest passed); results and limits in `ch04_correlation_results_20261201.md`. Added `00_project/ch04_app_lane_plan.md` (proposed).
