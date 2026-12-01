@@ -184,3 +184,7 @@ Rajeev asked to finish Chapter 4 and to treat this phase's artefacts as its mate
 ## 2026-12-01: Claude Code, correlation programme (paused at 83% usage)
 
 Applied the audience-facing pass, harvested and forged the rule into Scholar Method, registered the Indian sample, wrote the codebook and analysis script, and launched structured coding (media and GUI lanes, separately) and Wayback pack-series collection. Their outputs are pending review; see the handoff.
+
+## 2026-12-01: Check-out
+
+INS-0001 recorded (accepted working hypothesis). Two harvest proposals approved (archive-index dating; archive-image checks). Thesis commits pushed.
