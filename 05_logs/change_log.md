@@ -181,3 +181,7 @@
 ## 2026-12-01 ? Proof exports
 
 Added a reproducible preparation workflow for university-guided thesis review proofs, APA 7 formatting, Chapter 3 table numbering correction and local-only proof output exclusion. Generated and inspected Word and PDF review copies; the PDF has 70 pages.
+
+## 2026-12-01 ? Chapter 4 case and decade methods
+
+Added a combined-method diagram, exploratory sample coverage chart, preliminary independently coded media/GUI records, source-documented fashion and travel cover intake and comparative Chapter 4 discussion. Expanded decade working target to 60?70 distinct media artefacts per group at Rajeev?s request. The sample, substantive analysis and 40?45-page target are not complete.

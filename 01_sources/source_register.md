@@ -156,6 +156,28 @@ This is the source register for text evidence and for sources supplied with a ma
 | SRC-0130 | Microsoft, It's time to upgrade your world, and your apps | English manufacturer release | https://blogs.windows.com/windowsdeveloper/2015/07/29/its-time-to-upgrade-your-world-and-your-apps/; 29 July 2015; accessed 2026-11-30 | RO1; RQ1.1 | Windows 10 availability | Dated release reports availability for PCs and tablets. |
 | SRC-0131 | Panos Panay, Windows 11: A new era for the PC begins today | English manufacturer release | https://blogs.windows.com/windowsexperience/2021/10/04/windows-11-a-new-era-for-the-pc-begins-today/; 4 October 2021; accessed 2026-11-30 | RO1; RQ1.1 | Windows 11 availability | Reports availability as date becomes 5 October in each time zone, with phased upgrades. |
 
+| SRC-0132 | Vogue India, 100 Vogue India covers | English-language publisher gallery | https://www.vogue.in/galleries/100-issue; accessed 2026-12-01 | RO1; RO2 | Lifestyle magazine covers 2007-2015 | Gallery dates each issue; image-specific photographer, designer, edition and reproduction rights need confirmation. |
+
+| SRC-0133 | Lisa Walden, The best Conde Nast Traveller covers of the past 20 years | English publisher retrospective | https://www.cntraveller.com/gallery/magazine-covers-conde-nast-traveller; 9 November 2017; accessed 2026-12-01 | RO1; RO2 | Five travel covers, 1999-2017 | Publisher provides issue dates and selected photo credits; self-selected retrospective, original layout credits and rights open. |
+
+| SRC-0134 | Megha Mahindru, Vogue India November cover | English publisher article | https://www.vogue.in/culture-and-living/content/vogue-indias-women-of-the-year-issue-features-neeraj-chopra-nidhi-sunil-and-sirisha-bandla-on-the-cover; 5 November 2021; accessed 2026-12-01 | RO1; RO2 | Two November 2021 cover variants | Publisher dates issue and names cover photographers; layout authorship and image rights remain unresolved. |
+
+| SRC-0135 | AD Staff, November issue celebrating maximalism | English publisher article | https://www.architecturaldigest.in/story/5-reasons-you-need-to-pick-up-ads-november-issue-celebrating-maximalism/; 8 November 2021; accessed 2026-12-01 | RO1; RO2 | VIS-0251 | Publisher dates November?December issue and credits cover design to Anita Lal; reproduction rights unverified. |
+
+| SRC-0136 | Vogue, 54 Vogue September Covers Pulled From the Archive | English publisher retrospective | https://www.vogue.com/slideshow/vogue-september-issue-cover-photos-history; accessed 2026-12-01 | RO1; RO2 | Nine Vogue US issue covers, 1992?2014 | Publisher identifies issue and photographer for each; September-only, editorially curated, layout credits and rights unverified. |
+
+| SRC-0137 | Vintage Von Werth, harpers_us_sep1998 issue listing | English specialist seller listing | https://vintagevonwerth.de/products/harpers-bazaar-us-september-1998; accessed 2026-12-01 | RO1; RO2 | VIS-0261 | Seller reports issue and cover photographer; verify publisher date, cover design and rights independently. |
+
+| SRC-0138 | Vintage Von Werth, harpers_us_mar1999 issue listing | English specialist seller listing | https://vintagevonwerth.de/products/harpers-bazaar-us-march-1999; accessed 2026-12-01 | RO1; RO2 | VIS-0262 | Seller reports issue and cover photographer; verify publisher date, cover design and rights independently. |
+
+| SRC-0139 | Vintage Von Werth, vogue_us_mar1999 issue listing | English specialist seller listing | https://vintagevonwerth.de/products/vogue-us-february-1999-copy; accessed 2026-12-01 | RO1; RO2 | VIS-0263 | Seller reports issue and cover photographer; verify publisher date, cover design and rights independently. |
+
+| SRC-0140 | Vogue Archive, twelve US issues from 1998 and 1999 | English publisher archive issue pages | Individual URLs and exact cover thumbnails recorded in `04_assets/visual_references/lifestyle_intake_20261201.md`; accessed 2026-12-01 | RO1; RO2 | VIS-0264 to VIS-0275 | Archive issue-page metadata and cover images viewed; articles behind login not accessed. Same title and fixed alternate months; layout credits and rights unverified. |
+
+| SRC-0141 | Vogue Archive, eighteen US issue addresses from 2020 to 2025 | English publisher archive issue pages | Individual issue URLs and image URLs recorded in `04_assets/visual_references/lifestyle_intake_20261201.md`; accessed 2026-12-01 | RO1; RO2 | VIS-0276 to VIS-0293 | Issue pages and thumbnails inspected; no paywalled text. Some issues are seasonal or combined, so address month is not an exact date; credits and rights unverified. |
+
+| SRC-0142 | Vogue Archive, nineteen June issue addresses from 2000 to 2019 | English publisher archive issue pages | Individual URLs and cover images in `04_assets/visual_references/lifestyle_intake_20261201.md`; accessed 2026-12-01 | RO1; RO2 | VIS-0294 to VIS-0312 | Publisher issue pages and cover thumbnails inspected. June 2014 returned HTTP 500. Same title and season; exact edition, layout credit and rights unverified. |
+
 ## Registration fields for future sources
 
 Record author/organisation, title, publication date, canonical URL or file path, access date, source type, relevant research objective/question, intended use, verification status, limitations and any direct quotation page number. Read the source before registering its claims.

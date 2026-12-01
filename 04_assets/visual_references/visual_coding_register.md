@@ -57,3 +57,7 @@ The codebook is frozen only after a stratified pilot. Where feasible, two coders
 ## Coded records
 
 Exploratory single-coder records VIS-0201 to VIS-0203 are in `pilot_comparison_20261126.csv`, with operational definitions, image-specific observations, missingness, negative comparisons and limitations in `pilot_analysis_20261126.md`. The GUI comparator is contextual and does not count toward the non-digital target. These are pilot codes, not a frozen codebook or final case results; no intercoder reliability was computed.
+
+## Exploratory screen, 1 December 2026
+
+The media-only descriptive record `ch04_decade_exploratory_codes_20261201.csv` contains 67 candidate image observations, of which 49 same-title US Vogue thumbnails received coarse image-level screening. The GUI-only record `ch04_gui_exploratory_codes_20261201.csv` contains four separately inspected screenshots. One researcher-assistant coded them; date, version, source and rights limitations remain visible and no reliability statistic or causal inference has been made. The records are an exploratory screen, not a frozen codebook or final accepted corpus.

@@ -84,6 +84,42 @@
     {
       "source": "04_assets/visual_references/incoming_unregistered/ad_phase1_20261126/samsung_2024.jpg",
       "destination": "figures/chapter-04-10.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/ch04_two_method_design.png",
+      "destination": "figures/chapter-04-methods.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/lifestyle_20261201/traveller_september_1999.jpg",
+      "destination": "figures/chapter-04-travel-01.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/lifestyle_20261201/traveller_october_1999.jpg",
+      "destination": "figures/chapter-04-travel-02.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/lifestyle_20261201/traveller_june_2002.jpg",
+      "destination": "figures/chapter-04-travel-03.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/lifestyle_20261201/vogue_india_january_2011.jpg",
+      "destination": "figures/chapter-04-lifestyle-01.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/lifestyle_20261201/vogue_india_april_2013.jpg",
+      "destination": "figures/chapter-04-lifestyle-02.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/lifestyle_20261201/vogue_india_november_2021_nidhi.jpg",
+      "destination": "figures/chapter-04-lifestyle-03.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/ch04_screen_coverage.png",
+      "destination": "figures/chapter-04-screen-coverage-v4.png"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/lifestyle_20261201/ad_india_nov_dec_2021_hero.jpg",
+      "destination": "figures/chapter-04-lifestyle-ad2021.jpg"
     }
   ]
 }

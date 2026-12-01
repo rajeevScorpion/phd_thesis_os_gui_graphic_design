@@ -1,4 +1,9 @@
 ---
+
+Stopped at: Chapter 4 expanded with an evidence-gated two-method design, 67 exploratory media records and four separately inspected GUI records. The full target and final synthesis remain incomplete; current university-guided proof places Chapter 4 at 21 pages and has panel/table layout defects. Rajeev requested checkout after work and will be away.
+
+Next step: continue building a diverse 60?70-distinct-artefact candidate set per contextual decade, particularly non-editorial categories and underrepresented regions, then source-check and independently code both lanes, reconcile the original six-band sample with the decade sample, perform bounded comparisons and produce a corrected 40?45-page chapter only as evidence allows. Read `00_project/ch04_decade_context_plan.md`, `04_assets/visual_references/lifestyle_intake_20261201.md`, `04_assets/visual_references/ch04_decade_exploratory_analysis_20261201.md` and Chapter 4 first. Preserve 1990?1997 as context and 2020?2025 as an incomplete window. No reliable correlation, prevalence or influence finding is yet established.
+
 date: 2026-11-26
 originating_surface: codex-app
 main_model: gpt-6

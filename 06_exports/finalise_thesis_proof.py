@@ -1,6 +1,7 @@
 """Prepare Word fields and document metadata for the local review proof."""
 from pathlib import Path
 import re
+import sys
 from docx import Document
 from docx.enum.style import WD_STYLE_TYPE
 from docx.oxml import OxmlElement
@@ -65,5 +66,8 @@ props.title = 'Interface Innovation and Design Language'
 props.comments = ''
 props.subject = 'Thesis working proof'
 assert counts['fields'] == 3 and counts['figures'] >= 8 and counts['tables'] >= 5, counts
-doc.save(out / 'Thesis_Proof.docx')
+filename = sys.argv[1] if len(sys.argv) > 1 else 'Thesis_Proof.docx'
+if Path(filename).name != filename:
+    raise ValueError('Output must be a filename in the proof directory')
+doc.save(out / filename)
 print(counts)

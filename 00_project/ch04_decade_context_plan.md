@@ -37,3 +37,7 @@ DEC-008's 150-case, six-band, five-stratum frame remains recorded. DEC-020 adds 
 ## Next investigation
 
 See `04_assets/visual_references/decade_pilot_screen_20261130.md` for a first screening of existing candidates and separate GUI source leads. Verify eligibility, register examples, gather counterexamples and then conduct a clearly labelled small descriptive pilot before considering a full thematic analysis. Prioritise early and international outdoor gaps and packaging/environmental coverage. Existing pilot is a workflow test, not a representative result.
+
+## Expanded working target, 1 December 2026
+
+Rajeev requested an increased decade sample to strengthen the evidence. The next working target is provisionally 60?70 distinct media artefacts per contextual decade (240?280 across four windows), subject to achievable provenance, media and geographic balance. This supersedes the earlier 40?50 operational target for the supplementary decade route; it does not amend DEC-008's six-band target or imply the two samples are independent. Their overlap, inclusion rules and final denominators still need a documented reconciliation. The 1990?1997 contextual/core distinction and 2020?2025 cutoff remain. Do not count multiple images of one artefact as independent cases. Broaden lifestyle, fashion and travel alongside the five existing strata, with multiple publication titles and Indian and international sources, and retain negative cases. Larger purposive samples do not by themselves prove statistical association, diffusion or causation.

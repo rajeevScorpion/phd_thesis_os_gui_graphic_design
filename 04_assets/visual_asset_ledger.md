@@ -62,6 +62,15 @@ An author-created diagram still needs a ledger entry. A reproduced image needs p
 | TAB-02-001 | Author-created table | Chapter 2, Visual language and design language. `Cross-Domain Visual Codebook for OS GUI and Graphic-Media Comparison` | Provides the controlled visual-analysis vocabulary used in Chapters 3 and 4. | SRC-0017 framework controls and evidence-gap protocol. | No external visual reproduction. Supporting methodological sources require final verification before thesis submission. | Drafted | Verify in rendered book and freeze after the stratified pilot. |
 | TAB-02-002 | Author-created table | Chapter 2, Diffusion, translation and co-evolution. `Influence Evidence Ladder and Permitted Claim Language` | Prevents visual resemblance from being presented as causal influence. | SRC-0017 framework controls and evidence-gap protocol. | No external visual reproduction. Supporting methodological sources require final verification before thesis submission. | Drafted | Verify in rendered book and apply to all Chapter 4 cases. |
 
+| FIG-04-008 | Author-created conceptual method diagram | Chapter 4, two-method integration | Shows shared media registration, independent GUI analysis and evidence-gated comparison. | VIS-0242; two-method study plan and accepted project protocol. | Original thesis graphic; no external visual reproduction. | Working design, not a result | Check rendering and update if actual procedures change. |
+
+| FIG-04-009 | Three-image travel-cover panel | Chapter 4, contextual editorial screen | Shows variation in selected 1999 and 2002 travel cover layouts. | VIS-0243 to VIS-0245; publisher retrospective SRC-0133. | Publisher images; reproduction rights unknown, research review only. | Exploratory | Verify original edition and layout credits; check final rights. |
+| FIG-04-010 | Three-image lifestyle-cover panel | Chapter 4, contextual editorial screen | Makes selected 2011, 2013 and 2021 within-title layouts inspectable. | VIS-0237, VIS-0239 and VIS-0248; publisher sources SRC-0132 and SRC-0134. | Publisher images; rights unknown, research review only. | Exploratory | Verify editions and layout credits; check final rights. |
+
+| FIG-04-011 | Author-created coverage bar chart | Chapter 4, exploratory screen | Reports the uneven count by decade for 67 inspected candidate records. | VIS-0250 and the dated exploratory code CSV. | Original thesis graphic; no external visual reproduction. | Descriptive pilot; not prevalence | Rebuild when screen changes and retain denominator and caveats. |
+
+| FIG-04-012 | Publisher-sourced lifestyle cover | Chapter 4, 2021 editorial contrast | Shows a documented ornamental cover alongside the selected Vogue example. | VIS-0251; publisher account SRC-0135. | Publisher image; rights unknown, research review only. | Exploratory | Confirm final reproduction permission or other lawful basis and exact edition. |
+
 ## Final insertion checklist
 
 1. Confirm that the visual is necessary and referred to in the body text.
