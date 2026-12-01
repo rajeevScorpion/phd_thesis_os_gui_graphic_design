@@ -1,5 +1,5 @@
 ---
-active: false
+active: true
 session_id: claude-2026-12-01-ch04-packseries-pre2012
 surface: claude-code-vscode
 model: claude-opus-5-5

@@ -205,3 +205,7 @@ Registered SRC-0149, SRC-0150 and VIS-0356 to VIS-0404 (`packseries_intake_20261
 ## 2026-12-01: DEC-027 broad image-led collection
 
 Recorded DEC-027. Collected 58 shelf and nostalgia-pack images and 218 graphic-design images into local-only folders (manifests and search logs inside). Refreshed the full local intake backup. Nothing registered or coded yet.
+
+## 2026-12-01: Pinterest packaging intake
+
+Collected 908 Pinterest images through the researcher's browser (local-only), reviewed in two AI-assisted passes, created three private Pinterest boards and saved kept pins. Summary in `pinterest_intake_20261201.md`; one AI-generated timeline excluded.

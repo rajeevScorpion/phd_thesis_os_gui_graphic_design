@@ -15,3 +15,4 @@ Rajeev requested local-only copies of research images. The intake subdirectories
 ## 2026-12-01 full intake refresh
 
 All of `incoming_unregistered/` (2,262 files, including packseries_20261201, shelves_20261201 and graphic_portfolio_20261201) copied to `99_archive/local_visual_backups/2026-12-01_intake/`; SHA-256 compared file by file, 0 mismatches. Same drive as the source; an off-drive copy is still advisable.
+- 2026-12-01 (later): pinterest_20261201 (912 files) added to the same backup; checksums compared.
