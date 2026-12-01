@@ -96,6 +96,10 @@ VIS-0276 to VIS-0293 are eighteen visually distinct US Vogue cover thumbnails ac
 
 VIS-0294 to VIS-0312 are nineteen publisher-archive cover thumbnails selected by a pre-specified one-June-issue-per-year rule, source SRC-0142. June 2014 was unavailable. `visual_references/lifestyle_intake_20261201.md` records source URLs, hashes and limitations. These same-title seasonal candidates require diversification and rights checks.
 
+## V&A packaging and environmental-graphics tranche, 2026-12-01
+
+VIS-0313 to VIS-0334 are 22 museum-photograph files forming 20 candidate units (18 included, 2 held: VIS-0314 printed surface unknown, VIS-0324 dated only '21st century'). VIS-0330 is counted with VIS-0329 and VIS-0332 with VIS-0331. Source SRC-0143; selection rule, hashes, exclusions and frame queries in `visual_references/packaging_env_intake_20261201.md`. Rights unresolved (copyright line only).
+
 ## Required record for each asset
 
 | Field | Description |

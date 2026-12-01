@@ -185,3 +185,7 @@ Added a reproducible preparation workflow for university-guided thesis review pr
 ## 2026-12-01 ? Chapter 4 case and decade methods
 
 Added a combined-method diagram, exploratory sample coverage chart, preliminary independently coded media/GUI records, source-documented fashion and travel cover intake and comparative Chapter 4 discussion. Expanded decade working target to 60?70 distinct media artefacts per group at Rajeev?s request. The sample, substantive analysis and 40?45-page target are not complete.
+
+## 2026-12-01: Chapter 4 corpus decision, packaging/environmental tranche and synthesis
+
+Recorded DEC-025 (Chapter 4 corpus is this phase's registered artefacts; earlier paper cited for method only). Registered SRC-0143 and VIS-0313 to VIS-0334 from the V&A collections API with a pre-specified catalogue selection rule and second-stage screen. Appended 20 coded units to the exploratory screen (87 units). Corrected the coverage figure script (bars overflowed) and the stale screen count in Chapter 4. Added Chapter 4 sections on packaging and environmental graphics and an exploratory synthesis with research-question implications. Recorded 17 unverified Indian leads. HTML render and reader-output audit passed.

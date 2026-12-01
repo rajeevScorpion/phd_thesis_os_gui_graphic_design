@@ -33,6 +33,7 @@ Record material scope, method, terminology, structure and production decisions h
 | DEC-023 | 2026-12-01 | Apply APA 7 to thesis proof references in accordance with the supplied KSR requirements. | adopted for proof | University format pack requires APA 7; incomplete source metadata remains subject to verification. | thesis references and derived exports | University requirements |
 
 | DEC-024 | 2026-12-01 | Increase the decade-context working sample beyond 40?50 artefacts per decade and include fashion, lifestyle and travel material. | adopted direction; 60?70 per group is a provisional operational target | Rajeev requested stronger decade-context evidence and greater coverage of lived culture. Treat related versions carefully and avoid changing the six-band frame without reconciliation. | Chapter 4 collection, independent coding and comparison | Rajeev |
+| DEC-025 | 2026-12-01 | Chapter 4's analysed visual corpus is the artefact set gathered and registered in this thesis phase. *From Mimicry to Merger* (SRC-0015) is cited for its method and argument only; its reported 200-artefact and 21-interview results are not reused as thesis evidence, and the chapter no longer frames them as pending reuse. | adopted | Rajeev directed that the artefacts gathered in this phase serve as Chapter 4's material. The current artefacts are not represented as the paper's 200-artefact set, and no artefact set substitutes for the paper's interviews. | Chapter 4; Chapter 2 references to SRC-0015; source register | Rajeev |
 
 ## Pending decisions
 

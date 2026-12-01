@@ -27,3 +27,7 @@ Four independently inspected screenshots are recorded in `ch04_gui_exploratory_c
 The publisher-dated November?December 2021 Architectural Digest India cover adds a consciously ornamental candidate, contrasting with the selected Vogue 2021 cover. The publisher credits cover design to Anita Lal. This contrast challenges a single-style claim for the year but does not establish the prevalence of either style.
 
 The additional 49 US Vogue thumbnails were inspected as contact sheets and coded only for broad image and masthead presence. Colour and fine layout were not systematically assessed. Do not combine this level of observation with detailed codes as though all variables had equal completeness. These archive candidate issues are concentrated within one title; selection bias is substantial.
+
+## Packaging and environmental addition, 1 December 2026
+
+Twenty V&A units (VIS-0313 to VIS-0334, two held) were appended to `ch04_decade_exploratory_codes_20261201.csv` by a one-coder helper pass and spot-checked (VIS-0322, VIS-0333, VIS-0331) in the main session. The screen is now 87 units: 25 (1990s, including hold VIS-0314), 21, 18 and 22, plus VIS-0324 undated. Selection rule and limits: `packaging_env_intake_20261201.md`. The coverage script was corrected to scale bars and stack by stratum; the previous figure clipped every bar.

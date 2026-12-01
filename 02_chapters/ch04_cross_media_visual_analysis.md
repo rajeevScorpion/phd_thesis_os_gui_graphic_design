@@ -1,16 +1,16 @@
 ---
 chapter: 4
 title: Cross-Media Visual Analysis and Comparative Case Studies
-status: evidence-gated scaffold
-source_basis: accepted proposal, evidence protocol and SRC-0015 manuscript
-updated: 2026-09-02
+status: working draft with exploratory synthesis; evidence-gated
+source_basis: accepted proposal, evidence protocol, registered thesis artefacts (DEC-025)
+updated: 2026-12-01
 ---
 
 ## Chapter orientation
 
 This chapter examines possible relationships between OS GUI design language and graphic-design practice through dated and documented comparisons. It does not equate visual resemblance with influence. Each case must distinguish formal similarity, temporal co-occurrence, plausible transmission, documented influence and triangulated influence.
 
-The chapter combines archival GUI evidence with registered visual artefacts and relevant practitioner or documentary material. The working design follows the thesis evidence protocol and is informed by the paper *From Mimicry to Merger*. Its reported 200-artefact and 21-interview study is not yet reused as thesis evidence because the underlying registers, recordings, coding materials and ethics records have not been supplied.
+The chapter combines archival GUI evidence with registered visual artefacts and relevant practitioner or documentary material. The working design follows the thesis evidence protocol and draws its phased reading of print–digital relations from the paper *From Mimicry to Merger*. The material analysed here is the artefact set gathered and documented for this thesis: magazine covers, advertisements, branding, packaging and environmental graphics, each recorded with its date basis, source and limitations, together with a separately documented Windows GUI lane.
 
 ## Analytical design
 
@@ -40,9 +40,9 @@ The coding procedure separates three questions. First, what is visible in the re
 
 The visual record separates typography and hierarchy, colour organisation, image treatment, geometry, spatial grouping and apparent depth or material. It also records the region inspected and whether an attribute is unclear or not applicable. A photographic shadow, an illustrated shadow and an actual raised printed surface are different observations. Similarly, a magazine's static headline and a GUI command may share a visual form while performing different functions. Exact typeface names, colour values and original production techniques are not inferred from an inadequate reproduction.
 
-An initial independent screen records twelve candidate images: three assigned to the 1990s, four to the 2000s, two to the 2010s and three to 2020–2025. These counts describe only this exploratory screen, shown in @fig-ch04-screen-coverage; they are not estimates of the wider collection or visual culture. Forty-nine of these records are US Vogue archive thumbnails, selected at fixed issue addresses and given only coarse image-level coding. The screen is thus heavily concentrated in one title [@voguearchive1998; @voguearchive2020]. Editorial covers, branding and advertising appear, while packaging and environmental graphics are absent. One coder recorded the images, and some dates, editions and makers remain uncertain.
+The independent exploratory screen records 87 candidate units. Twenty-five are assigned to the 1990s, 21 to the 2000s, 18 to the 2010s and 22 to 2020–2025; one packaging item is held without a decade because the museum dates it only to the twenty-first century, and one 1990s box is held because its printed surface is not documented. These counts describe only the screen shown in @fig-ch04-screen-coverage; they are not estimates of the wider collection or of visual culture. Sixty-three units are editorial covers, and 49 of those are US Vogue archive thumbnails selected at fixed issue addresses and given only coarse image-level coding [@voguearchive1998; @voguearchive2020]. Packaging (18 units) and environmental graphics (2 units) come from a museum collection, while advertising (3) and branding (1) remain thin. The screen is therefore concentrated in one medium and, within it, one title. One coder recorded the images, and some dates, editions and makers remain uncertain.
 
-![Count of sixty-seven candidate images in the exploratory screen by decade.](../figures/chapter-04-screen-coverage-v4.png){#fig-ch04-screen-coverage fig-alt="Horizontal bars for a purposive exploratory screen: eighteen candidates from the 1990s, fifteen from the 2000s, thirteen from the 2010s and twenty-one from 2020 to 2025."}
+![Candidate units in the exploratory screen by decade and medium.](../figures/chapter-04-screen-coverage-v5.png){#fig-ch04-screen-coverage fig-alt="Stacked horizontal bars for a purposive exploratory screen: 25 units in the 1990s, 21 in the 2000s, 18 in the 2010s and 22 in 2020 to 2025. Editorial covers form the largest segment in every decade; packaging, advertising, branding and environmental graphics form smaller segments."}
 
 Within this screen, a 1999-reported film poster combines photographic figures with vertical character marks and a large title. A 2001-labelled technology-magazine cover combines a portrait and device imagery with several levels of cover text. A 2009-reported film poster combines photographs with handwritten-style lettering and a paper-like background. A 2025-reported outdoor campaign uses large dark lettering across a pale, irregular board. These are descriptions of individual candidate images; the seller's poster date, specific editions, designer credits and the outdoor photograph's precise date remain to be checked [@posteritati1999matrix; @digit2001cover; @pgda2009threeidiots; @shaw2025britannia]. The small, uneven screen cannot support a decade-level distribution, trend or correlation.
 
@@ -74,6 +74,38 @@ Three travel covers from a publisher-selected retrospective provide another test
 ![June 2002 travel cover.](../figures/chapter-04-travel-03.jpg){fig-alt="Magazine cover framing a tropical beach-house scene in a dark border."}
 
 Travel-magazine cover candidates, September 1999, October 1999 and June 2002, as reproduced in the publisher's retrospective [@walden2017travellercovers]. Publisher selection, exact edition, cover-layout credit and reproduction rights limit their use; they are shown for research review.
+:::
+
+### Packaging and environmental graphics
+
+Packaging and environmental graphics were absent from the first screen. They were added from the Victoria and Albert Museum's collection catalogue, which records a production date, maker, place and materials for each object and provides a photograph of it [@vam2026collections]. The selection used catalogue fields rather than appearance. Object-type searches for packaging and sign records made between 1990 and 2025 were limited to one unit per maker in each medium and decade, to a maximum of ten, and were filled across places of origin before any other ordering. A second screen read each catalogue description and retained only containers, carriers, labels, display cards and signs made for a product, venue or event. Studio ceramics, glassware, sculptures, prototypes and fashion bags that matched the object-type searches were excluded at this stage. The result is 20 units, of which 18 are included and two are held.
+
+This source has its own bias. A design museum collects work that is authored, commissioned or historically notable, so the tranche over-represents artists' and cultural institutions' packaging relative to everyday commercial packs. Its catalogue places are predominantly British. Only two packaging records in the search frame are associated with India, and both are included. Environmental graphics are represented by two signs, which is too few to describe that medium in any decade. A museum photograph shows a collected object, often worn or flattened, rather than the package on a shelf or the sign in its street.
+
+Within these limits, the tranche records several distinct ways of organising a package surface. Some carriers rely almost entirely on lettering. A department-store bag for Vinçon, catalogued as about 1993, places a slogan by Barbara Kruger in white on a red panel over a halftone photograph, beneath a large store name; the museum notes that the image reproduces a 1987 collage, so the bag's date and the image's date differ. A 2019 supermarket bag from Vancouver carries a large orange slogan in condensed capitals, with a smaller instruction to bring a reusable bag and the store name smallest. A 2007 cotton tote by Anya Hindmarch carries its campaign message in stitched lettering. Other items are led by imagery: a Mattel doll box catalogued as made in India in 1998 frames the product behind a transparent window; a cosmetics tube from about 2000 carries an illustrated figure; a 2002 artist's carrier bag sets a photograph within a printed panel; the 2018 Xbox Adaptive Controller box shows a photograph of the product above a coloured band.
+
+These objects require a refinement of the depth and material code. A box, bottle, tube or bag has physical volume, whereas its printed surface is usually planar. Depicted depth appears separately, for example in the oblique product photograph on the Xbox box or in the painted scene of a cosmetics display card from about 2000. Recording physical form, printed surface and depicted depth as different observations prevents a package's real volume being mistaken for a pictorial depth cue of the kind discussed for interface icons.
+
+The two items associated with India also show why place, maker and design authorship need separate fields. The museum records the Mattel box as made in India; that is a place of manufacture, not evidence of Indian design authorship. The 2003 Card Aid carrier bag was made in Mysore from recycled *Times of India* newsprint and overprinted in red with a charity advertisement. The newspaper text, including a headline about Bollywood awards, is incidental material rather than part of the design. The samosa packets from 2020 and 2021, from Sofia Karim's project, adopt the folded scrap-paper packet used for South Asian street food to carry protest portraits and slogans. They are an artists' project in a vernacular packaging format, not a commercial pack.
+
+The two signs differ in kind. The sign for the Blue Note club in London, which the catalogue states hung over the entrance from 1993 to 1999, has raised lettering on a layered oval panel with visible rivets and worn paint. A 2010 festival sign by Keith Khan is a flat black cut-out silhouette with no text. Neither is photographed in place, and two signs cannot represent environmental graphics as a field.
+
+One included item has a particular bearing on the GUI comparison. The Xbox Adaptive Controller packaging is a Microsoft product. Any resemblance between it and Windows interface graphics could arise within one organisation's identity and design system, so it is not an independent instance of interface language moving into packaging. It is retained as a same-organisation control, which is a different evidential category from the other objects in this tranche.
+
+::: {#fig-ch04-packaging layout-ncol=3}
+![Department-store carrier bag, about 1993.](../figures/chapter-04-packenv-01.jpg){fig-alt="Paper carrier bag with a large store name at the top and a white slogan on a red panel over a black-and-white photograph of a hand."}
+
+![Charity carrier bag made from newsprint, 2003.](../figures/chapter-04-packenv-02.jpg){fig-alt="Paper bag made from newspaper pages, overprinted in red with a Christmas tree and the words Card Aid."}
+
+![Game-controller packaging, 2018.](../figures/chapter-04-packenv-03.jpg){fig-alt="White product box with a photograph of a flat controller with two large round black buttons and a green band at the base."}
+
+![Supermarket plastic bag, 2019.](../figures/chapter-04-packenv-04.jpg){fig-alt="Translucent plastic bag printed with a large orange slogan in condensed capitals."}
+
+![Samosa packet from an artists' project, 2020.](../figures/chapter-04-packenv-05.jpg){fig-alt="Small folded paper packet printed with a black high-contrast portrait and the words Free Ruhul."}
+
+![Club sign, in use 1993 to 1999.](../figures/chapter-04-packenv-06.jpg){fig-alt="Worn dark oval sign with raised cream letters reading Blue Note."}
+
+Selected packaging and environmental-graphics candidates from the Victoria and Albert Museum collection, chosen to show the range of the tranche rather than a representative set [@vam2026collections]. Dates are museum catalogue dates. Images are museum photographs of collected objects; reproduction rights remain to be confirmed.
 :::
 
 ### Integrating cases, decades and Windows evidence
@@ -228,3 +260,31 @@ The functions of apparently comparable marks also differ: application icons supp
 These observations are provisional and based on one coder and a small convenience sample; they do not establish a conclusion about wider graphic-design practice or bidirectional influence. The advertisement issues and creators require corroboration, and the GUI image is a cropped, annotated reproduction.
 
 <!-- [GAP: Independently corroborate advertisement issues and creators, and obtain an unannotated full-desktop GUI reproduction before accepting these as final cases.] -->
+
+## Synthesis of the exploratory analysis
+
+The analysis in this chapter rests on 87 candidate media units recorded independently of any GUI comparator, four separately described Windows GUI reproductions, Microsoft's own design documentation and one three-item advertising pilot. The material is purposive, concentrated in editorial covers and coded by one person. The synthesis below therefore reports what the recorded material shows and what it does not yet permit; it does not estimate prevalence, correlation or influence.
+
+### What the recorded material shows
+
+First, contrasting visual approaches coexist within the same period. In 2021, a reduced Vogue India cover with a single portrait and few text groups sits alongside an *Architectural Digest India* cover built from layered ornament. Text-led carrier bags occur at both ends of the range: a department-store bag from about 1993 and a supermarket bag from 2019 each make a slogan the main graphic content. Within single titles, the travel and fashion covers vary in the placement and scale of masthead, image and headline from issue to issue. Any account that assigns one visual language to a decade, or to the period of a Windows release, has to explain this coexistence rather than set it aside.
+
+Second, the media differ in ways that affect comparison. Covers, advertisements and printed labels are planar surfaces viewed at a distance or on a page. Packages are volumes whose printed faces wrap around a physical form, and signs are installed objects with their own material depth. A GUI element is a control or display region within an interactive screen. The coding therefore separates physical form, printed surface and depicted depth, and records function alongside appearance. Without that separation, the real volume of a box or the raised lettering of a sign could be miscounted as the same kind of depth cue as a rendered icon.
+
+Third, the documented pathways found so far run from graphic design into the interface. Microsoft's account of the Windows 8 logo names the International Typographic Style and a collaboration with Pentagram [@moreau2012windowslogo], and its account of Windows 10 icon development describes exploration of Swiss graphic design, Dutch product design and modern architecture [@aul2015windows1010130]. No screened media artefact is accompanied by a brief, designer statement or other record showing that its designers drew on a Windows interface. The one Microsoft object in the media screen, the Xbox Adaptive Controller packaging, is a same-organisation case and cannot test transmission between independent fields.
+
+Fourth, chronology constrains some interpretations without settling them. The 2017 Samsung advertisement predates the 2021 Windows 11 preview used as its comparator, so that build cannot be its source. Later artefacts can postdate a release without any evidence that their designers saw or used it. Ordering is a necessary condition for a proposed influence, not a demonstration of one.
+
+### Implications for the research questions
+
+For RQ1, which asks how shifts in OS GUI aesthetics influenced graphic-design trends in non-digital media, the present evidence does not establish an influence. It shows that the selected non-digital material contains contrasting approaches within the same years, which a release-led explanation would have to account for, and it identifies the kinds of documentary evidence that an influence claim would require.
+
+For RQ1.1, no correlation between specific Windows elements and contemporaneous print or web changes has been estimated. The prerequisites are not yet met: the media attributes are recorded in descriptive text rather than as comparable coded variables, the Vogue thumbnails carry only coarse codes, observations are concentrated in one medium and one title, and there is no second coder.
+
+For RQ1.2, the GUI lane documents a change in Microsoft's own guidance and interfaces between the Vista and Windows 7 era of rendered icons with perspective and gradients, the Windows 8 tile-based Start screen and the later revision of Windows 10 icons [@microsofticonsdesignbasics; @walter2012windows8preview; @aul2015windows1010130]. Whether this redefined visual hierarchy in editorial layouts and branding cannot be judged from the present editorial codes, which describe the ordering of masthead, image and text in individual covers but were not designed to measure hierarchy consistently across the XP to Windows 8 interval.
+
+For RQ2 and RQ2.1, the documented evidence supports a graphic-design-to-interface pathway for particular Windows design processes. Adoption of OS-driven principles in branding and environmental graphics has not been documented in this material, and with one branding unit and two signs the screen cannot test it.
+
+### Limits and the work that remains
+
+The screen is purposive and uneven. Sixty-three of its 87 units are editorial covers, 49 from one title, and the packaging tranche reflects a museum's collecting priorities. Most image-level dates, design credits and reproduction rights still require confirmation, and the GUI reproductions lack independently established builds and capture dates. A second coder, comparable coded variables and a larger, more varied set of branding, advertising, packaging and environmental artefacts, particularly from India, are needed before any distribution, association or lead-lag pattern can be examined. Where a specific pathway is proposed, it will require documentary evidence of the kind available for the Windows 8 and Windows 10 design accounts. These conditions define what the following chapters can draw from Chapter 4: a tested recording method, a set of documented contrasts and controls, and a clear statement of which questions remain open.

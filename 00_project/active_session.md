@@ -1,14 +1,14 @@
 ---
-active: false
-session_id: codex-2026-12-01-chapter4
-surface: codex-app
-model: gpt-6
+active: true
+session_id: claude-2026-12-01-ch04-packaging-environmental
+surface: claude-code-vscode
+model: claude-opus-5-5
 reasoning_effort: standard
-task: Chapter 4 collection, analysis, visual method and checkout
+task: Chapter 4 decade candidate set, packaging and environmental-graphics tranche (collection, provenance, registration)
 started_at: 2026-12-01
 last_updated: 2026-12-01
 ---
 
 # Active session
 
-Session checked out; Chapter 4 remains in progress.
+Claude Code session collecting and registering packaging and environmental-graphics candidates for the Chapter 4 decade route. Intended writes: new intake folder and inventory in `04_assets/visual_references/`, source and asset registers, exploratory codes CSV, project state, handoff and logs. No chapter prose without Rajeev's request.

@@ -1,14 +1,14 @@
 ---
 
-Stopped at: Chapter 4 expanded with an evidence-gated two-method design, 67 exploratory media records and four separately inspected GUI records. The full target and final synthesis remain incomplete; current university-guided proof places Chapter 4 at 21 pages and has panel/table layout defects. Rajeev requested checkout after work and will be away.
+Stopped at: DEC-025 makes this phase's registered artefacts Chapter 4's corpus (the earlier paper is cited for method only). A V&A packaging and environmental-graphics tranche (SRC-0143, VIS-0313 to VIS-0334, 20 units) was selected by catalogue rule, coded by a Sonnet helper and spot-checked, and added to the screen (now 87 units). The coverage figure was rebuilt correctly, and Chapter 4 gained a packaging/environmental section and an exploratory synthesis tied to the research questions. Render and audit passed. Chapter 4 is about 6,600 words, short of 40 to 45 pages. Helpers used: Sonnet (V&A collection, image coding), Haiku (Indian leads search); outputs verified in the main session.
 
-Next step: continue building a diverse 60?70-distinct-artefact candidate set per contextual decade, particularly non-editorial categories and underrepresented regions, then source-check and independently code both lanes, reconcile the original six-band sample with the decade sample, perform bounded comparisons and produce a corrected 40?45-page chapter only as evidence allows. Read `00_project/ch04_decade_context_plan.md`, `04_assets/visual_references/lifestyle_intake_20261201.md`, `04_assets/visual_references/ch04_decade_exploratory_analysis_20261201.md` and Chapter 4 first. Preserve 1990?1997 as context and 2020?2025 as an incomplete window. No reliable correlation, prevalence or influence finding is yet established.
+Next step: verify the Indian leads in `04_assets/visual_references/india_pack_env_leads_20261201.md` and collect dated Indian branding, advertising, packaging and environmental artefacts to reduce editorial dominance; convert screen codes into comparable variables; seek a second coder; rebuild the Word/PDF proof to fix the Chapter 4 panel and table breaks. Do not report prevalence, correlation or influence from the present screen.
 
-date: 2026-11-26
-originating_surface: codex-app
-main_model: gpt-6
+date: 2026-12-01
+originating_surface: claude-code-vscode
+main_model: claude-opus-5-5
 reasoning_effort: standard
-subagents: none
+subagents: sonnet (V&A collection; image coding), haiku (web leads)
 ---
 
 # Session Handoff

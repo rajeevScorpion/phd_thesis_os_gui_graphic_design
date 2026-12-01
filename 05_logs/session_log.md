@@ -176,3 +176,7 @@ Prepared university-template-guided Word and PDF review proofs, applied APA 7, c
 ## 2026-12-01 ? Chapter 4 decade context and checkout
 
 Rajeev requested a 40?45-page chapter integrating case sampling and decade-context analysis, expanded the sample target and requested lifestyle, fashion and travel sources. Collected 77 new image references with issue-level metadata and local backup, built 67 exploratory media records and four independent GUI records, added three publisher sources plus archive series, diagrams, a coverage figure, comparisons and manuscript illustrations. One-coder screening and concentrated editorial sources preclude prevalence, correlation or influence findings. HTML render and reader-output audit passed. University proof places Chapter 4 at 21 pages and contains panel/table layout defects. The 60?70 target per decade and completed chapter remain open; no subagents used.
+
+## 2026-12-01: Claude Code, Chapter 4 corpus and synthesis
+
+Rajeev asked to finish Chapter 4 and to treat this phase's artefacts as its material (DEC-025). Opus planned and reviewed; Sonnet helpers collected the V&A tranche and coded 20 units; a Haiku helper gathered Indian leads. Main session screened, registered, spot-checked, drafted the packaging/environmental and synthesis sections, fixed the coverage figure and rendered. Chapter 4 is about 6,600 words; the 40 to 45 page target and Indian, non-editorial coverage remain open. No prevalence, correlation or influence finding.

@@ -115,11 +115,35 @@
     },
     {
       "source": "04_assets/visual_references/ch04_screen_coverage.png",
-      "destination": "figures/chapter-04-screen-coverage-v4.png"
+      "destination": "figures/chapter-04-screen-coverage-v5.png"
     },
     {
       "source": "04_assets/visual_references/incoming_unregistered/lifestyle_20261201/ad_india_nov_dec_2021_hero.jpg",
       "destination": "figures/chapter-04-lifestyle-ad2021.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/packaging_env_20261201/vam_O72123_i_shop_therefore_i_am.jpg",
+      "destination": "figures/chapter-04-packenv-01.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/packaging_env_20261201/vam_O107199_card_aid_carrier_bag.jpg",
+      "destination": "figures/chapter-04-packenv-02.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/packaging_env_20261201/vam_O1506283_xbox_adaptive_controller_packa.jpg",
+      "destination": "figures/chapter-04-packenv-03.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/packaging_env_20261201/vam_O1532246_plastic_bag.jpg",
+      "destination": "figures/chapter-04-packenv-04.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/packaging_env_20261201/vam_O1681869_samosa_packet.jpg",
+      "destination": "figures/chapter-04-packenv-05.jpg"
+    },
+    {
+      "source": "04_assets/visual_references/incoming_unregistered/packaging_env_20261201/vam_O1785668_sign_for_the_blue_note_club.jpg",
+      "destination": "figures/chapter-04-packenv-06.jpg"
     }
   ]
 }
