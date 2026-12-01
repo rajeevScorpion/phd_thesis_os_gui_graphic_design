@@ -123,3 +123,7 @@ Checkout 2026-11-25 15:58 IST (historical): workspace `D:/PHD/phd_thesis_os_gui_
 ## Next recommended task
 
 Develop the Chapter 4 cross-media visual-analysis work unit while retaining paper-level evidence boundaries throughout.
+
+## 2026-12-01: University-guided Word and PDF proof
+
+Generated local-only review exports in `06_exports/proofs/Thesis_Proof_Review.docx` and `Thesis_Proof_Review.pdf`. The PDF is 70 pages: preliminary pages 1?16, chapters 17?64, references 65?68, and placeholder end matter 69?70. Used university-provided templates and APA 7; kept unsigned front matter and incomplete chapters visible as such. Checked rendered figures, updated contents and list page numbers, and audited reader-facing text and DOCX external links for internal paths and identifiers. Figures and citation metadata still require provenance, rights and completeness checks. Confirm final pagination and university chapter numbering before submission. Preparation helpers are `06_exports/prepare_thesis_proof.py` and `06_exports/finalise_thesis_proof.py`; the final document fields and PDF were updated with LibreOffice.

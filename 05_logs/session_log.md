@@ -168,3 +168,7 @@
 - 2026-11-30: Rajeev requested an illustrated Chapter 3 and use of his relevant paper. Located and inspected the taskbar and dark-mode manuscripts, checked primary release records, registered 11 review images and expanded the chapter with six figure panels and two tables. Extracted a source-labelled XP image from an all-rights-reserved manual for local draft review. Full HTML render and citation/record checks passed; provenance, rights, corpus coding and scope alignment remain open. No subagents.
 
 - 2026-11-30: Rajeev imposed a binding rule against linking thesis documents to repository records. Removed reader-facing internal links, operational codes and project dashboard text; preserved source records and evidence limitations. Added neutral local figure copies, a render filter and an automatic HTML reader-output audit. Word/PDF require a separate audit. No subagents.
+
+## 2026-12-01 ? University-guided thesis proof
+
+Prepared university-template-guided Word and PDF review proofs, applied APA 7, corrected Chapter 3 table numbering, updated contents and lists, adjusted figure widths, visually inspected layouts and audited reader-facing output for internal links and identifiers. Final PDF: 70 pages. The export contains unfinished chapters, certificates and metadata; it is not submission-ready. Outputs remain local because the proof contains source visuals.

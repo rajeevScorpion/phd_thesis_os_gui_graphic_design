@@ -5,7 +5,7 @@
   },
   "citation": {
     "style": "apa-7",
-    "csl": null
+    "csl": "01_sources/csl/apa.csl"
   },
   "project": {
     "kind": "thesis",
@@ -35,11 +35,40 @@
     "spelling": "indian",
     "no_contractions": true,
     "ai_register": true,
-    "protected_terms": ["OS GUI", "OS UI", "Windows 95", "Windows 8 Metro", "Vista/Aero", "macOS Big Sur", "Windows 11", "Aqua"]
+    "protected_terms": [
+      "OS GUI",
+      "OS UI",
+      "Windows 95",
+      "Windows 8 Metro",
+      "Vista/Aero",
+      "macOS Big Sur",
+      "Windows 11",
+      "Aqua"
+    ]
   },
   "harvest": {
-    "allow_domains": ["docs.anthropic.com", "developers.openai.com", "quarto.org"],
-    "deny_terms": ["Interface Innovation", "Design Language", "OS GUI", "Graphic Design Practices", "Rajeev", "Kumar", "Unitedworld", "Karnavati", "KSR", "202204023", "taskbar", "dark-mode paper", "Windows 8 Metro", "Aqua", "Aero"]
+    "allow_domains": [
+      "docs.anthropic.com",
+      "developers.openai.com",
+      "quarto.org"
+    ],
+    "deny_terms": [
+      "Interface Innovation",
+      "Design Language",
+      "OS GUI",
+      "Graphic Design Practices",
+      "Rajeev",
+      "Kumar",
+      "Unitedworld",
+      "Karnavati",
+      "KSR",
+      "202204023",
+      "taskbar",
+      "dark-mode paper",
+      "Windows 8 Metro",
+      "Aqua",
+      "Aero"
+    ]
   },
   "capture": "batch",
   "harvest_outbox": "tracked",

@@ -177,3 +177,7 @@
 - 2026-11-30: Expanded Chapter 3 into an illustrated historical and archetypal working draft with 11 registered visual references, source-checked Windows chronology, provisional archetype table and taskbar/dark-mode manuscript reuse audit. Recorded source-specific rights and open evidence gates.
 
 - 2026-11-30: Recorded DEC-022 and removed repository links, internal codes and operational material from reader-facing manuscript output. Added local presentation-figure mapping, source-comment filtering and an automated HTML link and content audit; retained evidence and reproduction gates internally.
+
+## 2026-12-01 ? Proof exports
+
+Added a reproducible preparation workflow for university-guided thesis review proofs, APA 7 formatting, Chapter 3 table numbering correction and local-only proof output exclusion. Generated and inspected Word and PDF review copies; the PDF has 70 pages.

@@ -1,5 +1,6 @@
 # Generated thesis website output
 06_exports/site/
+/06_exports/proofs/
 
 # Local presentation copies of research images; originals remain in local intake.
 /figures/

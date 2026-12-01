@@ -30,6 +30,8 @@ Record material scope, method, terminology, structure and production decisions h
 | DEC-021 | 2026-11-30 | Prioritise Windows GUI examples and analysis as the primary operational focus; retain selected macOS material as supporting historical context where useful. | adopted operational focus; proposal alignment review open | Rajeev clarifies his intended Windows focus and supplies market-share context. The accepted RO1 explicitly includes Windows and macOS; no registered objective, question or formal scope is silently altered. Market usage is selection context, not evidence of influence. | GUI collection; decade plan; methodology alignment; Chapters 1-4 | Rajeev |
 | DEC-022 | 2026-11-30 | Reader-facing thesis documents and all final exports must not link to or reveal the repository, its internal files, asset IDs or production records. | binding | Rajeev explicitly requires a thesis presentation with no links back to the repository. Maintain academic citations, figure references, provenance and unresolved evidence checks in the research records, while stating substantive limitations in appropriate thesis prose. | all chapters; title page; HTML, Word and PDF exports; output audit | Rajeev |
 
+| DEC-023 | 2026-12-01 | Apply APA 7 to thesis proof references in accordance with the supplied KSR requirements. | adopted for proof | University format pack requires APA 7; incomplete source metadata remains subject to verification. | thesis references and derived exports | University requirements |
+
 ## Pending decisions
 
 | ID | Decision required | Evidence/confirmation needed |

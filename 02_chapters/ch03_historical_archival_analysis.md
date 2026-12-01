@@ -166,7 +166,7 @@ Contemporary interface language is also increasingly connected to accessibility 
 
 The chronology developed here identifies several recurring dimensions: desktop metaphor, task orientation, geometry, material depth, iconography, typography, colour, spatial organisation, hierarchy, imagery, affordance and adaptivity. These are not a set of predetermined trends that graphic design must follow. They are historically situated interface conditions and visual languages that can be used to structure later comparison. The Chapter 4 codebook will record these dimensions consistently, while preserving `not applicable` for interaction-only fields in a static graphic artefact.
 
-**Table 3.2**
+**Table 3.1**
 
 *Working archetypes and visual attributes for comparison*
 
@@ -181,7 +181,7 @@ The chronology developed here identifies several recurring dimensions: desktop m
 
 <!-- claims: CLM-0008, CLM-0009, CLM-0014, CLM-0015, CLM-0016, CLM-0017 -->
 
-**Table 3.1**
+**Table 3.2**
 
 *Selected Windows consumer-release chronology*
 

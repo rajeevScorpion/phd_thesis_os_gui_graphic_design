@@ -97,3 +97,7 @@ The researcher-supplied structured working copy is now registered as SRC-0017. I
 - Visual resemblance establishes influence or causation.
 - The 150-artefact target has been met.
 - Reported project progress is verified thesis evidence.
+
+## University-guided proof export (2026-12-01)
+
+A local Word and PDF review proof has been generated with 70 PDF pages: 16 preliminary pages, chapters on pages 17?64, references on pages 65?68, and two placeholder end-matter pages. This is a proof of the current draft, not a submission-ready thesis or 70 pages of completed research. It includes 21 manuscript visuals and the university mark; front matter requiring researcher or institutional completion remains unsigned. The proof uses APA 7, and citation metadata and visual provenance/permissions remain to be verified. The accepted seven-chapter structure remains in place; university confirmation of final chapter numbering remains pending. The proof was checked for repository links and internal identifiers.

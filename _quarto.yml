@@ -41,3 +41,4 @@ format:
 
 execute:
   freeze: auto
+csl: 01_sources/csl/apa.csl
