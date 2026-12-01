@@ -4,7 +4,7 @@ session_id: claude-2026-12-01-ch04-packaging-environmental
 surface: claude-code-vscode
 model: claude-opus-5-5
 reasoning_effort: standard
-task: Chapter 4 decade candidate set, packaging and environmental-graphics tranche (collection, provenance, registration)
+task: Chapter 4 decade candidate set: V&A packaging and environmental tranche (done), Indian collection tranche (in progress), registration, coding and chapter integration
 started_at: 2026-12-01
 last_updated: 2026-12-01
 ---

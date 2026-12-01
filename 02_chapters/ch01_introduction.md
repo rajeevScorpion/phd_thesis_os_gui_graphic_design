@@ -107,7 +107,7 @@ The working historical period is 1998 to 2025. Earlier interfaces are used only 
 
 The study does not assume that an interface feature causes a graphic-design trend. It distinguishes visual juxtaposition, sequence, association, transmission, mechanism evidence and replication across cases. It also retains rival explanations such as design-software defaults, corporate design systems, mobile conventions, accessibility standards, cultural revivals, economic conditions and media-specific production requirements.
 
-The final empirical scope depends on the available corpus, survey, interview and Delphi records. Participant numbers, coding reliability, consensus levels and findings cannot be established until the supporting records are available for verification. Similarly, the visual corpus will be built from materials supplied by the researcher and directly checked sources. These are evidence limits, not weaknesses to conceal.
+The final empirical scope depends on the available corpus, survey, interview and Delphi records. Participant numbers, coding reliability, consensus levels and findings cannot be established until the supporting records are available for verification. Similarly, the visual corpus will be built from collected materials and directly checked sources. These are evidence limits, not weaknesses to conceal.
 
 Table 1.1 summarises the controlled scope and evidence boundaries used throughout the thesis.
 
@@ -118,7 +118,7 @@ Table 1.1 summarises the controlled scope and evidence boundaries used throughou
 
 | Dimension | Controlled position | Evidence implication |
 |---|---|---|
-| Principal study object | Windows and macOS desktop OS GUIs | Use dated interface records, official guidance and registered screenshots or reconstructions. |
+| Principal study object | Windows and macOS desktop OS GUIs | Use dated interface records, official guidance and documented screenshots or reconstructions. |
 | Historical frame | 1998 to 2025, with earlier material used only as context | Compare documented changes at defined release or era boundaries. |
 | Primary graphic-media strata | Branding, editorial and print, advertising and campaign, packaging and environmental graphics | Use independently produced and dated artefacts. Do not treat one iconic example as a trend. |
 | Digital comparator | Web and interactive work, retained separately for RQ1.1 | Do not merge this evidence with the primary non-digital corpus. |

@@ -23,4 +23,4 @@ This chapter develops an evidence-grounded framework for considering whether a c
 
 ## Use and limits
 
-The framework is a disciplined synthesis device rather than a trend checklist. It should make its assumptions visible and preserve negative cases. Its future evaluation could include retrospective applications, independent visual corpora, practitioner review or longitudinal observation, but none of these are represented here as completed validation.
+The framework is a disciplined synthesis device rather than a trend checklist. It makes its assumptions visible and preserves negative cases. Its future evaluation could include retrospective applications, independent visual corpora, practitioner review or longitudinal observation, but none of these are represented here as completed validation.

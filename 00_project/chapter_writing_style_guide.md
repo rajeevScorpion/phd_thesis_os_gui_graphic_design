@@ -52,3 +52,7 @@ Before saving chapter prose, check that it:
 ## Revision approach
 
 First draft for argument and evidence. Second pass for clarity, natural flow and source control. Final pass for the mechanical rules above. Do not introduce errors merely to make the text look human. Human quality comes from a precise argument, proportionate confidence and an individual scholarly voice.
+
+## Audience-facing prose at every stage (DEC-026, binding)
+
+Each chapter must make sense to an examiner or supervisor whenever it is read, even while work continues. Write about the study, its data, method and analysis in academic register. Do not name the researcher as the actor of working steps ("Rajeev's grouping", "the researcher supplied"), and do not use production vocabulary ("tranche", "held", "candidate pool", "intake", "working target", "this session", "pending registration"). State limitations as method or limitation statements (for example "the sample is purposive", "dates are catalogue dates", "reproduction rights have not been cleared"). Keep IDs, holds, helper use and file paths in internal records only.

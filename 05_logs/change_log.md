@@ -189,3 +189,7 @@ Added a combined-method diagram, exploratory sample coverage chart, preliminary 
 ## 2026-12-01: Chapter 4 corpus decision, packaging/environmental tranche and synthesis
 
 Recorded DEC-025 (Chapter 4 corpus is this phase's registered artefacts; earlier paper cited for method only). Registered SRC-0143 and VIS-0313 to VIS-0334 from the V&A collections API with a pre-specified catalogue selection rule and second-stage screen. Appended 20 coded units to the exploratory screen (87 units). Corrected the coverage figure script (bars overflowed) and the stale screen count in Chapter 4. Added Chapter 4 sections on packaging and environmental graphics and an exploratory synthesis with research-question implications. Recorded 17 unverified Indian leads. HTML render and reader-output audit passed.
+
+## 2026-12-01: Audience-facing language pass and packaging correlation design
+
+Recorded DEC-026 (audience-facing prose at every stage; active correlation testing with packaging surface graphics as primary evidence) and added it to the style guide. Applied an audience-facing revision to Chapters 1, 3, 4, 5, 6 and 7 (62 passages; citations, labels, numbers and comments verified unchanged; two wording corrections made in review). Added `00_project/ch04_pack_correlation_design.md`. HTML render and reader-output audit passed.

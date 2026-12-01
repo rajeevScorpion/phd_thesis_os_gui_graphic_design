@@ -8,15 +8,15 @@ updated: 2026-11-30
 
 ## Chapter orientation
 
-This chapter develops a working history of OS GUI design language for the thesis. Its purpose is not to treat interface history as a smooth movement from old to new, or to assume that an operating system directly determines graphic-design change. It identifies significant platform shifts, the visual and interaction principles associated with them and the conditions that later comparison must take into account. The resulting chronology supports RQ1 and provides historical inputs for the forecasting framework in Chapter 6.
+This chapter develops a history of OS GUI design language for the thesis. Its purpose is not to treat interface history as a smooth movement from old to new, or to assume that an operating system directly determines graphic-design change. It identifies significant platform shifts, the visual and interaction principles associated with them and the conditions that later comparison must take into account. The resulting chronology supports RQ1 and provides historical inputs for the forecasting framework in Chapter 6.
 
-The primary focus of this working chapter is the Windows desktop GUI from Windows 98 to Windows 11, with earlier Windows material supplying context. Selected macOS examples provide a supporting comparison of desktop appearance and system coherence. This operational emphasis reflects the researcher's direction; the accepted proposal also names macOS, and the final methodological alignment remains to be documented. Mobile systems, web design systems and spatial interfaces are contextual comparators rather than replacements for the desktop focus.
+The primary focus of this working chapter is the Windows desktop GUI from Windows 98 to Windows 11, with earlier Windows material supplying context. Selected macOS examples provide a supporting comparison of desktop appearance and system coherence. This operational emphasis is a scope choice; the accepted proposal also names macOS, and the relationship between the two scopes has not yet been documented. Mobile systems, web design systems and spatial interfaces are contextual comparators rather than replacements for the desktop focus.
 
 Historical platform accounts require care. Corporate release records reliably document stated features, release positioning and official design language. They do not independently prove usability, public reception or cross-media influence. The chapter therefore describes interface changes first. Claims about their circulation into branding, editorial work, packaging or environmental graphics remain for the evidence-controlled case analysis in Chapter 4.
 
 The term archetype is used here as a provisional analytical grouping of recurring visual and functional arrangements, rather than a claim that interfaces belong to exclusive periods. The chapter considers the task-oriented desktop, material and depth cues, typographic and tile-based organisation, and adaptable system appearance. A single interface can exhibit several of these qualities at once. Colour, geometry, icon form, depth, typography, spatial organisation and interaction role are examined separately so that the label does not replace visual description.
 
-The image panels combine researcher-supplied screenshots with source-documented reference images. They are illustrative examples, not a representative sample or proof of a default interface. Captions identify visible version labels and source limitations. The supplied screenshots' original capture dates and creators remain to be established; operating-system release dates are not automatically dates of the pictured screen.
+The image panels combine collected screenshots with source-documented reference images. They are illustrative examples, not a representative sample or proof of a default interface. Captions identify visible version labels and source limitations. The original capture dates and creators of the collected screenshots have not been established; operating-system release dates are not automatically dates of the pictured screen.
 
 ## Desktop metaphor and early graphical conventions
 
@@ -38,22 +38,22 @@ For the present study, the Windows 95 period offers a baseline for coding hierar
 
 <!-- claims: CLM-0008 -->
 
-Microsoft announced Windows 98 availability in June 1998 [@microsoft1998windows98]. The classic desktop panel in @fig-ch03-classic illustrates the familiar arrangement of icons on a coloured field, a lower taskbar and a Start entry point. Its exact Windows version is not independently established. The adjacent supplied screen visibly labels Windows 98 and shows a cascading Start menu. The placement of the menus, labels and icons provides a concrete example of hierarchical navigation, though the screenshot's capture and configuration remain unverified.
+Microsoft announced Windows 98 availability in June 1998 [@microsoft1998windows98]. The classic desktop panel in @fig-ch03-classic illustrates the familiar arrangement of icons on a coloured field, a lower taskbar and a Start entry point. Its exact Windows version is not independently established. The adjacent screen visibly labels Windows 98 and shows a cascading Start menu. The placement of the menus, labels and icons provides a concrete example of hierarchical navigation, though the screenshot's capture and configuration remain unverified.
 
 ::: {#fig-ch03-classic layout-ncol=2}
 ![classic Windows-like desktop, exact version unverified.](../figures/chapter-03-01.png){fig-alt="Classic Windows-like desktop with icons on a teal background and a taskbar along the bottom."}
 
-![supplied Windows 98-labelled Start menu.](../figures/chapter-03-02.png){fig-alt="A Windows 98-labelled Start menu with a cascading Settings submenu over a teal desktop."}
+![Windows 98-labelled Start menu.](../figures/chapter-03-02.png){fig-alt="A Windows 98-labelled Start menu with a cascading Settings submenu over a teal desktop."}
 
 Classic desktop and Windows 98-labelled Start screen. The original screenshots' capture dates and creators are unknown.
 :::
 
-The two supplied screens in @fig-ch03-2000 demonstrate related arrangements in images labelled Windows 2000 Professional and Windows Me. They show nested menus, icons and bounded windows, but the screenshots alone cannot establish whether the settings were default or identify when they were captured. Their value here is comparative: similar navigation grammar appears alongside differences in the visible applications, backgrounds and open panels. Continuity should therefore be recorded at the component level rather than assumed for every feature of a release.
+The two screens in @fig-ch03-2000 demonstrate related arrangements in images labelled Windows 2000 Professional and Windows Me. They show nested menus, icons and bounded windows, but the screenshots alone cannot establish whether the settings were default or identify when they were captured. Their value here is comparative: similar navigation grammar appears alongside differences in the visible applications, backgrounds and open panels. Continuity should therefore be recorded at the component level rather than assumed for every feature of a release.
 
 ::: {#fig-ch03-2000 layout-ncol=2}
-![supplied Windows 2000 Professional-labelled Start menu.](../figures/chapter-03-03.png){fig-alt="Windows 2000 Professional-labelled cascading Start menus on a blue desktop."}
+![Windows 2000 Professional-labelled Start menu.](../figures/chapter-03-03.png){fig-alt="Windows 2000 Professional-labelled cascading Start menus on a blue desktop."}
 
-![supplied Windows Me screen with System Properties.](../figures/chapter-03-04.png){fig-alt="Desktop with cascaded menus, file window and System Properties identifying Windows Me."}
+![Windows Me screen with System Properties.](../figures/chapter-03-04.png){fig-alt="Desktop with cascaded menus, file window and System Properties identifying Windows Me."}
 
 Windows 2000 and Windows Me-labelled examples. Exact builds, capture dates, settings and original sources are not independently verified.
 :::
@@ -64,14 +64,14 @@ Windows 2000 and Windows Me-labelled examples. Exact builds, capture dates, sett
 
 Microsoft announced the worldwide availability of Windows XP on 25 October 2001 [@microsoft2001windowsxp]. Earlier that year, its public introduction described a more colourful appearance and a task-oriented visual design [@microsoft2001xpunveiled]. This is the manufacturer's account of design intent, rather than a measure of how people experienced the interface.
 
-The XP reference in @fig-ch03-xp-vista is reproduced from a 2014 Indian training manual, where the image is labelled Windows XP [@nimi2014frontoffice, p. 18]. Its blue taskbar, green Start button, two-column menu and open windows make the organisation of application access and system locations visible. The manual does not establish the screenshot's original creator, capture date or exact build. This sourced example is used because another supplied image that resembles XP identifies its operating system as Windows 10 version 20H2; the latter cannot establish an original XP appearance.
+The XP reference in @fig-ch03-xp-vista is reproduced from a 2014 Indian training manual, where the image is labelled Windows XP [@nimi2014frontoffice, p. 18]. Its blue taskbar, green Start button, two-column menu and open windows make the organisation of application access and system locations visible. The manual does not establish the screenshot's original creator, capture date or exact build. This sourced example is used because another collected image that resembles XP identifies its operating system as Windows 10 version 20H2; the latter cannot establish an original XP appearance.
 
 An object metaphor and a shaded surface should be considered separately. A folder icon can depict a familiar object, while colour, gradients and shadows give the depiction a particular visual treatment. Both may occur in the same screenshot, but they are distinct variables in the coding scheme. This distinction allows a comparison with later simplified icons without implying that every Windows XP component was equally realistic or that visual reduction eliminated metaphor.
 
 ::: {#fig-ch03-xp-vista layout-ncol=2}
 ![Windows XP reference from a training manual.](../figures/chapter-03-05.png){fig-alt="Windows XP desktop with blue taskbar, green Start button, open Start menu and Control Panel."}
 
-![researcher-supplied Windows Vista Ultimate desktop.](../figures/chapter-03-06.png){fig-alt="Windows Vista Ultimate desktop with Start menu, open windows, sidebar and system version box."}
+![Windows Vista Ultimate desktop.](../figures/chapter-03-06.png){fig-alt="Windows Vista Ultimate desktop with Start menu, open windows, sidebar and system version box."}
 
 Windows XP and Vista reference screens. Left: NIMI training manual, p. 18, figure 2 [@nimi2014frontoffice, p. 18]. Right: Vista Ultimate SP2 image; original capture and source unknown.
 :::
@@ -86,7 +86,7 @@ Windows Vista's Aero language provides a related but distinct example. Microsoft
 
 It would be misleading to describe this period as a universal preference for realism. Different platforms, applications and user settings coexisted. Performance constraints, accessibility needs and corporate design policies also shaped what users saw. The historical point is narrower: material and depth-based cues were formalised as prominent platform languages and became available as visible references in a wider media environment.
 
-The Vista image in @fig-ch03-xp-vista contains a translucent-looking window frame, a dark taskbar and a sidebar next to the working area. These are observations about that particular supplied screen, whose properties box identifies Vista Ultimate with Service Pack 2. They should not be generalised to all Vista configurations. Microsoft's historical icon guidance further distinguishes detailed Vista icons from flat toolbar icons [@microsofticonsdesignbasics]. Thus a material visual language and simpler component-level glyphs could coexist in the same platform.
+The Vista image in @fig-ch03-xp-vista contains a translucent-looking window frame, a dark taskbar and a sidebar next to the working area. These are observations about that particular screen, whose properties box identifies Vista Ultimate with Service Pack 2. They should not be generalised to all Vista configurations. Microsoft's historical icon guidance further distinguishes detailed Vista icons from flat toolbar icons [@microsofticonsdesignbasics]. Thus a material visual language and simpler component-level glyphs could coexist in the same platform.
 
 ## Windows 7: the taskbar as a persistent organisational surface
 
@@ -94,17 +94,17 @@ The Vista image in @fig-ch03-xp-vista contains a translucent-looking window fram
 
 Windows 7 became available in October 2009 [@leblanc2009windows7release]. In a preview account, Microsoft described a revised taskbar with pinning, Jump Lists and grouped thumbnail previews [@leblanc2008windows7taskbar]. These features make the taskbar relevant to a historical analysis of both appearance and action: an icon's location can represent an application and provide access to further tasks. The record documents intended features, not whether every user configured or experienced them in the same way.
 
-The Windows 7 reference in @fig-ch03-seven-eight is an extract from a Microsoft-hosted advance guide. It displays a Start menu rather than a complete desktop, and the guide does not identify an exact build. It is paired with a researcher-supplied Windows 8-like Start screen to make their organisational differences inspectable. The two images are not equivalent captures: one is a small menu crop and the other is a wider, personalised screen. An apparent difference in spatial emphasis cannot by itself be treated as a controlled measurement.
+The Windows 7 reference in @fig-ch03-seven-eight is an extract from a Microsoft-hosted advance guide. It displays a Start menu rather than a complete desktop, and the guide does not identify an exact build. It is paired with a Windows 8-like Start screen to make their organisational differences inspectable. The two images are not equivalent captures: one is a small menu crop and the other is a wider, personalised screen. An apparent difference in spatial emphasis cannot by itself be treated as a controlled measurement.
 
 ::: {#fig-ch03-seven-eight layout-ncol=2}
 ![Windows 7 Start menu from an advance guide.](../figures/chapter-03-07.png){fig-alt="Windows 7 Start menu shown in a Microsoft-hosted advance user guide."}
 
-![researcher-supplied Windows 8-like Start screen.](../figures/chapter-03-08.png){fig-alt="Windows 8-like Start screen with colourful rectangular app tiles and large Start label."}
+![Windows 8-like Start screen.](../figures/chapter-03-08.png){fig-alt="Windows 8-like Start screen with colourful rectangular app tiles and large Start label."}
 
 Windows 7 Start-menu crop and Windows 8-like Start screen. Left: Preppernau and Cox, advance chapter, p. 20; build not specified [@preppernaucoxwindows7advance, p. 20]. Right: version, configuration and origin unverified. Different image boundaries restrict direct comparison.
 :::
 
-The sustained role of this screen element is also the organising concern of the researcher's work-in-progress manuscript, *Tasked with Design: Exploring Visual Narratives in the Windows Taskbar Through Thematic Analysis* (pp. 3 to 5). Its proposed component-centred chronology is useful for following continuity and change across releases. Its reported interviews and thematic conclusions are not used here as verified thesis findings because the underlying research records have not yet been audited. Chapter 3 uses independently documented platform features and the present visual records for its historical account.
+The sustained role of this screen element is also the organising concern of the author's manuscript, *Tasked with Design: Exploring Visual Narratives in the Windows Taskbar Through Thematic Analysis* (pp. 3 to 5). Its proposed component-centred chronology is useful for following continuity and change across releases. Its reported interviews and thematic conclusions are not used here as verified thesis findings because the underlying research records have not been audited. Chapter 3 uses independently documented platform features and the present visual records for its historical account.
 
 ## Reduction, typography and the Windows 8 turn
 
@@ -127,9 +127,9 @@ The Windows 10-like reference in @fig-ch03-ten-eleven combines a vertical list o
 The same release name did not guarantee one permanent icon style. Microsoft's Windows 10 preview account describes changes made after feedback that earlier icons appeared too flat, while a later preview account reports further File Explorer icon updates [@aul2015windows1010130; @langowski2021windows1021343]. A historical analysis should consequently note version, build, component and configuration where they are known. It should not replace those distinctions with a simple sequence of one style per operating system.
 
 ::: {#fig-ch03-ten-eleven layout-ncol=2}
-![supplied Windows 10-like desktop and Start menu.](../figures/chapter-03-09.png){fig-alt="Windows 10-like desktop with a Start menu containing app lists and colourful grouped tiles."}
+![Windows 10-like desktop and Start menu.](../figures/chapter-03-09.png){fig-alt="Windows 10-like desktop with a Start menu containing app lists and colourful grouped tiles."}
 
-![supplied Windows 11-like desktop and Start menu.](../figures/chapter-03-10.png){fig-alt="Windows 11-like desktop with a centred taskbar and open Start panel of application icons."}
+![Windows 11-like desktop and Start menu.](../figures/chapter-03-10.png){fig-alt="Windows 11-like desktop with a centred taskbar and open Start panel of application icons."}
 
 Windows 10-like and Windows 11-like screens. Exact versions, builds, dates, origin and default versus customised states remain unverified.
 :::
@@ -142,7 +142,7 @@ By the middle and late 2010s, platform design increasingly moved from one-off vi
 
 This period also complicates a simple flat-versus-material opposition. Microsoft documented a dark app-mode setting in the Windows 10 Anniversary Update, including its application to Mail, Calendar and the Windows Store [@pidgeon2016windowsdark]. The source does not establish that all Windows surfaces changed together or that dark appearance is preferable for every user. The design problem includes maintaining legible relationships among text, icons, colour and background when appearance changes. Such variation is operational in an interface, but it may become a useful conceptual reference for graphic designers working with variable identities, responsive displays or environmental conditions.
 
-The researcher's paper *From Aesthetic Shift to UX Strategy: Understanding Dark Mode in the Evolution of Graphical User Interfaces* (pp. 1 to 3) also treats dark appearance as a question of design choices and context. Its reported survey and interview results require the underlying instruments, data and ethics records before they can be reused as verified thesis findings. The historical point made here is narrower: a source-documented appearance option existed in the specified Windows update, and a static screenshot captures only one state of such a system.
+The author's paper *From Aesthetic Shift to UX Strategy: Understanding Dark Mode in the Evolution of Graphical User Interfaces* (pp. 1 to 3) also treats dark appearance as a question of design choices and context. Its reported survey and interview results require the underlying instruments, data and ethics records before they can be reused as verified thesis findings. The historical point made here is narrower: a source-documented appearance option existed in the specified Windows update, and a static screenshot captures only one state of such a system.
 
 macOS Big Sur made this system-level direction visible in desktop form. Apple described its 2020 redesign as spacious, with refined window corners, colours and materials, icons made more consistent across its ecosystem and controls that appear when needed and recede when they are not [@apple2020bigsur]. The account is a corporate description rather than an independent evaluation, but it documents the platform's stated move towards coherence across devices, reduced visual complexity and selective control visibility.
 
@@ -198,7 +198,7 @@ The chronology developed here identifies several recurring dimensions: desktop m
 
 *Note.* Dates refer to the stated releases or consumer availability, not the capture dates of the screenshots. Windows 2000, Windows Me, Windows 8.1 and later feature updates are not shown in this selected sequence; omission does not imply historical unimportance.
 
-The working visual sequence is organised by source-documented platform period and by the particular screen that can be inspected. Windows 95 is a contextual precursor; the core period begins with Windows 98. The XP and Windows 7 figures are attributable to the sources that reproduce them, while the supplied screenshots require further provenance work. Windows 8, Windows 10 and Windows 11 appearances vary across builds, applications and settings. A source announcement date, a release date and an image capture date must not be treated as interchangeable.
+The visual sequence is organised by source-documented platform period and by the particular screen that can be inspected. Windows 95 is a contextual precursor; the core period begins with Windows 98. The XP and Windows 7 figures are attributable to the sources that reproduce them, while the provenance of the collected screenshots has not been traced. Windows 8, Windows 10 and Windows 11 appearances vary across builds, applications and settings. A source announcement date, a release date and an image capture date must not be treated as interchangeable.
 
 This illustrated historical account is not a completed coding study. Several screenshots have uncertain origins or builds, and a fuller Mac history and independent design-history scholarship are needed to place the manufacturer accounts in context. These limitations restrict the claims that can be made about a comprehensive archetypal chronology.
 
