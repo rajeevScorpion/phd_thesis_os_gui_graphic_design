@@ -1,5 +1,5 @@
 ---
-active: true
+active: false
 session_id: claude-2026-12-01-ch04-packaging-environmental
 surface: claude-code-vscode
 model: claude-opus-5-5

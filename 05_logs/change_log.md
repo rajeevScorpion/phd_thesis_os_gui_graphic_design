@@ -193,3 +193,7 @@ Recorded DEC-025 (Chapter 4 corpus is this phase's registered artefacts; earlier
 ## 2026-12-01: Audience-facing language pass and packaging correlation design
 
 Recorded DEC-026 (audience-facing prose at every stage; active correlation testing with packaging surface graphics as primary evidence) and added it to the style guide. Applied an audience-facing revision to Chapters 1, 3, 4, 5, 6 and 7 (62 passages; citations, labels, numbers and comments verified unchanged; two wording corrections made in review). Added `00_project/ch04_pack_correlation_design.md`. HTML render and reader-output audit passed.
+
+## 2026-12-01: Correlation programme and Indian sample
+
+Registered the Indian sample (SRC-0144 to SRC-0148; VIS-0335 to VIS-0355). Added the structured codebook and the correlation analysis script (self-tested). Recorded the Campaign India image warning. Scholar Method: harvest merged, forged into scholar-writing 0.1.4 and pushed.

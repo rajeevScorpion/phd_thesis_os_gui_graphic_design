@@ -180,3 +180,7 @@ Rajeev requested a 40?45-page chapter integrating case sampling and decade-conte
 ## 2026-12-01: Claude Code, Chapter 4 corpus and synthesis
 
 Rajeev asked to finish Chapter 4 and to treat this phase's artefacts as its material (DEC-025). Opus planned and reviewed; Sonnet helpers collected the V&A tranche and coded 20 units; a Haiku helper gathered Indian leads. Main session screened, registered, spot-checked, drafted the packaging/environmental and synthesis sections, fixed the coverage figure and rendered. Chapter 4 is about 6,600 words; the 40 to 45 page target and Indian, non-editorial coverage remain open. No prevalence, correlation or influence finding.
+
+## 2026-12-01: Claude Code, correlation programme (paused at 83% usage)
+
+Applied the audience-facing pass, harvested and forged the rule into Scholar Method, registered the Indian sample, wrote the codebook and analysis script, and launched structured coding (media and GUI lanes, separately) and Wayback pack-series collection. Their outputs are pending review; see the handoff.

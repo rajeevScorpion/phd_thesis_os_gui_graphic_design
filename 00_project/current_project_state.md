@@ -2,6 +2,10 @@
 
 Updated: 2026-11-30
 
+## Chapter 4 correlation programme, 1 December 2026 (later, Claude Code)
+
+DEC-026 binds audience-facing prose and active correlation testing with packaging surface graphics as primary evidence. Added the brand-pack-series design (`00_project/ch04_pack_correlation_design.md`), a structured codebook and a tested analysis script. Registered 20 Indian units (VIS-0335 to VIS-0355). Structured coding of media and Windows lanes and Wayback-based pack series collection were in flight at checkout; see the handoff. No correlation result exists yet.
+
 ## Chapter 4 corpus and synthesis, 1 December 2026 (Claude Code session)
 
 DEC-025: Chapter 4's analysed corpus is this phase's registered artefacts; *From Mimicry to Merger* is cited for method and argument only and its 200-artefact/21-interview results are not reused. Added a V&A packaging and environmental-graphics tranche (SRC-0143; VIS-0313 to VIS-0334; 22 files, 20 units, 2 held) selected by a pre-specified catalogue rule, documented in `04_assets/visual_references/packaging_env_intake_20261201.md`. The exploratory screen now has 87 units (25, 21, 18, 22 by decade plus one undated hold; 63 editorial, 18 packaging, 3 advertising, 2 environmental, 1 branding), one coder. Fixed the coverage figure (bars previously overflowed and showed no counts) and the chapter's stale "twelve images" count. Chapter 4 gained a packaging/environmental section with a six-image panel and a synthesis section mapping evidence to RQ1, RQ1.1, RQ1.2 and RQ2/2.1 at the permitted level (no influence, correlation or prevalence finding). Chapter 4 is about 6,600 words, still short of the 40 to 45 page target. Seventeen unverified Indian packaging and wayfinding leads are in `04_assets/visual_references/india_pack_env_leads_20261201.md`. HTML render and reader-output audit passed (8 pages, 36 images).

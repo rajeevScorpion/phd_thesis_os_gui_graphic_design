@@ -1,14 +1,14 @@
 ---
 
-Stopped at: DEC-025 makes this phase's registered artefacts Chapter 4's corpus (the earlier paper is cited for method only). A V&A packaging and environmental-graphics tranche (SRC-0143, VIS-0313 to VIS-0334, 20 units) was selected by catalogue rule, coded by a Sonnet helper and spot-checked, and added to the screen (now 87 units). The coverage figure was rebuilt correctly, and Chapter 4 gained a packaging/environmental section and an exploratory synthesis tied to the research questions. Render and audit passed. Chapter 4 is about 6,600 words, short of 40 to 45 pages. Helpers used: Sonnet (V&A collection, image coding), Haiku (Indian leads search); outputs verified in the main session.
+Stopped at: Rajeev asked for packaging surface graphics as primary evidence, active correlation testing and audience-facing prose (DEC-026). Done: audience-facing pass on Chapters 1 and 3-7; harvest merged and forged into Scholar Method (scholar-writing 0.1.4, pushed); Indian sample registered (VIS-0335 to VIS-0355, SRC-0144 to SRC-0148); structured codebook `04_assets/visual_references/ch04_structured_codebook.md`; zero-dependency analysis `ch04_correlation_analysis.py` (selftest passes). In flight when usage ran out (outputs land outside the repo, in the session scratchpad C:/Users/User/AppData/Local/Temp/claude/b91c659936c6217c/188f5e90-430d-474e-8e11-8cf9a65a60ff/scratchpad): (1) Indian free-text codes `codes_india_free.csv` and structured codes for 40 V&A+Indian units `structured_batch1.csv`; (2) Windows GUI lane structured codes `structured_gui.csv` (coded blind to media); (3) brand pack series via Wayback CDX of official brand sites into local `incoming_unregistered/packseries_20261201/` (manifest.json). The first pack attempt via trade/studio sites failed (blocked or paywalled); Campaign India pre-2016 archive images appear AI-generated and are excluded.
 
-Next step: verify the Indian leads in `04_assets/visual_references/india_pack_env_leads_20261201.md` and collect dated Indian branding, advertising, packaging and environmental artefacts to reduce editorial dominance; convert screen codes into comparable variables; seek a second coder; rebuild the Word/PDF proof to fix the Chapter 4 panel and table breaks. Do not report prevalence, correlation or influence from the present screen.
+Next step: if the scratchpad files survive, review and merge them: append Indian free-text rows to `ch04_decade_exploratory_codes_20261201.csv`; build `ch04_structured_codes.csv` from structured_batch1 + structured_gui + coded pack-series versions (series_id/version_id/date=first_seen/last_seen). If lost, re-run the coding with the codebook. Register the pack series (inventory, SRC, VIS), code each version, run `python 04_assets/visual_references/ch04_correlation_analysis.py`, then write the Chapter 4 results section reporting rho, p, denominators and null or contrary results, with iOS 7/Material as rivals. Seek a second coder for 20 per cent.
 
 date: 2026-12-01
 originating_surface: claude-code-vscode
 main_model: claude-opus-5-5
 reasoning_effort: standard
-subagents: sonnet (V&A collection; image coding), haiku (web leads)
+subagents: sonnet (collection, coding, language pass), haiku (leads); all outputs verified in main session before registration
 ---
 
 # Session Handoff

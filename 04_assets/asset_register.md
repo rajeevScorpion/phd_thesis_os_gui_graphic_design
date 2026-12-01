@@ -100,6 +100,10 @@ VIS-0294 to VIS-0312 are nineteen publisher-archive cover thumbnails selected by
 
 VIS-0313 to VIS-0334 are 22 museum-photograph files forming 20 candidate units (18 included, 2 held: VIS-0314 printed surface unknown, VIS-0324 dated only '21st century'). VIS-0330 is counted with VIS-0329 and VIS-0332 with VIS-0331. Source SRC-0143; selection rule, hashes, exclusions and frame queries in `visual_references/packaging_env_intake_20261201.md`. Rights unresolved (copyright line only).
 
+## Indian artefact sample, 2026-12-01
+
+VIS-0335 to VIS-0354 are 20 Indian units (branding 3, advertising 7, packaging 6, environmental 4); VIS-0355 is a related view counted with VIS-0352. Sources SRC-0143 to SRC-0148; dates, flags, hashes and the search grid are in `visual_references/india_intake_20261201.md`. VIS-0351 is below 400 px (reference only). Rights largely not stated.
+
 ## Required record for each asset
 
 | Field | Description |
