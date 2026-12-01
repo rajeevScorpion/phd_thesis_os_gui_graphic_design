@@ -11,3 +11,7 @@ Rajeev requested local-only copies of research images. The intake subdirectories
 - Verification: each source file was hashed and matched against its corresponding local copy; existing differing copies are never overwritten.
 - Both copies are on the same local drive. This protects against accidental changes to one copy, not drive loss.
 - Refresh by running `python 04_assets/visual_references/backup_visual_intake.py` from the repository. If a source file changes, the script stops instead of overwriting the older backup.
+
+## 2026-12-01 full intake refresh
+
+All of `incoming_unregistered/` (2,262 files, including packseries_20261201, shelves_20261201 and graphic_portfolio_20261201) copied to `99_archive/local_visual_backups/2026-12-01_intake/`; SHA-256 compared file by file, 0 mismatches. Same drive as the source; an off-drive copy is still advisable.

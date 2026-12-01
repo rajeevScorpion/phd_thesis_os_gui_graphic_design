@@ -201,3 +201,7 @@ Registered the Indian sample (SRC-0144 to SRC-0148; VIS-0335 to VIS-0355). Added
 ## 2026-12-01: Pack series registration, coding and correlation run 1
 
 Registered SRC-0149, SRC-0150 and VIS-0356 to VIS-0404 (`packseries_intake_20261201.md`; S-16-V3 merged as same design). Merged Indian free-text codes into `ch04_decade_exploratory_codes_20261201.csv`. Built `ch04_structured_codes.csv` (99 rows; partial batch and GUI files removed after merge); codebook adds `last_seen`. Ran the correlation analysis (selftest passed); results and limits in `ch04_correlation_results_20261201.md`. Added `00_project/ch04_app_lane_plan.md` (proposed).
+
+## 2026-12-01: DEC-027 broad image-led collection
+
+Recorded DEC-027. Collected 58 shelf and nostalgia-pack images and 218 graphic-design images into local-only folders (manifests and search logs inside). Refreshed the full local intake backup. Nothing registered or coded yet.

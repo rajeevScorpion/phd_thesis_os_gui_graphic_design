@@ -192,3 +192,7 @@ INS-0001 recorded (accepted working hypothesis). Two harvest proposals approved 
 ## 2026-12-01: Pack series coding and correlation run 1 (Claude Code, Opus; Sonnet blind coder, Haiku web check)
 
 Reviewed the 21 pack series (four verify_distinct flags resolved by inspection), registered them, blind-coded 50 images through a Sonnet subagent on shuffled copies, spot-checked depth-reducing pairs, verified the Frooti quote, merged all structured codes, ran the analysis (null pilot result) and planned the app lane. No chapter prose.
+
+## 2026-12-01: Broad collection under DEC-027 (Claude Code, Opus; two Sonnet collectors)
+
+Stopped the brand-wise pre-2012 collector at Rajeev's direction; ran shelf/pack and graphic-design collectors; reviewed both sets on contact sheets; backed up intake. No chapter prose.
