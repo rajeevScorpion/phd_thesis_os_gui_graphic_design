@@ -2,9 +2,9 @@
 
 Updated: 2026-12-01
 
-## Chapter 4 pack series and first correlation run, 1 December 2026 (Claude Code)
+## Chapter 4 evidence collection, 1 December 2026 (current)
 
-Registered 21 brand pack series, 49 versions (VIS-0356 to VIS-0404; SRC-0149 Wayback captures of official sites; SRC-0150 Frooti 2015 relaunch statement, read in full). Blind first-pass coding (AI-assisted coder C1, shuffled and date-free) merged with the media and GUI codes into `04_assets/visual_references/ch04_structured_codes.csv`; Indian free-text codes merged into the exploratory CSV. Run 1 of `ch04_correlation_analysis.py` is null: year-level rho -0.315 (p 0.18, 20 years), first differences rho 0.072 (p 0.78), unit level rho -0.037 (p 0.76, 75 units); 2 depth-reducing redesigns; Fisher test without power (one baseline redesign). Pack depth peaks in 2012 and does not fall after it. Pilot only: pre-2012 packs scarce, capture dates lag launches, no second coder. Record: `04_assets/visual_references/ch04_correlation_results_20261201.md`. App lane planned in `00_project/ch04_app_lane_plan.md`; it needs Rajeev's method decision before any results are reported.
+Verified in records: pack series registered (VIS-0356 to VIS-0404, SRC-0149, SRC-0150) and blind first-pass coded; correlation run 1 on 99 coded units is a null pilot (year-level rho -0.315, p 0.18; first differences 0.072, p 0.78; pack depth peaks in 2012), recorded in `04_assets/visual_references/ch04_correlation_results_20261201.md`. Rajeev judged official-site pack images too thin and set image-led collection (DEC-027) with Pinterest as a primary source (DEC-028). Local-only intake now holds: Pinterest packaging 908 images (262 first-sort keeps; mostly appearance-dated; 367 concept; one AI timeline excluded), graphic-design work 218 images (109 Indian; 114 source-dated), shelf photos 58 (mostly non-Indian). None of the new intake is registered or coded. Three private Pinterest boards hold the kept pins (124 of 251 saved at check-out; saving continues while the tab stays open). App-lane plan proposed, not adopted. Chapter 4 prose unchanged since the earlier exploratory synthesis.
 
 ## Chapter 4 correlation programme, 1 December 2026 (later, Claude Code)
 

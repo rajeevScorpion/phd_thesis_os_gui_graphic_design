@@ -196,3 +196,7 @@ Reviewed the 21 pack series (four verify_distinct flags resolved by inspection),
 ## 2026-12-01: Broad collection under DEC-027 (Claude Code, Opus; two Sonnet collectors)
 
 Stopped the brand-wise pre-2012 collector at Rajeev's direction; ran shelf/pack and graphic-design collectors; reviewed both sets on contact sheets; backed up intake. No chapter prose.
+
+## 2026-12-01: Pinterest collection and check-out (Claude Code, Opus; Sonnet reviewers)
+
+Collected 908 Pinterest images through the researcher's Chrome, reviewed them in two passes, created three private boards and saved kept pins. Recorded DEC-028 (Pinterest as primary source; year-wise graphic-design archive next). Chapter 4 prose unchanged.
