@@ -13,7 +13,7 @@ privacy_review: passed
 privacy_hash: "a9430a9f885db15d22f8cb982e1c591c7c7a7a1f"
 review_status: accepted
 owner_approval: yes
-upstream_status: "submitted (PR https://github.com/rajeevScorpion/scholar-method/pull/1)"
+upstream_status: "merged (PR https://github.com/rajeevScorpion/scholar-method/pull/1, 2026-12-01)"
 ---
 
 # Keep drafts audience-facing at every stage
