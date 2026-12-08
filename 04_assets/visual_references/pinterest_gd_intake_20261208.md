@@ -44,3 +44,9 @@ Visible GUI-related cues among kept items (first-sort, one reviewer per item, no
 | GD-0098, 0283, 0291 | Maya Bazar poster (printed 1957); telephone ad (1937); Sunlight calendar (1936) | printed |
 | GD-0522 | Asia '72 Indian stamp, flat pictogram | printed |
 | GD-0737 | Hand-painted Hindi film hoardings, c. 1995 to 1996 by film titles | recall |
+
+## Batch 2: gap filling, 8 December 2026
+
+Rajeev chose to fill artefact gaps before the UI lane. 32 Pinterest searches (2010s and 2020s print ads and magazine covers, dated street signage, TV channel idents, Indian packaging after 2010) gave 1,038 new unique images, skipping any image or pin already in the two earlier Pinterest intakes: `incoming_unregistered/pinterest_gd2_20261208/`, IDs `GD-1036` to `GD-2073`, same manifest, review fields and `year_check` flags; 10 HEIC files have 736 px JPEG copies. Reviewers added `tv_graphic` as a kind.
+
+Kept 843 (editorial_cover 401, signage 122, packaging 112, print_ad 69, identity 53, tv_graphic 53, smaller groups 33). Year check among kept: printed_or_stated 371, recall_unverified 84, compilation_unverified 5, appearance only 383. Four duplicates recorded in `duplicates.csv`, one of them across batches. Reviewer B's rows for the Zee TV sheet were checked against the images. Studio and portfolio packaging is mostly concept or unclear, and Indian news-channel thumbnails built from stock templates are concept. Batch 1 and 2 plates are built together (`<first intake>_combined_*`): 1,433 items shown on 50 A4 pages; magazine covers alone take 19 pages, so the thesis needs a per-decade selection in the chapter and the full set in an appendix.

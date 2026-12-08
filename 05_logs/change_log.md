@@ -213,3 +213,7 @@ Collected 908 Pinterest images through the researcher's browser (local-only), re
 ## 2026-12-08: Pinterest graphic-design intake and overview plates
 
 Collected 1,035 Pinterest graphic-design images (local-only, `GD-` IDs), first-sorted in two Sonnet passes with `year_check` flags added; recorded 14 duplicates; added JPEG copies for 26 HEIC files across both Pinterest intakes. Added `build_corpus_plates.py` (A4 bento plates by artefact type and decade; local-only output in `figures/corpus_plates/`). Summary in `pinterest_gd_intake_20261208.md`.
+
+## 2026-12-08: Gap-filling batch and sports broadcast graphics
+
+Pinterest batch 2 (`pinterest_gd2_20261208`, GD-1036 to GD-2073) and Google Images sports intake (`google_sports_20261208`, SP IDs) collected, first-sorted by Sonnet reviewers, flagged and de-duplicated. `build_corpus_plates.py` now combines intake folders, reads Google manifests and handles sports kinds. Recorded DEC-029, DEC-030, DEC-031; AGENTS.md updated for DEC-029 and DEC-031.
