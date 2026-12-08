@@ -1,6 +1,10 @@
 # Current Project State
 
-Updated: 2026-12-01
+Updated: 2026-12-08
+
+## Chapter 4 graphic-design archive, 8 December 2026 (current)
+
+DEC-028 archive started: 30 Pinterest searches by decade and artefact type (India first) gave 1,035 unique images in a local-only folder, first-sorted by two Sonnet reviewers with one keep rule (603 kept: print ads 139, signage 113, magazine covers 105, film posters 75, logo evolution sets 44 and smaller groups; 462 India; 124 with printed or stated years, 132 with unverified context cues, 46 compiled timelines unverified). 14 confirmed repins recorded, not deleted. Nothing registered or coded. Rajeev proposed bento overview plates for the thesis to show the scale of visual analysis; a prototype builder makes A4 Word-ready pages by artefact type and decade (his choice), with no internal IDs and computed captions that state the screening stage. Thesis use needs a rights decision on thumbnails. HEIC files in both Pinterest intakes now have JPEG copies. Summary: `04_assets/visual_references/pinterest_gd_intake_20261208.md`.
 
 ## Chapter 4 evidence collection, 1 December 2026 (current)
 

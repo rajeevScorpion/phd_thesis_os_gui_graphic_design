@@ -209,3 +209,7 @@ Recorded DEC-027. Collected 58 shelf and nostalgia-pack images and 218 graphic-d
 ## 2026-12-01: Pinterest packaging intake
 
 Collected 908 Pinterest images through the researcher's browser (local-only), reviewed in two AI-assisted passes, created three private Pinterest boards and saved kept pins. Summary in `pinterest_intake_20261201.md`; one AI-generated timeline excluded.
+
+## 2026-12-08: Pinterest graphic-design intake and overview plates
+
+Collected 1,035 Pinterest graphic-design images (local-only, `GD-` IDs), first-sorted in two Sonnet passes with `year_check` flags added; recorded 14 duplicates; added JPEG copies for 26 HEIC files across both Pinterest intakes. Added `build_corpus_plates.py` (A4 bento plates by artefact type and decade; local-only output in `figures/corpus_plates/`). Summary in `pinterest_gd_intake_20261208.md`.
