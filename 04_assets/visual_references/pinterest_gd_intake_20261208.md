@@ -25,7 +25,7 @@ Visible GUI-related cues among kept items (first-sort, one reviewer per item, no
 
 ## Overview plates (prototype)
 
-`build_corpus_plates.py` renders bento overview plates per artefact type, one band per decade (logo sets in one band), sized for an A4 portrait Word page (16 x 22 cm at 300 dpi), paginated, with no internal IDs (DEC-022) and a caption text file with computed counts. Large tiles: year printed, stated or given by a specific context cue; small tiles: appearance estimate. Output is local-only in `figures/corpus_plates/` (26 pages, 589 items after duplicate removal). Rajeev chose artefact type by decade as the grouping. Thesis use is subject to the caption stating the review stage (screened, not coded) and to a rights decision on reproducing thumbnails, to be confirmed with the supervisor or university.
+`build_corpus_plates.py` renders bento overview plates per artefact type, one band per decade (logo sets in one band), sized for an A4 portrait Word page (16 x 22 cm at 300 dpi), paginated, with no internal IDs (DEC-022) and a caption text file with computed counts. Large tiles: year printed, stated or given by a specific context cue; small tiles: appearance estimate. Output is local-only in `figures/corpus_plates/` (26 pages, 589 items after duplicate removal). Rajeev chose artefact type by decade as the grouping. Thesis use requires the caption to state the review stage (screened, not coded). Reproduction is permitted under DEC-029 (public sources, non-commercial academic use).
 
 ## Items flagged as most valuable by the reviewers (to verify)
 

@@ -44,7 +44,7 @@ Classify each substantial task as routine, analytical or high-stakes. Use the ma
 - Treat visual resemblance, co-occurrence, correlation, diffusion, influence and causation as different claim levels.
 - Preserve rival explanations and negative/deviant cases.
 - Every visual must have a stable `VIS-####` identity and provenance in the asset/source records before thesis use.
-- A research-board thumbnail does not constitute permission for publication.
+- Artefact images from public sources may be reproduced in the thesis (non-commercial, academic; DEC-029). Rights are not a blocker; keep provenance and citation for every included image.
 
 ## Incremental work protocol
 
