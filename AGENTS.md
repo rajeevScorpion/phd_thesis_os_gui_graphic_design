@@ -36,7 +36,7 @@ Classify each substantial task as routine, analytical or high-stakes. Use the ma
 
 ## Evidence and citation rules
 
-- Fetch content and cite sources only from sources in English or Hindi (Rajeev's binding rule, DEC-015). Check the source language before retrieval; translated snippets do not make another-language sources eligible. Screen previously collected material before use.
+- Search deliberately in English and Hindi only (DEC-015 as amended by DEC-031). Material in other languages that turns up in relevant searches, sources or artefacts, may be used; this is a preference, not a hard rule.
 - Prefer primary and authoritative sources: official OS documentation, original design studios/clients, museums/archives, peer-reviewed scholarship and established methodological standards.
 - Read the actual source before using it. Search snippets alone are not evidence.
 - Verify author, title, date, publication, DOI/URL and claim-to-source fit.
